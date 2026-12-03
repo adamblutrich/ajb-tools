@@ -86,8 +86,9 @@ def main():
     groups = {}
     for t in tools:
         groups.setdefault(t["category"], []).append(t)
+    tdash = today.replace("-", "--")
     L = ["# AJB Systems tools", "",
-         f"![Free tools](https://img.shields.io/badge/free%20tools-{len(tools)}-111827) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb) ![Updated](https://img.shields.io/badge/updated-{today.replace("-", "--")}-6b7280)", "",
+         f"![Free tools](https://img.shields.io/badge/free%20tools-{len(tools)}-111827) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb) ![Updated](https://img.shields.io/badge/updated-{tdash}-6b7280)", "",
          "A catalog of the free apps, tools and calculators published by [AJB Systems](https://ajbsystems.co/), founded by Adam Blutrich.",
          "Everything is free to use. This page is rebuilt automatically from the public [sitemap](https://ajbsystems.co/sitemap.xml) every night, so new products appear here without manual edits.", ""]
     f = featured()
