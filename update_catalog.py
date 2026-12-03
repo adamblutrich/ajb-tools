@@ -87,6 +87,7 @@ def main():
     for t in tools:
         groups.setdefault(t["category"], []).append(t)
     L = ["# AJB Systems tools", "",
+         f"![Free tools](https://img.shields.io/badge/free%20tools-{len(tools)}-111827) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb) ![Updated](https://img.shields.io/badge/updated-{today}-6b7280)", "",
          "A catalog of the free apps, tools and calculators published by [AJB Systems](https://ajbsystems.co/), founded by Adam Blutrich.",
          "Everything is free to use. This page is rebuilt automatically from the public [sitemap](https://ajbsystems.co/sitemap.xml) every night, so new products appear here without manual edits.", ""]
     f = featured()
@@ -96,15 +97,16 @@ def main():
     for c in sorted(groups, key=lambda c: (c == "Other", -len(groups[c]), c)):
         L.append(f"| [{c}](#{re.sub(r'[^a-z0-9]+', '-', c.lower()).strip('-')}) | {len(groups[c])} |")
     L += ["", "Categories are grouped automatically by keyword.", ""]
+    top = sorted(groups, key=lambda c: (c == "Other", -len(groups[c])))[:3]
     recent = [t for t in tools if t.get("added") not in (None, "initial")][-10:]
     if recent:
         L += ["## Recently added", ""] + [f"- [{t['name']}]({SITE}/{t['slug']}.html) ({t['added']})" for t in reversed(recent)] + [""]
     for c in sorted(groups, key=lambda c: (c == "Other", -len(groups[c]), c)):
-        L += [f"## {c}", ""]
+        L += [f"## {c}", "", f"<details><summary>Show all {len(groups[c])} tools</summary>", ""]
         for t in sorted(groups[c], key=lambda t: t["name"].lower()):
             d = f": {t['description']}" if t["description"] else ""
             L.append(f"- [{t['name']}]({SITE}/{t['slug']}.html){d}")
-        L.append("")
+        L += ["", "</details>", ""]
     L += ["---", f"Last updated {today}. Website: https://ajbsystems.co/ . Machine-readable list: [data/tools.json](data/tools.json)."]
     open("README.md", "w").write("\n".join(L) + "\n")
     print(f"{len(tools)} tools, {len(new)} new")
