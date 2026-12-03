@@ -1,5 +1,7 @@
 # AJB Systems tools
 
+![Free tools](https://img.shields.io/badge/free%20tools-1693-111827) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb) ![Updated](https://img.shields.io/badge/updated-2026-12-03-6b7280)
+
 A catalog of the free apps, tools and calculators published by [AJB Systems](https://ajbsystems.co/), founded by Adam Blutrich.
 Everything is free to use. This page is rebuilt automatically from the public [sitemap](https://ajbsystems.co/sitemap.xml) every night, so new products appear here without manual edits.
 
@@ -25,6 +27,8 @@ Everything is free to use. This page is rebuilt automatically from the public [s
 Categories are grouped automatically by keyword.
 
 ## Math and units
+
+<details><summary>Show all 877 tools</summary>
 
 - [3D Cross Product Length](https://ajbsystems.co/cross-product-magnitude-3d.html): Find the length of the cross product of two three dimensional vectors, which is the area of the parallelogram they span. Free, in your browser, nothing saved.
 - [Acceleration from Speeds](https://ajbsystems.co/acceleration-from-speeds.html): Find acceleration from a start speed, an end speed and the time. Free, in your browser, nothing saved.
@@ -904,7 +908,11 @@ Categories are grouped automatically by keyword.
 - [Yards to Nautical Miles](https://ajbsystems.co/yards-to-nautical-miles.html): Convert yards to nautical miles. Free, in your browser, nothing saved.
 - [Year Progress](https://ajbsystems.co/yearprogress.html): The day of the year and percent of the year gone. Free, in your browser, nothing saved.
 
+</details>
+
 ## Money and business
+
+<details><summary>Show all 240 tools</summary>
 
 - [Absolute Magnitude](https://ajbsystems.co/absolute-magnitude.html): Find absolute magnitude from the apparent magnitude and the distance in parsecs. Free, in your browser, nothing saved.
 - [Acres to Square Feet](https://ajbsystems.co/acres-to-square-feet.html): Convert acres to square feet. Free, in your browser, nothing saved.
@@ -1147,7 +1155,11 @@ Categories are grouped automatically by keyword.
 - [Working Capital Calculator](https://ajbsystems.co/working-capital.html): Find working capital from current assets and current liabilities. Free, in your browser, nothing saved.
 - [Yards to Feet](https://ajbsystems.co/yards-to-feet.html): Convert yards to feet. Free, in your browser, nothing saved.
 
+</details>
+
 ## Health and fitness
+
+<details><summary>Show all 115 tools</summary>
 
 - [3D Print Filament Length](https://ajbsystems.co/filament-length-3d-print.html): Find the length of filament from its weight, diameter and density. Free, in your browser, nothing saved.
 - [Amdahl Speedup](https://ajbsystems.co/amdahl-speedup.html): Find the speedup from adding processors from the share of the work that runs in parallel. Free, in your browser, nothing saved.
@@ -1265,7 +1277,11 @@ Categories are grouped automatically by keyword.
 - [Weighted Mean of Three](https://ajbsystems.co/weighted-mean-three.html): Find the weighted mean of three values from the values and their weights. Free, in your browser, nothing saved.
 - [Whitespace Cleaner](https://ajbsystems.co/whitespace-cleaner.html): Remove extra spaces, tabs and blank lines from pasted text. Free, in your browser, nothing saved.
 
+</details>
+
 ## Time and dates
+
+<details><summary>Show all 69 tools</summary>
 
 - [555 Timer Frequency](https://ajbsystems.co/timer-555-astable.html): Find the output frequency of a 555 timer in astable mode from R1 and R2 in kilohms and C in microfarads. Free, in your browser, nothing saved.
 - [555 Timer Pulse Length](https://ajbsystems.co/timer-555-monostable.html): Find the pulse length of a 555 timer in monostable mode from R in kilohms and C in microfarads. Free, in your browser, nothing saved.
@@ -1337,7 +1353,11 @@ Categories are grouped automatically by keyword.
 - [Workday Counter](https://ajbsystems.co/workdays.html): Add workdays to a date or count weekdays between two dates. Free, in your browser, nothing saved.
 - [Zones - What Time Is It There](https://ajbsystems.co/zones.html): Clean live clocks for the places you care about. Free, no account, nothing saved.
 
+</details>
+
 ## Writing and text
+
+<details><summary>Show all 69 tools</summary>
 
 - [Acronym Maker](https://ajbsystems.co/acronym.html): Build an acronym from the first letter of every word. Free, in your browser, nothing saved.
 - [Acronym Maker](https://ajbsystems.co/acronym-maker.html): Turn a phrase into an acronym from the first letter of each word. Free, in your browser, nothing saved.
@@ -1409,7 +1429,11 @@ Categories are grouped automatically by keyword.
 - [Word Clash Minute](https://ajbsystems.co/word-clash-minute.html): Focus game: One full minute of reading against the arrow. Free, in your browser, nothing saved.
 - [Word Frequency Counter](https://ajbsystems.co/word-frequency-counter.html): Count how often each word appears and see the five most used. Free, in your browser, nothing saved.
 
+</details>
+
 ## Home and travel
+
+<details><summary>Show all 26 tools</summary>
 
 - [Arrhenius Rate Constant](https://ajbsystems.co/arrhenius-rate.html): Find a reaction rate constant from the pre-exponential factor, the activation energy in kJ per mole and the temperature in kelvin. Free, in your browser, nothing saved.
 - [Baking Pan Scaling](https://ajbsystems.co/baking-pan-scaling.html): Find the factor to scale a recipe from a round pan to another round pan using their diameters. Free, in your browser, nothing saved.
@@ -1438,7 +1462,11 @@ Categories are grouped automatically by keyword.
 - [Trip CO2](https://ajbsystems.co/trip-co2.html): Estimate the CO2 of a drive in kilograms from the distance in kilometres and grams of CO2 per kilometre for your car. Free, in your browser, nothing saved.
 - [Triple Letter Code](https://ajbsystems.co/triple-letter-code.html): Logic game: Three slots from five letters. Free, in your browser, nothing saved.
 
+</details>
+
 ## Study and learning
+
+<details><summary>Show all 10 tools</summary>
 
 - [Book Value per Share](https://ajbsystems.co/book-value-per-share.html): Find book value per share from shareholder equity and shares outstanding. Free, in your browser, nothing saved.
 - [Element - The Whole Table, Pocket Size](https://ajbsystems.co/element.html): All 118 elements in a real periodic table. Tap any tile for the details. Free, no account.
@@ -1451,7 +1479,11 @@ Categories are grouped automatically by keyword.
 - [Revision Split](https://ajbsystems.co/revision.html): Topics per day to cover everything before the exam. Free, in your browser, nothing saved.
 - [Thermal Stress](https://ajbsystems.co/thermal-stress.html): Find the stress in a bar that cannot expand from the modulus in GPa, expansion coefficient in 1e-6 per K and the temperature change. Free, in your browser, nothing saved.
 
+</details>
+
 ## Developer tools
+
+<details><summary>Show all 7 tools</summary>
 
 - [Audio File Size](https://ajbsystems.co/audio-file-size.html): Find the size of an uncompressed audio file in megabytes from the sample rate, bit depth, channels and length. Free, in your browser, nothing saved.
 - [Colour Harmony Finder](https://ajbsystems.co/colour-harmony-finder.html): Enter a hex colour and get its complement, triad and analogous colours by rotating the hue. Free, in your browser, nothing saved.
@@ -1461,7 +1493,11 @@ Categories are grouped automatically by keyword.
 - [Raw Image Size](https://ajbsystems.co/image-file-size.html): Find the uncompressed size of an image in megabytes from its width, height and bits per pixel. Free, in your browser, nothing saved.
 - [Video File Size](https://ajbsystems.co/video-file-size.html): Find the size of a video in gigabytes from the bitrate in megabits per second and the length in minutes. Free, in your browser, nothing saved.
 
+</details>
+
 ## Other
+
+<details><summary>Show all 280 tools</summary>
 
 - [2 by 2 Eigenvalues](https://ajbsystems.co/eigenvalue-2x2.html): Find the larger eigenvalue of a 2 by 2 matrix. The smaller is in the note. Free, in your browser, nothing saved.
 - [3 by 3 Determinant](https://ajbsystems.co/determinant-3x3.html): Find the determinant of a 3 by 3 matrix. Enter the rows left to right. Free, in your browser, nothing saved.
@@ -1743,6 +1779,8 @@ Categories are grouped automatically by keyword.
 - [Wind Turbine Power](https://ajbsystems.co/wind-turbine-power.html): Estimate the power from a wind turbine from the rotor radius, wind speed and power coefficient. Free, in your browser, nothing saved.
 - [Young Modulus](https://ajbsystems.co/youngs-modulus.html): Find Young modulus from a stress in megapascals and the strain. Free, in your browser, nothing saved.
 - [Z-Score](https://ajbsystems.co/zscore.html): Z-score of a value from the mean and standard deviation. Free, in your browser, nothing saved.
+
+</details>
 
 ---
 Last updated 2026-12-03. Website: https://ajbsystems.co/ . Machine-readable list: [data/tools.json](data/tools.json).
