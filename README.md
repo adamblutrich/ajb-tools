@@ -1,2 +1,1748 @@
-# ajb-tools
-Catalog of free apps, tools and calculators published by AJB Systems (Toronto). Rebuilt nightly from ajbsystems.co.
+# AJB Systems tools
+
+A catalog of the free apps, tools and calculators published by [AJB Systems](https://ajbsystems.co/), founded by Adam Blutrich.
+Everything is free to use. This page is rebuilt automatically from the public [sitemap](https://ajbsystems.co/sitemap.xml) every night, so new products appear here without manual edits.
+
+## Products
+
+- **[Korvek](https://korvek.co/)**: a separate free tool that turns any price into hours of work
+- **[WildWatch](https://wildwatch.ca/)**: an urban wildlife app, in development
+
+## All tools (1693)
+
+| Category | Tools |
+|---|---|
+| [Math and units](#math-and-units) | 877 |
+| [Money and business](#money-and-business) | 240 |
+| [Health and fitness](#health-and-fitness) | 115 |
+| [Time and dates](#time-and-dates) | 69 |
+| [Writing and text](#writing-and-text) | 69 |
+| [Home and travel](#home-and-travel) | 26 |
+| [Study and learning](#study-and-learning) | 10 |
+| [Developer tools](#developer-tools) | 7 |
+| [Other](#other) | 280 |
+
+Categories are grouped automatically by keyword.
+
+## Math and units
+
+- [3D Cross Product Length](https://ajbsystems.co/cross-product-magnitude-3d.html): Find the length of the cross product of two three dimensional vectors, which is the area of the parallelogram they span. Free, in your browser, nothing saved.
+- [Acceleration from Speeds](https://ajbsystems.co/acceleration-from-speeds.html): Find acceleration from a start speed, an end speed and the time. Free, in your browser, nothing saved.
+- [Acceleration on a Slope](https://ajbsystems.co/incline-acceleration.html): Find the acceleration of an object on a slope from the angle and the friction coefficient. Free, in your browser, nothing saved.
+- [Acres to Hectares](https://ajbsystems.co/acres-to-hectares.html): Convert acres to hectares. Free, in your browser, nothing saved.
+- [Acres to Square Centimetres](https://ajbsystems.co/acres-to-square-centimetres.html): Convert acres to square centimetres. Free, in your browser, nothing saved.
+- [Acres to Square Inches](https://ajbsystems.co/acres-to-square-inches.html): Convert acres to square inches. Free, in your browser, nothing saved.
+- [Acres to Square Kilometres](https://ajbsystems.co/acres-to-square-kilometres.html): Convert acres to square kilometres. Free, in your browser, nothing saved.
+- [Acres to Square Metres](https://ajbsystems.co/acres-to-square-metres.html): Convert acres to square metres. Free, in your browser, nothing saved.
+- [Acres to Square Miles](https://ajbsystems.co/acres-to-square-miles.html): Convert acres to square miles. Free, in your browser, nothing saved.
+- [Acres to Square Yards](https://ajbsystems.co/acres-to-square-yards.html): Convert acres to square yards. Free, in your browser, nothing saved.
+- [ADC Step Size](https://ajbsystems.co/adc-step-size.html): Find the voltage step of an analogue to digital converter from the reference voltage and the number of bits. Free, in your browser, nothing saved.
+- [Add Up Hours and Minutes](https://ajbsystems.co/add-up-hours-and-minutes.html): Add a list of durations written as hours:minutes, one per line, such as a week of work or a playlist. Free, in your browser, nothing saved.
+- [Add Up Times](https://ajbsystems.co/timesum.html): Add a list of h:mm durations. Free, in your browser, nothing saved.
+- [Addition Sprint](https://ajbsystems.co/addition-sprint.html): Maths game: Add as many pairs as you can in 60 seconds. Free, in your browser, nothing saved.
+- [Aircraft Turn Radius](https://ajbsystems.co/aircraft-turn-radius.html): Find the radius of a level turn from the true airspeed in knots and the bank angle. Free, in your browser, nothing saved.
+- [Airy Disk Diameter](https://ajbsystems.co/airy-disk-diameter.html): Find the diameter of the diffraction blur spot in micrometres from the wavelength in nanometres and the f number. Free, in your browser, nothing saved.
+- [Alcohol from Gravity](https://ajbsystems.co/abv-from-gravity.html): Estimate alcohol by volume from the original and final gravity. Free, in your browser, nothing saved.
+- [Angle Between 3D Vectors](https://ajbsystems.co/angle-between-3d-vectors.html): Find the angle in degrees between two three dimensional vectors. Free, in your browser, nothing saved.
+- [Angle Between Two Vectors](https://ajbsystems.co/angle-between-vectors-2d.html): Find the angle between two flat vectors in degrees. Free, in your browser, nothing saved.
+- [Angle Units](https://ajbsystems.co/angleunits.html): Convert an angle between degrees, radians and gradians. Free, in your browser, nothing saved.
+- [Angular Size](https://ajbsystems.co/angular-size.html): Find the angle an object covers in the sky in arcseconds from its size and distance, in the same unit. Free, in your browser, nothing saved.
+- [Arc Length](https://ajbsystems.co/arc-length.html): Find the length of a circle arc from its radius and angle in degrees. Free, in your browser, nothing saved.
+- [Area of a Circle](https://ajbsystems.co/area-of-a-circle.html): Find the area of a circle from its radius. Free, in your browser, nothing saved.
+- [Area of a Circle Sector](https://ajbsystems.co/area-of-a-sector.html): Find the area and arc length of a circle sector from its radius and angle in degrees. Free, in your browser, nothing saved.
+- [Area of a Parallelogram](https://ajbsystems.co/area-of-a-parallelogram.html): Find the area of a parallelogram from its base and height. Free, in your browser, nothing saved.
+- [Area of a Rectangle](https://ajbsystems.co/area-of-a-rectangle.html): Find the area, perimeter and diagonal of a rectangle. Free, in your browser, nothing saved.
+- [Area of a Regular Hexagon](https://ajbsystems.co/area-of-a-regular-hexagon.html): Find the area and perimeter of a regular hexagon from its side length. Free, in your browser, nothing saved.
+- [Area of a Regular Octagon](https://ajbsystems.co/area-of-a-regular-octagon.html): Find the area and perimeter of a regular octagon from its side length. Free, in your browser, nothing saved.
+- [Area of a Regular Pentagon](https://ajbsystems.co/area-of-a-regular-pentagon.html): Find the area and perimeter of a regular pentagon from its side length. Free, in your browser, nothing saved.
+- [Area of a Rhombus](https://ajbsystems.co/area-of-a-rhombus.html): Find the area of a rhombus from its two diagonals. Free, in your browser, nothing saved.
+- [Area of a Ring](https://ajbsystems.co/area-of-a-ring.html): Find the area of a flat ring (annulus) from its outer and inner radius. Free, in your browser, nothing saved.
+- [Area of a Trapezoid](https://ajbsystems.co/area-of-a-trapezoid.html): Find the area of a trapezoid from its two parallel sides and height. Free, in your browser, nothing saved.
+- [Area of a Triangle](https://ajbsystems.co/area-of-a-triangle.html): Find the area of a triangle from its base and height. Free, in your browser, nothing saved.
+- [Area of an Ellipse](https://ajbsystems.co/area-of-an-ellipse.html): Find the area of an ellipse from its two semi-axes. Free, in your browser, nothing saved.
+- [Aspect Ratio Scaler](https://ajbsystems.co/aspect-ratio-scaler.html): Find the new height when you resize an image or video to a new width while keeping its aspect ratio. Free, in your browser, nothing saved.
+- [Asset Turnover Ratio](https://ajbsystems.co/asset-turnover.html): Find asset turnover from net sales and average total assets. Free, in your browser, nothing saved.
+- [Atmospheres to Bar](https://ajbsystems.co/atmospheres-to-bar.html): Convert atmospheres to bar. Free, in your browser, nothing saved.
+- [Atmospheres to Kilopascals](https://ajbsystems.co/atmospheres-to-kilopascals.html): Convert atmospheres to kilopascals. Free, in your browser, nothing saved.
+- [Atmospheres to Millimetres Of Mercury](https://ajbsystems.co/atmospheres-to-millimetres-of-mercury.html): Convert atmospheres to millimetres of mercury. Free, in your browser, nothing saved.
+- [Atmospheres to Pascals](https://ajbsystems.co/atmospheres-to-pascals.html): Convert atmospheres to pascals. Free, in your browser, nothing saved.
+- [Atmospheres to Pounds Per Square Inch](https://ajbsystems.co/atmospheres-to-pounds-per-square-inch.html): Convert atmospheres to pounds per square inch. Free, in your browser, nothing saved.
+- [Average Memory Access Time](https://ajbsystems.co/average-memory-access-time.html): Find the average memory access time from the hit time, the miss rate and the miss penalty. Free, in your browser, nothing saved.
+- [Average Speed](https://ajbsystems.co/avgspeed.html): Average speed from a distance and a time. Free, in your browser, nothing saved.
+- [Average Word Length](https://ajbsystems.co/average-word-length.html): Find the average word length and the longest word in a text. Free, in your browser, nothing saved.
+- [Backward Digit Span](https://ajbsystems.co/backward-digit-span.html): Memory game: Type the number in reverse. Free, in your browser, nothing saved.
+- [Bacteria Growth](https://ajbsystems.co/bacteria-growth.html): Find the population after a time from the starting count, the doubling time and the elapsed time (same unit). Free, in your browser, nothing saved.
+- [Banked Curve Speed](https://ajbsystems.co/banked-curve-speed.html): Find the speed that a banked curve suits from the curve radius and the bank angle. Free, in your browser, nothing saved.
+- [Bar Length in Seconds](https://ajbsystems.co/beats-per-bar-length.html): Find how long one bar lasts from the tempo and the number of beats per bar. Free, in your browser, nothing saved.
+- [Bar to Atmospheres](https://ajbsystems.co/bar-to-atmospheres.html): Convert bar to atmospheres. Free, in your browser, nothing saved.
+- [Bar to Kilopascals](https://ajbsystems.co/bar-to-kilopascals.html): Convert bar to kilopascals. Free, in your browser, nothing saved.
+- [Bar to Millimetres Of Mercury](https://ajbsystems.co/bar-to-millimetres-of-mercury.html): Convert bar to millimetres of mercury. Free, in your browser, nothing saved.
+- [Bar to Pascals](https://ajbsystems.co/bar-to-pascals.html): Convert bar to pascals. Free, in your browser, nothing saved.
+- [Bar to Pounds Per Square Inch](https://ajbsystems.co/bar-to-pounds-per-square-inch.html): Convert bar to pounds per square inch. Free, in your browser, nothing saved.
+- [Base Converter](https://ajbsystems.co/radix.html): Convert a number between binary, octal, decimal and hex. Free, in your browser, nothing saved.
+- [Batting Average Calculator](https://ajbsystems.co/batting-average.html): Find a baseball batting average from hits and at bats. Free, in your browser, nothing saved.
+- [Beam Deflection, Centre Load](https://ajbsystems.co/beam-deflection-centre-load.html): Find the deflection at the middle of a simply supported beam from the load, span, modulus and second moment of area. Free, in your browser, nothing saved.
+- [Beer Lambert Law](https://ajbsystems.co/beer-lambert-absorbance.html): Find the absorbance from the molar absorptivity, path length in centimetres and concentration in moles per litre. Free, in your browser, nothing saved.
+- [Bending Stress](https://ajbsystems.co/bending-stress.html): Find the bending stress from the moment in newton metres, the distance to the outer fibre in millimetres and the second moment of area in cm4. Free, in your browser, nothing saved.
+- [Big Addition Sprint](https://ajbsystems.co/big-addition-sprint.html): Maths game: Two digit sums, 45 seconds. Free, in your browser, nothing saved.
+- [Big Times Table Sprint](https://ajbsystems.co/big-times-table-sprint.html): Maths game: Tables up to 12. Free, in your browser, nothing saved.
+- [Bike Gear Ratio](https://ajbsystems.co/gearratio.html): Gear ratio and speed from chainring, cog and cadence. Free, in your browser, nothing saved.
+- [Binomial Mean and Spread](https://ajbsystems.co/binomial-mean-and-spread.html): Find the expected number of successes and the standard deviation for n trials with a chance of success on each trial. Free, in your browser, nothing saved.
+- [Bits Needed](https://ajbsystems.co/bits-needed-for-values.html): Find how many bits are needed to give each of a number of values its own code. Free, in your browser, nothing saved.
+- [Bowling Average](https://ajbsystems.co/bowling-average.html): Find your bowling average from the total pins and the games played. Free, in your browser, nothing saved.
+- [Box Volume](https://ajbsystems.co/boxvolume.html): Volume and surface area of a rectangular box. Free, in your browser, nothing saved.
+- [Boyle Law](https://ajbsystems.co/boyles-law.html): Find the new pressure of a gas when its volume changes at the same temperature. Free, in your browser, nothing saved.
+- [Brix to Specific Gravity](https://ajbsystems.co/brix-to-specific-gravity.html): Convert a Brix reading to specific gravity. Free, in your browser, nothing saved.
+- [BTU to Joules](https://ajbsystems.co/btu-to-joules.html): Convert BTU to joules. Free, in your browser, nothing saved.
+- [BTU to Kilojoules](https://ajbsystems.co/btu-to-kilojoules.html): Convert BTU to kilojoules. Free, in your browser, nothing saved.
+- [BTU to Kilowatt Hours](https://ajbsystems.co/btu-to-kilowatt-hours.html): Convert BTU to kilowatt hours. Free, in your browser, nothing saved.
+- [BTU to Watt Hours](https://ajbsystems.co/btu-to-watt-hours.html): Convert BTU to watt hours. Free, in your browser, nothing saved.
+- [Buffer pH](https://ajbsystems.co/henderson-hasselbalch.html): Find the pH of a buffer from the pKa and the concentrations of the base and the acid. Free, in your browser, nothing saved.
+- [Buoyant Force Calculator](https://ajbsystems.co/buoyant-force.html): Find the buoyant force on an object from the liquid density in kg/m3 and the volume submerged in cubic metres. Free, in your browser, nothing saved.
+- [Camera Field of View](https://ajbsystems.co/field-of-view.html): Find the angle of view from the sensor width and the focal length in millimetres. Free, in your browser, nothing saved.
+- [Cartesian to Polar](https://ajbsystems.co/cartesian-to-polar.html): Convert x and y coordinates to a radius and an angle in degrees. Free, in your browser, nothing saved.
+- [Catalan Number](https://ajbsystems.co/catalan-number.html): Find the nth Catalan number, which counts balanced bracket strings and many other structures. Free, in your browser, nothing saved.
+- [Celsius to Fahrenheit](https://ajbsystems.co/celsius-to-fahrenheit.html): Convert Celsius to Fahrenheit. Free, in your browser, nothing saved.
+- [Celsius to Kelvin](https://ajbsystems.co/celsius-to-kelvin.html): Convert Celsius to Kelvin. Free, in your browser, nothing saved.
+- [Centimetres to Inches](https://ajbsystems.co/centimetres-to-inches.html): Convert centimetres to inches. Free, in your browser, nothing saved.
+- [Centimetres to Kilometres](https://ajbsystems.co/centimetres-to-kilometres.html): Convert centimetres to kilometres. Free, in your browser, nothing saved.
+- [Centimetres to Metres](https://ajbsystems.co/centimetres-to-metres.html): Convert centimetres to metres. Free, in your browser, nothing saved.
+- [Centimetres to Miles](https://ajbsystems.co/centimetres-to-miles.html): Convert centimetres to miles. Free, in your browser, nothing saved.
+- [Centimetres to Millimetres](https://ajbsystems.co/centimetres-to-millimetres.html): Convert centimetres to millimetres. Free, in your browser, nothing saved.
+- [Centimetres to Nautical Miles](https://ajbsystems.co/centimetres-to-nautical-miles.html): Convert centimetres to nautical miles. Free, in your browser, nothing saved.
+- [Centimetres to Yards](https://ajbsystems.co/centimetres-to-yards.html): Convert centimetres to yards. Free, in your browser, nothing saved.
+- [Centripetal Force Calculator](https://ajbsystems.co/centripetal-force.html): Find the centripetal force and acceleration for an object moving in a circle. Free, in your browser, nothing saved.
+- [Character Code Lookup](https://ajbsystems.co/character-code-lookup.html): Find the Unicode code number of each character in a short text, up to 20 characters. Free, in your browser, nothing saved.
+- [Charles Law](https://ajbsystems.co/charles-law.html): Find the new volume of a gas when its temperature changes at the same pressure. Use kelvin. Free, in your browser, nothing saved.
+- [Chord Length of a Circle](https://ajbsystems.co/chord-length.html): Find the length of a chord from the circle radius and the angle at the centre in degrees. Free, in your browser, nothing saved.
+- [CIDR Host Count Calculator](https://ajbsystems.co/cidr-host-count.html): Find the number of addresses and usable hosts in an IPv4 network from its CIDR prefix length. Free, in your browser, nothing saved.
+- [Circle Measures](https://ajbsystems.co/circle.html): Radius, diameter, circumference and area from any one. Free, in your browser, nothing saved.
+- [Circle Radius from Area](https://ajbsystems.co/radius-from-circle-area.html): Find the radius and circumference of a circle from its area. Free, in your browser, nothing saved.
+- [Circle Segment Area](https://ajbsystems.co/circle-segment-area.html): Find the area of a circle segment from the radius and the central angle in degrees. Free, in your browser, nothing saved.
+- [Circle Through Three Points](https://ajbsystems.co/circle-through-three-points.html): Find the radius of the circle through three points from their coordinates. Free, in your browser, nothing saved.
+- [Circumference of a Circle](https://ajbsystems.co/circumference-of-a-circle.html): Find the circumference of a circle from its radius. Free, in your browser, nothing saved.
+- [Climbing Rate VAM](https://ajbsystems.co/climbing-rate-vam.html): Find the average climbing rate in metres per hour from the height gained and the time in minutes. Free, in your browser, nothing saved.
+- [Clock Hand Angle](https://ajbsystems.co/clockangle.html): The smaller angle between the hour and minute hands. Free, in your browser, nothing saved.
+- [Code Case Converter](https://ajbsystems.co/code-case-converter.html): Turn a phrase or an identifier into snake_case, kebab-case, camelCase, PascalCase and CONSTANT_CASE. Free, in your browser, nothing saved.
+- [Coin Streak Odds](https://ajbsystems.co/coinstreak.html): Odds and expected flips for a streak of heads. Free, in your browser, nothing saved.
+- [Coinflip - Settle It Beautifully](https://ajbsystems.co/coinflip.html): A gold coin for the decisions that do not deserve a meeting. Free, no account, nothing saved.
+- [Complex Number Modulus](https://ajbsystems.co/complex-modulus.html): Find the modulus of a complex number a + bi. The angle is in the note. Free, in your browser, nothing saved.
+- [Complex Number Product](https://ajbsystems.co/complex-product.html): Find the real part of the product of two complex numbers a + bi and c + di. The imaginary part is in the note. Free, in your browser, nothing saved.
+- [Compton Wavelength Shift](https://ajbsystems.co/compton-wavelength-shift.html): Find the shift in wavelength of a scattered photon from the scattering angle. Free, in your browser, nothing saved.
+- [Concrete Volume](https://ajbsystems.co/concrete.html): Concrete volume for a slab with an optional extra. Free, in your browser, nothing saved.
+- [Cone Frustum Volume](https://ajbsystems.co/volume-of-a-frustum.html): Find the volume of a cone frustum from its two radii and its height. Free, in your browser, nothing saved.
+- [Cone Solid Angle](https://ajbsystems.co/cone-solid-angle.html): Find the solid angle of a cone from its half angle. Free, in your browser, nothing saved.
+- [Cone Surface Area](https://ajbsystems.co/surface-area-of-a-cone.html): Find the surface area of a cone from its radius and height. Free, in your browser, nothing saved.
+- [Contrast - Check Text Colors Against WCAG](https://ajbsystems.co/contrast.html): Two colors in, the exact ratio and pass grades out. For readable, accessible design. Free, no account.
+- [Cooking Volumes](https://ajbsystems.co/cookingvol.html): Convert cooking volumes between US cups, tablespoons, teaspoons and millilitres. Free, in your browser, nothing saved.
+- [Coupon Collector](https://ajbsystems.co/coupon-collector.html): Find the average number of random draws needed to see all n types at least once. Free, in your browser, nothing saved.
+- [Critical Angle](https://ajbsystems.co/critical-angle.html): Find the critical angle from the refractive index of the denser and the lighter material. Free, in your browser, nothing saved.
+- [Cube Edge from Volume](https://ajbsystems.co/cube-edge-from-volume.html): Find the edge length of a cube from its volume. Free, in your browser, nothing saved.
+- [Cuboid Surface Area](https://ajbsystems.co/surface-area-of-a-cuboid.html): Find the surface area of a box from its length, width and height. Free, in your browser, nothing saved.
+- [Cups of Agave Syrup to Grams](https://ajbsystems.co/cups-of-agave-syrup-to-grams.html): Convert cups of agave syrup to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of All Purpose Flour to Grams](https://ajbsystems.co/cups-of-all-purpose-flour-to-grams.html): Convert cups of all purpose flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Almond Butter to Grams](https://ajbsystems.co/cups-of-almond-butter-to-grams.html): Convert cups of almond butter to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Almond Flour to Grams](https://ajbsystems.co/cups-of-almond-flour-to-grams.html): Convert cups of almond flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Applesauce to Grams](https://ajbsystems.co/cups-of-applesauce-to-grams.html): Convert cups of applesauce to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Bread Flour to Grams](https://ajbsystems.co/cups-of-bread-flour-to-grams.html): Convert cups of bread flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Brown Sugar to Grams](https://ajbsystems.co/cups-of-brown-sugar-to-grams.html): Convert cups of brown sugar to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Bulgur to Grams](https://ajbsystems.co/cups-of-bulgur-to-grams.html): Convert cups of bulgur to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Buttermilk to Grams](https://ajbsystems.co/cups-of-buttermilk-to-grams.html): Convert cups of buttermilk to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Cacao Nibs to Grams](https://ajbsystems.co/cups-of-cacao-nibs-to-grams.html): Convert cups of cacao nibs to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Cake Flour to Grams](https://ajbsystems.co/cups-of-cake-flour-to-grams.html): Convert cups of cake flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Cashews to Grams](https://ajbsystems.co/cups-of-cashews-to-grams.html): Convert cups of cashews to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Chia Seeds to Grams](https://ajbsystems.co/cups-of-chia-seeds-to-grams.html): Convert cups of chia seeds to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Chickpea Flour to Grams](https://ajbsystems.co/cups-of-chickpea-flour-to-grams.html): Convert cups of chickpea flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Chocolate Chips to Grams](https://ajbsystems.co/cups-of-chocolate-chips-to-grams.html): Convert cups of chocolate chips to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Chopped Dates to Grams](https://ajbsystems.co/cups-of-chopped-dates-to-grams.html): Convert cups of chopped dates to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Chopped Walnuts to Grams](https://ajbsystems.co/cups-of-chopped-walnuts-to-grams.html): Convert cups of chopped walnuts to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Cocoa Powder to Grams](https://ajbsystems.co/cups-of-cocoa-powder-to-grams.html): Convert cups of cocoa powder to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Coconut Flour to Grams](https://ajbsystems.co/cups-of-coconut-flour-to-grams.html): Convert cups of coconut flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Coconut Oil to Grams](https://ajbsystems.co/cups-of-coconut-oil-to-grams.html): Convert cups of coconut oil to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Coconut Sugar to Grams](https://ajbsystems.co/cups-of-coconut-sugar-to-grams.html): Convert cups of coconut sugar to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Condensed Milk to Grams](https://ajbsystems.co/cups-of-condensed-milk-to-grams.html): Convert cups of condensed milk to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Corn Syrup to Grams](https://ajbsystems.co/cups-of-corn-syrup-to-grams.html): Convert cups of corn syrup to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Cornmeal to Grams](https://ajbsystems.co/cups-of-cornmeal-to-grams.html): Convert cups of cornmeal to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Cornstarch to Grams](https://ajbsystems.co/cups-of-cornstarch-to-grams.html): Convert cups of cornstarch to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Cream Cheese to Grams](https://ajbsystems.co/cups-of-cream-cheese-to-grams.html): Convert cups of cream cheese to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Currants to Grams](https://ajbsystems.co/cups-of-currants-to-grams.html): Convert cups of currants to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Demerara Sugar to Grams](https://ajbsystems.co/cups-of-demerara-sugar-to-grams.html): Convert cups of demerara sugar to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Evaporated Milk to Grams](https://ajbsystems.co/cups-of-evaporated-milk-to-grams.html): Convert cups of evaporated milk to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Flaxseed to Grams](https://ajbsystems.co/cups-of-flaxseed-to-grams.html): Convert cups of flaxseed to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Ghee to Grams](https://ajbsystems.co/cups-of-ghee-to-grams.html): Convert cups of ghee to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Granulated Sugar to Grams](https://ajbsystems.co/cups-of-granulated-sugar-to-grams.html): Convert cups of granulated sugar to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Hazelnuts to Grams](https://ajbsystems.co/cups-of-hazelnuts-to-grams.html): Convert cups of hazelnuts to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Heavy Cream to Grams](https://ajbsystems.co/cups-of-heavy-cream-to-grams.html): Convert cups of heavy cream to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Jam to Grams](https://ajbsystems.co/cups-of-jam-to-grams.html): Convert cups of jam to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Lard to Grams](https://ajbsystems.co/cups-of-lard-to-grams.html): Convert cups of lard to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Long Grain Rice to Grams](https://ajbsystems.co/cups-of-long-grain-rice-to-grams.html): Convert cups of long grain rice to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Maple Syrup to Grams](https://ajbsystems.co/cups-of-maple-syrup-to-grams.html): Convert cups of maple syrup to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Mascarpone to Grams](https://ajbsystems.co/cups-of-mascarpone-to-grams.html): Convert cups of mascarpone to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Mashed Banana to Grams](https://ajbsystems.co/cups-of-mashed-banana-to-grams.html): Convert cups of mashed banana to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Mayonnaise to Grams](https://ajbsystems.co/cups-of-mayonnaise-to-grams.html): Convert cups of mayonnaise to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Milk to Grams](https://ajbsystems.co/cups-of-milk-to-grams.html): Convert cups of milk to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Molasses to Grams](https://ajbsystems.co/cups-of-molasses-to-grams.html): Convert cups of molasses to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Oat Flour to Grams](https://ajbsystems.co/cups-of-oat-flour-to-grams.html): Convert cups of oat flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Olive Oil to Grams](https://ajbsystems.co/cups-of-olive-oil-to-grams.html): Convert cups of olive oil to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Pastry Flour to Grams](https://ajbsystems.co/cups-of-pastry-flour-to-grams.html): Convert cups of pastry flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Peanut Butter to Grams](https://ajbsystems.co/cups-of-peanut-butter-to-grams.html): Convert cups of peanut butter to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Peanuts to Grams](https://ajbsystems.co/cups-of-peanuts-to-grams.html): Convert cups of peanuts to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Pine Nuts to Grams](https://ajbsystems.co/cups-of-pine-nuts-to-grams.html): Convert cups of pine nuts to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Potato Starch to Grams](https://ajbsystems.co/cups-of-potato-starch-to-grams.html): Convert cups of potato starch to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Powdered Sugar to Grams](https://ajbsystems.co/cups-of-powdered-sugar-to-grams.html): Convert cups of powdered sugar to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Pumpkin Puree to Grams](https://ajbsystems.co/cups-of-pumpkin-puree-to-grams.html): Convert cups of pumpkin puree to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Pumpkin Seeds to Grams](https://ajbsystems.co/cups-of-pumpkin-seeds-to-grams.html): Convert cups of pumpkin seeds to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Quinoa to Grams](https://ajbsystems.co/cups-of-quinoa-to-grams.html): Convert cups of quinoa to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Raisins to Grams](https://ajbsystems.co/cups-of-raisins-to-grams.html): Convert cups of raisins to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Rice Flour to Grams](https://ajbsystems.co/cups-of-rice-flour-to-grams.html): Convert cups of rice flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Ricotta to Grams](https://ajbsystems.co/cups-of-ricotta-to-grams.html): Convert cups of ricotta to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Rolled Oats to Grams](https://ajbsystems.co/cups-of-rolled-oats-to-grams.html): Convert cups of rolled oats to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Self Rising Flour to Grams](https://ajbsystems.co/cups-of-self-rising-flour-to-grams.html): Convert cups of self rising flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Semolina to Grams](https://ajbsystems.co/cups-of-semolina-to-grams.html): Convert cups of semolina to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Sesame Seeds to Grams](https://ajbsystems.co/cups-of-sesame-seeds-to-grams.html): Convert cups of sesame seeds to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Shortening to Grams](https://ajbsystems.co/cups-of-shortening-to-grams.html): Convert cups of shortening to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Sour Cream to Grams](https://ajbsystems.co/cups-of-sour-cream-to-grams.html): Convert cups of sour cream to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Spelt Flour to Grams](https://ajbsystems.co/cups-of-spelt-flour-to-grams.html): Convert cups of spelt flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Steel Cut Oats to Grams](https://ajbsystems.co/cups-of-steel-cut-oats-to-grams.html): Convert cups of steel cut oats to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Sunflower Seeds to Grams](https://ajbsystems.co/cups-of-sunflower-seeds-to-grams.html): Convert cups of sunflower seeds to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Tahini to Grams](https://ajbsystems.co/cups-of-tahini-to-grams.html): Convert cups of tahini to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Tapioca Starch to Grams](https://ajbsystems.co/cups-of-tapioca-starch-to-grams.html): Convert cups of tapioca starch to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Turbinado Sugar to Grams](https://ajbsystems.co/cups-of-turbinado-sugar-to-grams.html): Convert cups of turbinado sugar to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Vegetable Oil to Grams](https://ajbsystems.co/cups-of-vegetable-oil-to-grams.html): Convert cups of vegetable oil to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Whole Almonds to Grams](https://ajbsystems.co/cups-of-whole-almonds-to-grams.html): Convert cups of whole almonds to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Whole Pecans to Grams](https://ajbsystems.co/cups-of-whole-pecans-to-grams.html): Convert cups of whole pecans to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Whole Wheat Flour to Grams](https://ajbsystems.co/cups-of-whole-wheat-flour-to-grams.html): Convert cups of whole wheat flour to grams, with ounces. Free, in your browser, nothing saved.
+- [Cups of Yogurt to Grams](https://ajbsystems.co/cups-of-yogurt-to-grams.html): Convert cups of yogurt to grams, with ounces. Free, in your browser, nothing saved.
+- [Curtain Fabric Needed](https://ajbsystems.co/fabric-yardage-curtain.html): Find the fabric in metres for curtains from the drop, width, fullness and number of panels, with 30 cm for hems. Free, in your browser, nothing saved.
+- [Customer Lifetime](https://ajbsystems.co/customer-lifetime-months.html): Find the average customer lifetime in months from the monthly churn rate. Free, in your browser, nothing saved.
+- [Customer Lifetime Value](https://ajbsystems.co/customer-lifetime-value.html): Find customer lifetime value from average order value, orders per year, years as a customer and gross margin. Free, in your browser, nothing saved.
+- [Cyclic Quadrilateral Area](https://ajbsystems.co/cyclic-quadrilateral-area.html): Find the area of a four sided shape whose corners lie on a circle from its four sides. Free, in your browser, nothing saved.
+- [Cycling Aero Power](https://ajbsystems.co/cycling-aero-power.html): Find the power spent on air drag from the drag area CdA, the speed and the air density. Free, in your browser, nothing saved.
+- [Cycling Energy Burn](https://ajbsystems.co/cycling-energy-burn.html): Estimate food energy spent on a ride from the average power in watts and the hours, at 24 percent efficiency. Free, in your browser, nothing saved.
+- [Day Length](https://ajbsystems.co/day-length.html): Estimate the hours of daylight from the latitude and the day of the year (1 to 366), between the polar circles. Free, in your browser, nothing saved.
+- [Day of the Year](https://ajbsystems.co/dayofyear.html): Day number of a date within its year and days left. Free, in your browser, nothing saved.
+- [Days in a Month](https://ajbsystems.co/monthlength.html): Number of days in any month of any year. Free, in your browser, nothing saved.
+- [Days Sales Outstanding](https://ajbsystems.co/days-sales-outstanding.html): Find days sales outstanding from accounts receivable, credit sales and the number of days in the period. Free, in your browser, nothing saved.
+- [Days to Hours](https://ajbsystems.co/days-to-hours.html): Convert days to hours. Free, in your browser, nothing saved.
+- [Days to Milliseconds](https://ajbsystems.co/days-to-milliseconds.html): Convert days to milliseconds. Free, in your browser, nothing saved.
+- [Days to Minutes](https://ajbsystems.co/days-to-minutes.html): Convert days to minutes. Free, in your browser, nothing saved.
+- [Days to Seconds](https://ajbsystems.co/days-to-seconds.html): Convert days to seconds. Free, in your browser, nothing saved.
+- [Days to Weeks](https://ajbsystems.co/days-to-weeks.html): Convert days to weeks. Free, in your browser, nothing saved.
+- [Deadline - One Date, Huge](https://ajbsystems.co/deadline.html): A single deadline in numbers too big to ignore. Free, no account, saved only on your device.
+- [Decibels to Power Ratio](https://ajbsystems.co/decibels-to-power-ratio.html): Convert decibels to a power ratio. Free, in your browser, nothing saved.
+- [Decimal Hours](https://ajbsystems.co/decimaltime.html): Convert h:mm to decimal hours and back. Free, in your browser, nothing saved.
+- [Deck Boards](https://ajbsystems.co/deckboards.html): Number of deck boards for a given width and gap. Free, in your browser, nothing saved.
+- [Defects per Million Opportunities](https://ajbsystems.co/defects-per-million.html): Find DPMO from the defects found, the units checked and the opportunities for a defect in each unit. Free, in your browser, nothing saved.
+- [Density](https://ajbsystems.co/density.html): Density from mass and volume. Free, in your browser, nothing saved.
+- [Depth of Field](https://ajbsystems.co/depth-of-field-total.html): Find the total depth of field in metres from the focal length in millimetres, the f number, the focus distance in metres and the circle of confusion in millimetres. Free, in your browser, nothing saved.
+- [Descent Rate for a Glide Angle](https://ajbsystems.co/descent-rate-for-angle.html): Find the descent rate needed to hold a descent angle at a given ground speed. Free, in your browser, nothing saved.
+- [Diagonal of a Rectangle](https://ajbsystems.co/diagonal-of-a-rectangle.html): Find the diagonal of a rectangle from its length and width. Free, in your browser, nothing saved.
+- [Dice - Any Sides, No Arguments](https://ajbsystems.co/dice.html): Dice for board games, any number of sides, up to four at once. Free, no account.
+- [Dice Sum Odds](https://ajbsystems.co/diceodds.html): Probability of rolling a target total with several dice. Free, in your browser, nothing saved.
+- [Diffraction Grating Angle](https://ajbsystems.co/diffraction-grating-angle.html): Find the angle of a bright line from the order, wavelength in nanometres and line spacing in micrometres. Free, in your browser, nothing saved.
+- [Digit Span Test](https://ajbsystems.co/digit-span-test.html): Memory game: Memorise the number, then type it. Free, in your browser, nothing saved.
+- [Digital Root](https://ajbsystems.co/digital-root.html): Find the digital root of a whole number. Free, in your browser, nothing saved.
+- [Division Sprint](https://ajbsystems.co/division-sprint.html): Maths game: Whole number division in 60 seconds. Free, in your browser, nothing saved.
+- [DNA Concentration](https://ajbsystems.co/dna-concentration.html): Find double stranded DNA concentration from the absorbance at 260 nm and the dilution factor. Free, in your browser, nothing saved.
+- [Dodecahedron Volume](https://ajbsystems.co/volume-of-a-regular-dodecahedron.html): Find the volume of a regular dodecahedron from its edge length. Free, in your browser, nothing saved.
+- [Downtime from Availability](https://ajbsystems.co/downtime-from-availability.html): Find the yearly downtime allowed by an availability percentage such as 99.9. Free, in your browser, nothing saved.
+- [Drag Force](https://ajbsystems.co/drag-force.html): Find the drag force from the air density, speed, drag coefficient and frontal area. Free, in your browser, nothing saved.
+- [Drawdown Recovery Gain](https://ajbsystems.co/drawdown-recovery-gain.html): Find the gain needed to get back to even after a percent loss. Free, in your browser, nothing saved.
+- [Drywall Sheets](https://ajbsystems.co/drywall-sheets.html): Find how many drywall sheets you need from the area, a waste allowance and the sheet size. Free, in your browser, nothing saved.
+- [Duct Air Velocity](https://ajbsystems.co/duct-air-velocity.html): Find air speed in a duct from the airflow in CFM and the duct area in square inches. Free, in your browser, nothing saved.
+- [Earnings per Share](https://ajbsystems.co/earnings-per-share.html): Find earnings per share from net income, preferred dividends and average shares. Free, in your browser, nothing saved.
+- [Earthquake Energy Ratio](https://ajbsystems.co/earthquake-energy-ratio.html): Find how many times more energy a bigger earthquake releases from the two magnitudes. Free, in your browser, nothing saved.
+- [Efficiency](https://ajbsystems.co/efficiency-percent.html): Find efficiency from the useful output and the energy put in. Free, in your browser, nothing saved.
+- [Employee Turnover Rate](https://ajbsystems.co/employee-turnover-rate.html): Find the employee turnover rate from employees who left and average headcount. Free, in your browser, nothing saved.
+- [Engine Displacement](https://ajbsystems.co/engine-displacement.html): Find engine displacement in litres from the bore and stroke in millimetres and the number of cylinders. Free, in your browser, nothing saved.
+- [Even Number Hunt](https://ajbsystems.co/even-number-hunt.html): Speed puzzle: Tap the even numbers 2 to 32 in order. Free, in your browser, nothing saved.
+- [Exponential Waiting Probability](https://ajbsystems.co/exponential-probability.html): Find the chance an event with a given average rate has happened by time t. Free, in your browser, nothing saved.
+- [Exposure Value Calculator](https://ajbsystems.co/exposure-value.html): Find the exposure value (EV) from the f-number and shutter time in seconds. Free, in your browser, nothing saved.
+- [F Stop Light Ratio](https://ajbsystems.co/f-stop-light-ratio.html): Find how many times less light reaches the sensor when you change from one f number to another. Free, in your browser, nothing saved.
+- [Factorial Calculator](https://ajbsystems.co/factorial-calculator.html): Find the factorial of a whole number from 0 to 170. Free, in your browser, nothing saved.
+- [Fahrenheit to Celsius](https://ajbsystems.co/fahrenheit-to-celsius.html): Convert Fahrenheit to Celsius. Free, in your browser, nothing saved.
+- [Fahrenheit to Kelvin](https://ajbsystems.co/fahrenheit-to-kelvin.html): Convert Fahrenheit to Kelvin. Free, in your browser, nothing saved.
+- [Fence Posts](https://ajbsystems.co/fenceposts.html): Number of posts and exact spacing for a fence. Free, in your browser, nothing saved.
+- [Fewest Coins](https://ajbsystems.co/changecoins.html): The fewest US coins that make an amount. Free, in your browser, nothing saved.
+- [Fibonacci Number](https://ajbsystems.co/fibonacci.html): The nth Fibonacci number and the golden ratio check. Free, in your browser, nothing saved.
+- [File Size Units](https://ajbsystems.co/bytesize.html): Convert bytes to KB, MB, GB with binary and decimal units. Free, in your browser, nothing saved.
+- [Five Slot Number Code](https://ajbsystems.co/five-slot-number-code.html): Logic game: Five slots, numbers 1 to 8. Free, in your browser, nothing saved.
+- [Flash Range](https://ajbsystems.co/flash-distance.html): Find the flash range in metres from the guide number and the aperture f number. Free, in your browser, nothing saved.
+- [Fraction Maths](https://ajbsystems.co/fraction.html): Fraction arithmetic with the answer in lowest terms. Free, in your browser, nothing saved.
+- [Fuel Economy](https://ajbsystems.co/fuelmpg.html): Convert US miles per gallon to litres per 100 km and back. Free, in your browser, nothing saved.
+- [Garden Bed Fill](https://ajbsystems.co/gardenfill.html): Volume and bags of soil or mulch for a garden bed. Free, in your browser, nothing saved.
+- [Gasmath - Is the Cheaper Station Worth It](https://ajbsystems.co/gasmath.html): Cheap gas across town or the station on your corner? The real math. Free, no account.
+- [Gay-Lussac Law](https://ajbsystems.co/gay-lussac-law.html): Find the new pressure of a gas when its temperature changes at the same volume. Use kelvin. Free, in your browser, nothing saved.
+- [Geometric Mean of Three Numbers](https://ajbsystems.co/geometric-mean-of-three.html): Find the geometric mean of three positive numbers. Free, in your browser, nothing saved.
+- [Glide Distance](https://ajbsystems.co/glide-distance.html): Find how far an aircraft can glide in still air from its height above ground and its glide ratio. Free, in your browser, nothing saved.
+- [Goals Against Average](https://ajbsystems.co/goals-against-average.html): Find goals against average from the goals allowed and the minutes played, over a 60 minute game. Free, in your browser, nothing saved.
+- [Golden Ratio Split](https://ajbsystems.co/golden-ratio-split.html): Split a length into two parts in the golden ratio. Free, in your browser, nothing saved.
+- [Grade Curve](https://ajbsystems.co/gradecurve.html): A curved score when the class average is raised to a target. Free, in your browser, nothing saved.
+- [Graham Effusion Ratio](https://ajbsystems.co/graham-effusion-ratio.html): Find how many times faster gas 1 effuses than gas 2 from their molar masses. Free, in your browser, nothing saved.
+- [Grams of Agave Syrup to Cups](https://ajbsystems.co/grams-of-agave-syrup-to-cups.html): Convert grams of agave syrup to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of All Purpose Flour to Cups](https://ajbsystems.co/grams-of-all-purpose-flour-to-cups.html): Convert grams of all purpose flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Almond Butter to Cups](https://ajbsystems.co/grams-of-almond-butter-to-cups.html): Convert grams of almond butter to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Almond Flour to Cups](https://ajbsystems.co/grams-of-almond-flour-to-cups.html): Convert grams of almond flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Applesauce to Cups](https://ajbsystems.co/grams-of-applesauce-to-cups.html): Convert grams of applesauce to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Bread Flour to Cups](https://ajbsystems.co/grams-of-bread-flour-to-cups.html): Convert grams of bread flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Brown Sugar to Cups](https://ajbsystems.co/grams-of-brown-sugar-to-cups.html): Convert grams of brown sugar to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Bulgur to Cups](https://ajbsystems.co/grams-of-bulgur-to-cups.html): Convert grams of bulgur to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Buttermilk to Cups](https://ajbsystems.co/grams-of-buttermilk-to-cups.html): Convert grams of buttermilk to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Cacao Nibs to Cups](https://ajbsystems.co/grams-of-cacao-nibs-to-cups.html): Convert grams of cacao nibs to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Cake Flour to Cups](https://ajbsystems.co/grams-of-cake-flour-to-cups.html): Convert grams of cake flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Cashews to Cups](https://ajbsystems.co/grams-of-cashews-to-cups.html): Convert grams of cashews to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Chia Seeds to Cups](https://ajbsystems.co/grams-of-chia-seeds-to-cups.html): Convert grams of chia seeds to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Chickpea Flour to Cups](https://ajbsystems.co/grams-of-chickpea-flour-to-cups.html): Convert grams of chickpea flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Chocolate Chips to Cups](https://ajbsystems.co/grams-of-chocolate-chips-to-cups.html): Convert grams of chocolate chips to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Chopped Walnuts to Cups](https://ajbsystems.co/grams-of-chopped-walnuts-to-cups.html): Convert grams of chopped walnuts to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Cocoa Powder to Cups](https://ajbsystems.co/grams-of-cocoa-powder-to-cups.html): Convert grams of cocoa powder to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Coconut Flour to Cups](https://ajbsystems.co/grams-of-coconut-flour-to-cups.html): Convert grams of coconut flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Coconut Oil to Cups](https://ajbsystems.co/grams-of-coconut-oil-to-cups.html): Convert grams of coconut oil to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Coconut Sugar to Cups](https://ajbsystems.co/grams-of-coconut-sugar-to-cups.html): Convert grams of coconut sugar to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Condensed Milk to Cups](https://ajbsystems.co/grams-of-condensed-milk-to-cups.html): Convert grams of condensed milk to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Corn Syrup to Cups](https://ajbsystems.co/grams-of-corn-syrup-to-cups.html): Convert grams of corn syrup to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Cornmeal to Cups](https://ajbsystems.co/grams-of-cornmeal-to-cups.html): Convert grams of cornmeal to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Cornstarch to Cups](https://ajbsystems.co/grams-of-cornstarch-to-cups.html): Convert grams of cornstarch to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Cream Cheese to Cups](https://ajbsystems.co/grams-of-cream-cheese-to-cups.html): Convert grams of cream cheese to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Currants to Cups](https://ajbsystems.co/grams-of-currants-to-cups.html): Convert grams of currants to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Demerara Sugar to Cups](https://ajbsystems.co/grams-of-demerara-sugar-to-cups.html): Convert grams of demerara sugar to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Evaporated Milk to Cups](https://ajbsystems.co/grams-of-evaporated-milk-to-cups.html): Convert grams of evaporated milk to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Flaxseed to Cups](https://ajbsystems.co/grams-of-flaxseed-to-cups.html): Convert grams of flaxseed to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Ghee to Cups](https://ajbsystems.co/grams-of-ghee-to-cups.html): Convert grams of ghee to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Granulated Sugar to Cups](https://ajbsystems.co/grams-of-granulated-sugar-to-cups.html): Convert grams of granulated sugar to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Hazelnuts to Cups](https://ajbsystems.co/grams-of-hazelnuts-to-cups.html): Convert grams of hazelnuts to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Heavy Cream to Cups](https://ajbsystems.co/grams-of-heavy-cream-to-cups.html): Convert grams of heavy cream to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Jam to Cups](https://ajbsystems.co/grams-of-jam-to-cups.html): Convert grams of jam to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Lard to Cups](https://ajbsystems.co/grams-of-lard-to-cups.html): Convert grams of lard to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Long Grain Rice to Cups](https://ajbsystems.co/grams-of-long-grain-rice-to-cups.html): Convert grams of long grain rice to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Maple Syrup to Cups](https://ajbsystems.co/grams-of-maple-syrup-to-cups.html): Convert grams of maple syrup to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Mascarpone to Cups](https://ajbsystems.co/grams-of-mascarpone-to-cups.html): Convert grams of mascarpone to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Mashed Banana to Cups](https://ajbsystems.co/grams-of-mashed-banana-to-cups.html): Convert grams of mashed banana to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Mayonnaise to Cups](https://ajbsystems.co/grams-of-mayonnaise-to-cups.html): Convert grams of mayonnaise to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Milk to Cups](https://ajbsystems.co/grams-of-milk-to-cups.html): Convert grams of milk to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Molasses to Cups](https://ajbsystems.co/grams-of-molasses-to-cups.html): Convert grams of molasses to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Oat Flour to Cups](https://ajbsystems.co/grams-of-oat-flour-to-cups.html): Convert grams of oat flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Olive Oil to Cups](https://ajbsystems.co/grams-of-olive-oil-to-cups.html): Convert grams of olive oil to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Pastry Flour to Cups](https://ajbsystems.co/grams-of-pastry-flour-to-cups.html): Convert grams of pastry flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Peanut Butter to Cups](https://ajbsystems.co/grams-of-peanut-butter-to-cups.html): Convert grams of peanut butter to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Peanuts to Cups](https://ajbsystems.co/grams-of-peanuts-to-cups.html): Convert grams of peanuts to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Pine Nuts to Cups](https://ajbsystems.co/grams-of-pine-nuts-to-cups.html): Convert grams of pine nuts to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Potato Starch to Cups](https://ajbsystems.co/grams-of-potato-starch-to-cups.html): Convert grams of potato starch to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Powdered Sugar to Cups](https://ajbsystems.co/grams-of-powdered-sugar-to-cups.html): Convert grams of powdered sugar to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Pumpkin Puree to Cups](https://ajbsystems.co/grams-of-pumpkin-puree-to-cups.html): Convert grams of pumpkin puree to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Pumpkin Seeds to Cups](https://ajbsystems.co/grams-of-pumpkin-seeds-to-cups.html): Convert grams of pumpkin seeds to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Quinoa to Cups](https://ajbsystems.co/grams-of-quinoa-to-cups.html): Convert grams of quinoa to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Raisins to Cups](https://ajbsystems.co/grams-of-raisins-to-cups.html): Convert grams of raisins to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Rice Flour to Cups](https://ajbsystems.co/grams-of-rice-flour-to-cups.html): Convert grams of rice flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Ricotta to Cups](https://ajbsystems.co/grams-of-ricotta-to-cups.html): Convert grams of ricotta to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Rolled Oats to Cups](https://ajbsystems.co/grams-of-rolled-oats-to-cups.html): Convert grams of rolled oats to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Self Rising Flour to Cups](https://ajbsystems.co/grams-of-self-rising-flour-to-cups.html): Convert grams of self rising flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Semolina to Cups](https://ajbsystems.co/grams-of-semolina-to-cups.html): Convert grams of semolina to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Sesame Seeds to Cups](https://ajbsystems.co/grams-of-sesame-seeds-to-cups.html): Convert grams of sesame seeds to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Shortening to Cups](https://ajbsystems.co/grams-of-shortening-to-cups.html): Convert grams of shortening to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Sour Cream to Cups](https://ajbsystems.co/grams-of-sour-cream-to-cups.html): Convert grams of sour cream to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Spelt Flour to Cups](https://ajbsystems.co/grams-of-spelt-flour-to-cups.html): Convert grams of spelt flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Steel Cut Oats to Cups](https://ajbsystems.co/grams-of-steel-cut-oats-to-cups.html): Convert grams of steel cut oats to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Sunflower Seeds to Cups](https://ajbsystems.co/grams-of-sunflower-seeds-to-cups.html): Convert grams of sunflower seeds to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Tahini to Cups](https://ajbsystems.co/grams-of-tahini-to-cups.html): Convert grams of tahini to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Tapioca Starch to Cups](https://ajbsystems.co/grams-of-tapioca-starch-to-cups.html): Convert grams of tapioca starch to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Turbinado Sugar to Cups](https://ajbsystems.co/grams-of-turbinado-sugar-to-cups.html): Convert grams of turbinado sugar to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Vegetable Oil to Cups](https://ajbsystems.co/grams-of-vegetable-oil-to-cups.html): Convert grams of vegetable oil to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Whole Almonds to Cups](https://ajbsystems.co/grams-of-whole-almonds-to-cups.html): Convert grams of whole almonds to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Whole Pecans to Cups](https://ajbsystems.co/grams-of-whole-pecans-to-cups.html): Convert grams of whole pecans to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Whole Wheat Flour to Cups](https://ajbsystems.co/grams-of-whole-wheat-flour-to-cups.html): Convert grams of whole wheat flour to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams of Yogurt to Cups](https://ajbsystems.co/grams-of-yogurt-to-cups.html): Convert grams of yogurt to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Grams to Kilograms](https://ajbsystems.co/grams-to-kilograms.html): Convert grams to kilograms. Free, in your browser, nothing saved.
+- [Grams to Metric Tonnes](https://ajbsystems.co/grams-to-metric-tonnes.html): Convert grams to metric tonnes. Free, in your browser, nothing saved.
+- [Grams to Milligrams](https://ajbsystems.co/grams-to-milligrams.html): Convert grams to milligrams. Free, in your browser, nothing saved.
+- [Grams to Ounces](https://ajbsystems.co/grams-to-ounces.html): Convert grams to ounces. Free, in your browser, nothing saved.
+- [Grams to Pounds](https://ajbsystems.co/grams-to-pounds.html): Convert grams to pounds. Free, in your browser, nothing saved.
+- [Grams to Stone](https://ajbsystems.co/grams-to-stone.html): Convert grams to stone. Free, in your browser, nothing saved.
+- [Grams to US tons](https://ajbsystems.co/grams-to-us-tons.html): Convert grams to US tons. Free, in your browser, nothing saved.
+- [Great Circle Distance](https://ajbsystems.co/great-circle-distance.html): Find the shortest distance over the Earth between two points from their latitudes and longitudes in degrees. Free, in your browser, nothing saved.
+- [Guess the Number 100](https://ajbsystems.co/guess-the-number-100.html): Number game: Find a number from 1 to 100. Free, in your browser, nothing saved.
+- [Guess the Number 1000](https://ajbsystems.co/guess-the-number-1000.html): Number game: Find a number from 1 to 1,000. Free, in your browser, nothing saved.
+- [Guess the Number 50](https://ajbsystems.co/guess-the-number-50.html): Number game: Find a number from 1 to 50. Free, in your browser, nothing saved.
+- [Guitar Fret Position](https://ajbsystems.co/guitar-fret-position.html): Find how far a fret is from the nut from the scale length in millimetres and the fret number. Free, in your browser, nothing saved.
+- [Habitable Zone](https://ajbsystems.co/habitable-zone.html): Find the inner edge of a star habitable zone in AU from its luminosity in solar units. The outer edge is in the note. Free, in your browser, nothing saved.
+- [Harmonic Mean of Two Numbers](https://ajbsystems.co/harmonic-mean-of-two.html): Find the harmonic mean of two positive numbers, such as the average speed over two equal distances. Free, in your browser, nothing saved.
+- [Harmonic Number](https://ajbsystems.co/harmonic-number.html): Find the harmonic number H(n), the sum of 1/k from 1 to n. Free, in your browser, nothing saved.
+- [Hash Collision Chance](https://ajbsystems.co/hash-collision-probability.html): Find the chance of any two items sharing a hash from the hash length in bits and the number of items. Free, in your browser, nothing saved.
+- [Heat Conduction Rate](https://ajbsystems.co/heat-conduction-rate.html): Find the heat flow through a material from its conductivity, area, temperature difference and thickness. Free, in your browser, nothing saved.
+- [Hectares to Acres](https://ajbsystems.co/hectares-to-acres.html): Convert hectares to acres. Free, in your browser, nothing saved.
+- [Hectares to Square Centimetres](https://ajbsystems.co/hectares-to-square-centimetres.html): Convert hectares to square centimetres. Free, in your browser, nothing saved.
+- [Hectares to Square Inches](https://ajbsystems.co/hectares-to-square-inches.html): Convert hectares to square inches. Free, in your browser, nothing saved.
+- [Hectares to Square Kilometres](https://ajbsystems.co/hectares-to-square-kilometres.html): Convert hectares to square kilometres. Free, in your browser, nothing saved.
+- [Hectares to Square Metres](https://ajbsystems.co/hectares-to-square-metres.html): Convert hectares to square metres. Free, in your browser, nothing saved.
+- [Hectares to Square Miles](https://ajbsystems.co/hectares-to-square-miles.html): Convert hectares to square miles. Free, in your browser, nothing saved.
+- [Hectares to Square Yards](https://ajbsystems.co/hectares-to-square-yards.html): Convert hectares to square yards. Free, in your browser, nothing saved.
+- [Hemocytometer Cell Count](https://ajbsystems.co/hemocytometer-count.html): Find cells per millilitre from the cells counted, the dilution factor and the number of large squares counted. Free, in your browser, nothing saved.
+- [Hex to RGB](https://ajbsystems.co/hexrgb.html): Convert a hex colour to RGB and HSL values. Free, in your browser, nothing saved.
+- [Higher or Lower 100](https://ajbsystems.co/higher-or-lower-100.html): Probability game: Will the next number be higher or lower? Free, in your browser, nothing saved.
+- [Higher or Lower Negative](https://ajbsystems.co/higher-or-lower-negative.html): Probability game: Numbers from minus 50 to 50. Free, in your browser, nothing saved.
+- [Horizon Distance](https://ajbsystems.co/horizon-distance.html): Find the distance to the horizon from your eye height in metres, without refraction. Free, in your browser, nothing saved.
+- [Hours to Days](https://ajbsystems.co/hours-to-days.html): Convert hours to days. Free, in your browser, nothing saved.
+- [Hours to Milliseconds](https://ajbsystems.co/hours-to-milliseconds.html): Convert hours to milliseconds. Free, in your browser, nothing saved.
+- [Hours to Minutes](https://ajbsystems.co/hours-to-minutes.html): Convert hours to minutes. Free, in your browser, nothing saved.
+- [Hours to Seconds](https://ajbsystems.co/hours-to-seconds.html): Convert hours to seconds. Free, in your browser, nothing saved.
+- [Hours to Weeks](https://ajbsystems.co/hours-to-weeks.html): Convert hours to weeks. Free, in your browser, nothing saved.
+- [Hydraulic Press Force](https://ajbsystems.co/hydraulic-output-force.html): Find the output force of a hydraulic system from the input force and the two piston areas. Free, in your browser, nothing saved.
+- [Hyperfocal Distance Calculator](https://ajbsystems.co/hyperfocal-distance.html): Find the hyperfocal distance from focal length, f-number and circle of confusion. Free, in your browser, nothing saved.
+- [Hypergeometric Probability](https://ajbsystems.co/hypergeometric-probability.html): Find the chance of exactly k successes when you draw n items without replacement from a group with a known number of successes. Free, in your browser, nothing saved.
+- [Icosahedron Volume](https://ajbsystems.co/volume-of-a-regular-icosahedron.html): Find the volume of a regular icosahedron from its edge length. Free, in your browser, nothing saved.
+- [Ideal Gas Law Pressure](https://ajbsystems.co/ideal-gas-pressure.html): Find the pressure of an ideal gas in kilopascals from moles, temperature in kelvin and volume in litres. Free, in your browser, nothing saved.
+- [Ideal Gas Volume](https://ajbsystems.co/ideal-gas-volume.html): Find the volume of an ideal gas in litres from moles, temperature in kelvin and pressure in kilopascals. Free, in your browser, nothing saved.
+- [Imperial Gallons to Litres](https://ajbsystems.co/imperial-gallons-to-litres.html): Convert imperial gallons to litres. Free, in your browser, nothing saved.
+- [Imperial Gallons to Millilitres](https://ajbsystems.co/imperial-gallons-to-millilitres.html): Convert imperial gallons to millilitres. Free, in your browser, nothing saved.
+- [Imperial Gallons to US cups](https://ajbsystems.co/imperial-gallons-to-us-cups.html): Convert imperial gallons to US cups. Free, in your browser, nothing saved.
+- [Imperial Gallons to US fluid ounces](https://ajbsystems.co/imperial-gallons-to-us-fluid-ounces.html): Convert imperial gallons to US fluid ounces. Free, in your browser, nothing saved.
+- [Imperial Gallons to US gallons](https://ajbsystems.co/imperial-gallons-to-us-gallons.html): Convert imperial gallons to US gallons. Free, in your browser, nothing saved.
+- [Imperial Gallons to US pints](https://ajbsystems.co/imperial-gallons-to-us-pints.html): Convert imperial gallons to US pints. Free, in your browser, nothing saved.
+- [Imperial Gallons to US quarts](https://ajbsystems.co/imperial-gallons-to-us-quarts.html): Convert imperial gallons to US quarts. Free, in your browser, nothing saved.
+- [Imperial Gallons to US tablespoons](https://ajbsystems.co/imperial-gallons-to-us-tablespoons.html): Convert imperial gallons to US tablespoons. Free, in your browser, nothing saved.
+- [Imperial Gallons to US teaspoons](https://ajbsystems.co/imperial-gallons-to-us-teaspoons.html): Convert imperial gallons to US teaspoons. Free, in your browser, nothing saved.
+- [Inches to Centimetres](https://ajbsystems.co/inches-to-centimetres.html): Convert inches to centimetres. Free, in your browser, nothing saved.
+- [Inches to Kilometres](https://ajbsystems.co/inches-to-kilometres.html): Convert inches to kilometres. Free, in your browser, nothing saved.
+- [Inches to Metres](https://ajbsystems.co/inches-to-metres.html): Convert inches to metres. Free, in your browser, nothing saved.
+- [Inches to Miles](https://ajbsystems.co/inches-to-miles.html): Convert inches to miles. Free, in your browser, nothing saved.
+- [Inches to Millimetres](https://ajbsystems.co/inches-to-millimetres.html): Convert inches to millimetres. Free, in your browser, nothing saved.
+- [Inches to Nautical Miles](https://ajbsystems.co/inches-to-nautical-miles.html): Convert inches to nautical miles. Free, in your browser, nothing saved.
+- [Inches to Yards](https://ajbsystems.co/inches-to-yards.html): Convert inches to yards. Free, in your browser, nothing saved.
+- [Information Ratio](https://ajbsystems.co/information-ratio.html): Find the information ratio from the portfolio return, the benchmark return and the tracking error. General information, not advice. Free, in your browser, nothing saved.
+- [Interior Angle of a Regular Polygon](https://ajbsystems.co/interior-angle-of-a-polygon.html): Find the interior angle and angle sum of a regular polygon from its number of sides. Free, in your browser, nothing saved.
+- [ISO Week Number](https://ajbsystems.co/weeknumber.html): The ISO week number of any date. Free, in your browser, nothing saved.
+- [Joules to BTU](https://ajbsystems.co/joules-to-btu.html): Convert joules to BTU. Free, in your browser, nothing saved.
+- [Joules to Kilojoules](https://ajbsystems.co/joules-to-kilojoules.html): Convert joules to kilojoules. Free, in your browser, nothing saved.
+- [Joules to Kilowatt Hours](https://ajbsystems.co/joules-to-kilowatt-hours.html): Convert joules to kilowatt hours. Free, in your browser, nothing saved.
+- [Joules to Watt Hours](https://ajbsystems.co/joules-to-watt-hours.html): Convert joules to watt hours. Free, in your browser, nothing saved.
+- [Julian Day Number](https://ajbsystems.co/julian-day-number.html): Find the Julian day number for a Gregorian calendar date. Free, in your browser, nothing saved.
+- [Kelvin to Celsius](https://ajbsystems.co/kelvin-to-celsius.html): Convert Kelvin to Celsius. Free, in your browser, nothing saved.
+- [Kelvin to Fahrenheit](https://ajbsystems.co/kelvin-to-fahrenheit.html): Convert Kelvin to Fahrenheit. Free, in your browser, nothing saved.
+- [Kilograms to Grams](https://ajbsystems.co/kilograms-to-grams.html): Convert kilograms to grams. Free, in your browser, nothing saved.
+- [Kilograms to Metric Tonnes](https://ajbsystems.co/kilograms-to-metric-tonnes.html): Convert kilograms to metric tonnes. Free, in your browser, nothing saved.
+- [Kilograms to Milligrams](https://ajbsystems.co/kilograms-to-milligrams.html): Convert kilograms to milligrams. Free, in your browser, nothing saved.
+- [Kilograms to Ounces](https://ajbsystems.co/kilograms-to-ounces.html): Convert kilograms to ounces. Free, in your browser, nothing saved.
+- [Kilograms to Pounds](https://ajbsystems.co/kilograms-to-pounds.html): Convert kilograms to pounds. Free, in your browser, nothing saved.
+- [Kilograms to Stone](https://ajbsystems.co/kilograms-to-stone.html): Convert kilograms to stone. Free, in your browser, nothing saved.
+- [Kilograms to US tons](https://ajbsystems.co/kilograms-to-us-tons.html): Convert kilograms to US tons. Free, in your browser, nothing saved.
+- [Kilojoules to BTU](https://ajbsystems.co/kilojoules-to-btu.html): Convert kilojoules to BTU. Free, in your browser, nothing saved.
+- [Kilojoules to Joules](https://ajbsystems.co/kilojoules-to-joules.html): Convert kilojoules to joules. Free, in your browser, nothing saved.
+- [Kilojoules to Kilowatt Hours](https://ajbsystems.co/kilojoules-to-kilowatt-hours.html): Convert kilojoules to kilowatt hours. Free, in your browser, nothing saved.
+- [Kilojoules to Watt Hours](https://ajbsystems.co/kilojoules-to-watt-hours.html): Convert kilojoules to watt hours. Free, in your browser, nothing saved.
+- [Kilometres Per Hour to Knots](https://ajbsystems.co/kilometres-per-hour-to-knots.html): Convert kilometres per hour to knots. Free, in your browser, nothing saved.
+- [Kilometres Per Hour to Metres Per Second](https://ajbsystems.co/kilometres-per-hour-to-metres-per-second.html): Convert kilometres per hour to metres per second. Free, in your browser, nothing saved.
+- [Kilometres Per Hour to Miles Per Hour](https://ajbsystems.co/kilometres-per-hour-to-miles-per-hour.html): Convert kilometres per hour to miles per hour. Free, in your browser, nothing saved.
+- [Kilometres to Centimetres](https://ajbsystems.co/kilometres-to-centimetres.html): Convert kilometres to centimetres. Free, in your browser, nothing saved.
+- [Kilometres to Inches](https://ajbsystems.co/kilometres-to-inches.html): Convert kilometres to inches. Free, in your browser, nothing saved.
+- [Kilometres to Metres](https://ajbsystems.co/kilometres-to-metres.html): Convert kilometres to metres. Free, in your browser, nothing saved.
+- [Kilometres to Miles](https://ajbsystems.co/kilometres-to-miles.html): Convert kilometres to miles. Free, in your browser, nothing saved.
+- [Kilometres to Millimetres](https://ajbsystems.co/kilometres-to-millimetres.html): Convert kilometres to millimetres. Free, in your browser, nothing saved.
+- [Kilometres to Nautical Miles](https://ajbsystems.co/kilometres-to-nautical-miles.html): Convert kilometres to nautical miles. Free, in your browser, nothing saved.
+- [Kilometres to Yards](https://ajbsystems.co/kilometres-to-yards.html): Convert kilometres to yards. Free, in your browser, nothing saved.
+- [Kilopascals to Atmospheres](https://ajbsystems.co/kilopascals-to-atmospheres.html): Convert kilopascals to atmospheres. Free, in your browser, nothing saved.
+- [Kilopascals to Bar](https://ajbsystems.co/kilopascals-to-bar.html): Convert kilopascals to bar. Free, in your browser, nothing saved.
+- [Kilopascals to Millimetres Of Mercury](https://ajbsystems.co/kilopascals-to-millimetres-of-mercury.html): Convert kilopascals to millimetres of mercury. Free, in your browser, nothing saved.
+- [Kilopascals to Pascals](https://ajbsystems.co/kilopascals-to-pascals.html): Convert kilopascals to pascals. Free, in your browser, nothing saved.
+- [Kilopascals to Pounds Per Square Inch](https://ajbsystems.co/kilopascals-to-pounds-per-square-inch.html): Convert kilopascals to pounds per square inch. Free, in your browser, nothing saved.
+- [Kilowatt Hours to BTU](https://ajbsystems.co/kilowatt-hours-to-btu.html): Convert kilowatt hours to BTU. Free, in your browser, nothing saved.
+- [Kilowatt Hours to Joules](https://ajbsystems.co/kilowatt-hours-to-joules.html): Convert kilowatt hours to joules. Free, in your browser, nothing saved.
+- [Kilowatt Hours to Kilojoules](https://ajbsystems.co/kilowatt-hours-to-kilojoules.html): Convert kilowatt hours to kilojoules. Free, in your browser, nothing saved.
+- [Kilowatt Hours to Watt Hours](https://ajbsystems.co/kilowatt-hours-to-watt-hours.html): Convert kilowatt hours to watt hours. Free, in your browser, nothing saved.
+- [Kilowatts to Mechanical Horsepower](https://ajbsystems.co/kilowatts-to-mechanical-horsepower.html): Convert kilowatts to mechanical horsepower. Free, in your browser, nothing saved.
+- [Kilowatts to Watts](https://ajbsystems.co/kilowatts-to-watts.html): Convert kilowatts to watts. Free, in your browser, nothing saved.
+- [Kite Area](https://ajbsystems.co/kite-area.html): Find the area of a kite from the lengths of its two diagonals. Free, in your browser, nothing saved.
+- [km/L to L/100 km](https://ajbsystems.co/km-l-to-l-100km.html): Convert kilometres per litre to litres per 100 km. Free, in your browser, nothing saved.
+- [km/L to MPG (US)](https://ajbsystems.co/km-l-to-mpg-us.html): Convert kilometres per litre to US miles per gallon. Free, in your browser, nothing saved.
+- [Knockout Bracket Size](https://ajbsystems.co/knockout-bracket-size.html): Find the rounds, byes and total matches for a single elimination tournament with any number of teams. Free, in your browser, nothing saved.
+- [Knots to Kilometres Per Hour](https://ajbsystems.co/knots-to-kilometres-per-hour.html): Convert knots to kilometres per hour. Free, in your browser, nothing saved.
+- [Knots to Metres Per Second](https://ajbsystems.co/knots-to-metres-per-second.html): Convert knots to metres per second. Free, in your browser, nothing saved.
+- [Knots to Miles Per Hour](https://ajbsystems.co/knots-to-miles-per-hour.html): Convert knots to miles per hour. Free, in your browser, nothing saved.
+- [kVA to kW Calculator](https://ajbsystems.co/kva-to-kw.html): Convert kilovolt-amps to kilowatts using a power factor. Free, in your browser, nothing saved.
+- [L/100 km to km/L](https://ajbsystems.co/l-100km-to-km-l.html): Convert litres per 100 km to kilometres per litre. Free, in your browser, nothing saved.
+- [L/100 km to MPG (UK)](https://ajbsystems.co/l-100km-to-mpg-uk.html): Convert litres per 100 km to imperial miles per gallon. Free, in your browser, nothing saved.
+- [L/100 km to MPG (US)](https://ajbsystems.co/l-100km-to-mpg-us.html): Convert litres per 100 km to US miles per gallon. Free, in your browser, nothing saved.
+- [Ladder Angle](https://ajbsystems.co/ladder.html): Ladder base distance and length using the 4 to 1 rule. Free, in your browser, nothing saved.
+- [Law of Cosines Side](https://ajbsystems.co/law-of-cosines-side.html): Find the third side of a triangle from two sides and the angle between them in degrees. Free, in your browser, nothing saved.
+- [Law of Sines Side](https://ajbsystems.co/law-of-sines-side.html): Find a side of a triangle from the opposite side of a known angle, that angle and the angle opposite the side you want, in degrees. Free, in your browser, nothing saved.
+- [Leetspeak Converter](https://ajbsystems.co/leetspeak-converter.html): Swap letters for look-alike numbers, such as e for 3 and t for 7. Free, in your browser, nothing saved.
+- [Letter Number Cipher](https://ajbsystems.co/letter-number-cipher.html): Turn letters into their place in the alphabet, a is 1 and z is 26. Free, in your browser, nothing saved.
+- [Lightning Mixed Maths](https://ajbsystems.co/lightning-mixed-maths.html): Maths game: Thirty seconds, all four operations. Free, in your browser, nothing saved.
+- [Line Numberer](https://ajbsystems.co/line-numberer.html): Add a number to the start of every line of your text. Free, in your browser, nothing saved.
+- [Litres to Imperial Gallons](https://ajbsystems.co/litres-to-imperial-gallons.html): Convert litres to imperial gallons. Free, in your browser, nothing saved.
+- [Litres to Millilitres](https://ajbsystems.co/litres-to-millilitres.html): Convert litres to millilitres. Free, in your browser, nothing saved.
+- [Litres to US cups](https://ajbsystems.co/litres-to-us-cups.html): Convert litres to US cups. Free, in your browser, nothing saved.
+- [Litres to US fluid ounces](https://ajbsystems.co/litres-to-us-fluid-ounces.html): Convert litres to US fluid ounces. Free, in your browser, nothing saved.
+- [Litres to US gallons](https://ajbsystems.co/litres-to-us-gallons.html): Convert litres to US gallons. Free, in your browser, nothing saved.
+- [Litres to US pints](https://ajbsystems.co/litres-to-us-pints.html): Convert litres to US pints. Free, in your browser, nothing saved.
+- [Litres to US quarts](https://ajbsystems.co/litres-to-us-quarts.html): Convert litres to US quarts. Free, in your browser, nothing saved.
+- [Litres to US tablespoons](https://ajbsystems.co/litres-to-us-tablespoons.html): Convert litres to US tablespoons. Free, in your browser, nothing saved.
+- [Litres to US teaspoons](https://ajbsystems.co/litres-to-us-teaspoons.html): Convert litres to US teaspoons. Free, in your browser, nothing saved.
+- [Littles Law](https://ajbsystems.co/littles-law.html): Find the average number of items in a system from the arrival rate and the average time each spends in it. Free, in your browser, nothing saved.
+- [Logarithm Calculator](https://ajbsystems.co/logarithm-calculator.html): Find the logarithm of a number to any base, plus the natural and base 10 logs. Free, in your browser, nothing saved.
+- [Lottery Odds](https://ajbsystems.co/lotteryodds.html): Odds of matching all numbers in a lottery draw. Free, in your browser, nothing saved.
+- [Magic Square Maker](https://ajbsystems.co/magic-square-maker.html): Build a magic square of any odd size, where every row, column and diagonal adds to the same number. Free, in your browser, nothing saved.
+- [Markup to Margin](https://ajbsystems.co/gross-margin-from-markup.html): Convert a markup percent to the gross margin percent it gives. Free, in your browser, nothing saved.
+- [Mass for a Molar Solution](https://ajbsystems.co/mass-for-molar-solution.html): Find the grams of solute for a solution from the molarity, volume in millilitres and molar mass. Free, in your browser, nothing saved.
+- [Mass Percent of a Solution](https://ajbsystems.co/solution-mass-percent.html): Find the mass percent of a solute from the solute mass and the solvent mass. Free, in your browser, nothing saved.
+- [Mean Median Mode](https://ajbsystems.co/dataset.html): Mean, median, mode and range of a list of numbers. Free, in your browser, nothing saved.
+- [Mechanical Horsepower to Kilowatts](https://ajbsystems.co/mechanical-horsepower-to-kilowatts.html): Convert mechanical horsepower to kilowatts. Free, in your browser, nothing saved.
+- [Mechanical Horsepower to Watts](https://ajbsystems.co/mechanical-horsepower-to-watts.html): Convert mechanical horsepower to watts. Free, in your browser, nothing saved.
+- [Mental - Sixty-Second Math Sprint](https://ajbsystems.co/mental.html): As many mental math problems as you can in 60 seconds. Free, no account, nothing saved.
+- [Metres Per Second to Kilometres Per Hour](https://ajbsystems.co/metres-per-second-to-kilometres-per-hour.html): Convert metres per second to kilometres per hour. Free, in your browser, nothing saved.
+- [Metres Per Second to Knots](https://ajbsystems.co/metres-per-second-to-knots.html): Convert metres per second to knots. Free, in your browser, nothing saved.
+- [Metres Per Second to Miles Per Hour](https://ajbsystems.co/metres-per-second-to-miles-per-hour.html): Convert metres per second to miles per hour. Free, in your browser, nothing saved.
+- [Metres to Centimetres](https://ajbsystems.co/metres-to-centimetres.html): Convert metres to centimetres. Free, in your browser, nothing saved.
+- [Metres to Inches](https://ajbsystems.co/metres-to-inches.html): Convert metres to inches. Free, in your browser, nothing saved.
+- [Metres to Kilometres](https://ajbsystems.co/metres-to-kilometres.html): Convert metres to kilometres. Free, in your browser, nothing saved.
+- [Metres to Miles](https://ajbsystems.co/metres-to-miles.html): Convert metres to miles. Free, in your browser, nothing saved.
+- [Metres to Millimetres](https://ajbsystems.co/metres-to-millimetres.html): Convert metres to millimetres. Free, in your browser, nothing saved.
+- [Metres to Nautical Miles](https://ajbsystems.co/metres-to-nautical-miles.html): Convert metres to nautical miles. Free, in your browser, nothing saved.
+- [Metres to Yards](https://ajbsystems.co/metres-to-yards.html): Convert metres to yards. Free, in your browser, nothing saved.
+- [Metric Tonnes to Grams](https://ajbsystems.co/metric-tonnes-to-grams.html): Convert metric tonnes to grams. Free, in your browser, nothing saved.
+- [Metric Tonnes to Kilograms](https://ajbsystems.co/metric-tonnes-to-kilograms.html): Convert metric tonnes to kilograms. Free, in your browser, nothing saved.
+- [Metric Tonnes to Milligrams](https://ajbsystems.co/metric-tonnes-to-milligrams.html): Convert metric tonnes to milligrams. Free, in your browser, nothing saved.
+- [Metric Tonnes to Ounces](https://ajbsystems.co/metric-tonnes-to-ounces.html): Convert metric tonnes to ounces. Free, in your browser, nothing saved.
+- [Metric Tonnes to Pounds](https://ajbsystems.co/metric-tonnes-to-pounds.html): Convert metric tonnes to pounds. Free, in your browser, nothing saved.
+- [Metric Tonnes to Stone](https://ajbsystems.co/metric-tonnes-to-stone.html): Convert metric tonnes to stone. Free, in your browser, nothing saved.
+- [Metric Tonnes to US tons](https://ajbsystems.co/metric-tonnes-to-us-tons.html): Convert metric tonnes to US tons. Free, in your browser, nothing saved.
+- [Michaelis Menten Rate](https://ajbsystems.co/michaelis-menten-rate.html): Find the reaction rate from the maximum rate, the substrate concentration and the Michaelis constant. Free, in your browser, nothing saved.
+- [MIDI Note Frequency](https://ajbsystems.co/midi-note-frequency.html): Find the frequency of a MIDI note number, with note 69 as A at 440 hertz. Free, in your browser, nothing saved.
+- [Miles Per Hour to Kilometres Per Hour](https://ajbsystems.co/miles-per-hour-to-kilometres-per-hour.html): Convert miles per hour to kilometres per hour. Free, in your browser, nothing saved.
+- [Miles Per Hour to Knots](https://ajbsystems.co/miles-per-hour-to-knots.html): Convert miles per hour to knots. Free, in your browser, nothing saved.
+- [Miles Per Hour to Metres Per Second](https://ajbsystems.co/miles-per-hour-to-metres-per-second.html): Convert miles per hour to metres per second. Free, in your browser, nothing saved.
+- [Miles to Centimetres](https://ajbsystems.co/miles-to-centimetres.html): Convert miles to centimetres. Free, in your browser, nothing saved.
+- [Miles to Inches](https://ajbsystems.co/miles-to-inches.html): Convert miles to inches. Free, in your browser, nothing saved.
+- [Miles to Kilometres](https://ajbsystems.co/miles-to-kilometres.html): Convert miles to kilometres. Free, in your browser, nothing saved.
+- [Miles to Metres](https://ajbsystems.co/miles-to-metres.html): Convert miles to metres. Free, in your browser, nothing saved.
+- [Miles to Millimetres](https://ajbsystems.co/miles-to-millimetres.html): Convert miles to millimetres. Free, in your browser, nothing saved.
+- [Miles to Nautical Miles](https://ajbsystems.co/miles-to-nautical-miles.html): Convert miles to nautical miles. Free, in your browser, nothing saved.
+- [Miles to Yards](https://ajbsystems.co/miles-to-yards.html): Convert miles to yards. Free, in your browser, nothing saved.
+- [Milligrams to Grams](https://ajbsystems.co/milligrams-to-grams.html): Convert milligrams to grams. Free, in your browser, nothing saved.
+- [Milligrams to Kilograms](https://ajbsystems.co/milligrams-to-kilograms.html): Convert milligrams to kilograms. Free, in your browser, nothing saved.
+- [Milligrams to Metric Tonnes](https://ajbsystems.co/milligrams-to-metric-tonnes.html): Convert milligrams to metric tonnes. Free, in your browser, nothing saved.
+- [Milligrams to Ounces](https://ajbsystems.co/milligrams-to-ounces.html): Convert milligrams to ounces. Free, in your browser, nothing saved.
+- [Milligrams to Pounds](https://ajbsystems.co/milligrams-to-pounds.html): Convert milligrams to pounds. Free, in your browser, nothing saved.
+- [Milligrams to Stone](https://ajbsystems.co/milligrams-to-stone.html): Convert milligrams to stone. Free, in your browser, nothing saved.
+- [Milligrams to US tons](https://ajbsystems.co/milligrams-to-us-tons.html): Convert milligrams to US tons. Free, in your browser, nothing saved.
+- [Millilitres to Imperial Gallons](https://ajbsystems.co/millilitres-to-imperial-gallons.html): Convert millilitres to imperial gallons. Free, in your browser, nothing saved.
+- [Millilitres to Litres](https://ajbsystems.co/millilitres-to-litres.html): Convert millilitres to litres. Free, in your browser, nothing saved.
+- [Millilitres to US cups](https://ajbsystems.co/millilitres-to-us-cups.html): Convert millilitres to US cups. Free, in your browser, nothing saved.
+- [Millilitres to US fluid ounces](https://ajbsystems.co/millilitres-to-us-fluid-ounces.html): Convert millilitres to US fluid ounces. Free, in your browser, nothing saved.
+- [Millilitres to US gallons](https://ajbsystems.co/millilitres-to-us-gallons.html): Convert millilitres to US gallons. Free, in your browser, nothing saved.
+- [Millilitres to US pints](https://ajbsystems.co/millilitres-to-us-pints.html): Convert millilitres to US pints. Free, in your browser, nothing saved.
+- [Millilitres to US quarts](https://ajbsystems.co/millilitres-to-us-quarts.html): Convert millilitres to US quarts. Free, in your browser, nothing saved.
+- [Millilitres to US tablespoons](https://ajbsystems.co/millilitres-to-us-tablespoons.html): Convert millilitres to US tablespoons. Free, in your browser, nothing saved.
+- [Millilitres to US teaspoons](https://ajbsystems.co/millilitres-to-us-teaspoons.html): Convert millilitres to US teaspoons. Free, in your browser, nothing saved.
+- [Millimetres Of Mercury to Atmospheres](https://ajbsystems.co/millimetres-of-mercury-to-atmospheres.html): Convert millimetres of mercury to atmospheres. Free, in your browser, nothing saved.
+- [Millimetres Of Mercury to Bar](https://ajbsystems.co/millimetres-of-mercury-to-bar.html): Convert millimetres of mercury to bar. Free, in your browser, nothing saved.
+- [Millimetres Of Mercury to Kilopascals](https://ajbsystems.co/millimetres-of-mercury-to-kilopascals.html): Convert millimetres of mercury to kilopascals. Free, in your browser, nothing saved.
+- [Millimetres Of Mercury to Pascals](https://ajbsystems.co/millimetres-of-mercury-to-pascals.html): Convert millimetres of mercury to pascals. Free, in your browser, nothing saved.
+- [Millimetres Of Mercury to Pounds Per Square Inch](https://ajbsystems.co/millimetres-of-mercury-to-pounds-per-square-inch.html): Convert millimetres of mercury to pounds per square inch. Free, in your browser, nothing saved.
+- [Millimetres to Centimetres](https://ajbsystems.co/millimetres-to-centimetres.html): Convert millimetres to centimetres. Free, in your browser, nothing saved.
+- [Millimetres to Inches](https://ajbsystems.co/millimetres-to-inches.html): Convert millimetres to inches. Free, in your browser, nothing saved.
+- [Millimetres to Kilometres](https://ajbsystems.co/millimetres-to-kilometres.html): Convert millimetres to kilometres. Free, in your browser, nothing saved.
+- [Millimetres to Metres](https://ajbsystems.co/millimetres-to-metres.html): Convert millimetres to metres. Free, in your browser, nothing saved.
+- [Millimetres to Miles](https://ajbsystems.co/millimetres-to-miles.html): Convert millimetres to miles. Free, in your browser, nothing saved.
+- [Millimetres to Nautical Miles](https://ajbsystems.co/millimetres-to-nautical-miles.html): Convert millimetres to nautical miles. Free, in your browser, nothing saved.
+- [Millimetres to Yards](https://ajbsystems.co/millimetres-to-yards.html): Convert millimetres to yards. Free, in your browser, nothing saved.
+- [Milliseconds to Days](https://ajbsystems.co/milliseconds-to-days.html): Convert milliseconds to days. Free, in your browser, nothing saved.
+- [Milliseconds to Hours](https://ajbsystems.co/milliseconds-to-hours.html): Convert milliseconds to hours. Free, in your browser, nothing saved.
+- [Milliseconds to Minutes](https://ajbsystems.co/milliseconds-to-minutes.html): Convert milliseconds to minutes. Free, in your browser, nothing saved.
+- [Milliseconds to Seconds](https://ajbsystems.co/milliseconds-to-seconds.html): Convert milliseconds to seconds. Free, in your browser, nothing saved.
+- [Milliseconds to Weeks](https://ajbsystems.co/milliseconds-to-weeks.html): Convert milliseconds to weeks. Free, in your browser, nothing saved.
+- [Minutes to Days](https://ajbsystems.co/minutes-to-days.html): Convert minutes to days. Free, in your browser, nothing saved.
+- [Minutes to Hours](https://ajbsystems.co/minutes-to-hours.html): Convert minutes to hours. Free, in your browser, nothing saved.
+- [Minutes to Milliseconds](https://ajbsystems.co/minutes-to-milliseconds.html): Convert minutes to milliseconds. Free, in your browser, nothing saved.
+- [Minutes to Seconds](https://ajbsystems.co/minutes-to-seconds.html): Convert minutes to seconds. Free, in your browser, nothing saved.
+- [Minutes to Weeks](https://ajbsystems.co/minutes-to-weeks.html): Convert minutes to weeks. Free, in your browser, nothing saved.
+- [Missing Number Sprint](https://ajbsystems.co/missing-number-sprint.html): Maths game: Find the number that completes the sum. Free, in your browser, nothing saved.
+- [Mixed Maths Sprint](https://ajbsystems.co/mixed-maths-sprint.html): Maths game: All four operations. Free, in your browser, nothing saved.
+- [Molarity Calculator](https://ajbsystems.co/molarity-calculator.html): Find the molarity of a solution from the mass of solute, its molar mass and the solution volume in litres. Free, in your browser, nothing saved.
+- [Moles of Gas](https://ajbsystems.co/ideal-gas-moles.html): Find the moles of an ideal gas from the pressure in kilopascals, the volume in litres and the temperature in kelvin. Free, in your browser, nothing saved.
+- [MPG (UK) to L/100 km](https://ajbsystems.co/mpg-uk-to-l-100km.html): Convert imperial miles per gallon to litres per 100 km. Free, in your browser, nothing saved.
+- [MPG (UK) to MPG (US)](https://ajbsystems.co/mpg-uk-to-mpg-us.html): Convert imperial miles per gallon to US miles per gallon. Free, in your browser, nothing saved.
+- [MPG (US) to km/L](https://ajbsystems.co/mpg-us-to-km-l.html): Convert US miles per gallon to kilometres per litre. Free, in your browser, nothing saved.
+- [MPG (US) to L/100 km](https://ajbsystems.co/mpg-us-to-l-100km.html): Convert US miles per gallon to litres per 100 km. Free, in your browser, nothing saved.
+- [MPG (US) to MPG (UK)](https://ajbsystems.co/mpg-us-to-mpg-uk.html): Convert US miles per gallon to imperial miles per gallon. Free, in your browser, nothing saved.
+- [MRR to ARR](https://ajbsystems.co/mrr-to-arr.html): Convert monthly recurring revenue to annual recurring revenue. Free, in your browser, nothing saved.
+- [Nautical Miles to Centimetres](https://ajbsystems.co/nautical-miles-to-centimetres.html): Convert nautical miles to centimetres. Free, in your browser, nothing saved.
+- [Nautical Miles to Inches](https://ajbsystems.co/nautical-miles-to-inches.html): Convert nautical miles to inches. Free, in your browser, nothing saved.
+- [Nautical Miles to Kilometres](https://ajbsystems.co/nautical-miles-to-kilometres.html): Convert nautical miles to kilometres. Free, in your browser, nothing saved.
+- [Nautical Miles to Metres](https://ajbsystems.co/nautical-miles-to-metres.html): Convert nautical miles to metres. Free, in your browser, nothing saved.
+- [Nautical Miles to Miles](https://ajbsystems.co/nautical-miles-to-miles.html): Convert nautical miles to miles. Free, in your browser, nothing saved.
+- [Nautical Miles to Millimetres](https://ajbsystems.co/nautical-miles-to-millimetres.html): Convert nautical miles to millimetres. Free, in your browser, nothing saved.
+- [Nautical Miles to Yards](https://ajbsystems.co/nautical-miles-to-yards.html): Convert nautical miles to yards. Free, in your browser, nothing saved.
+- [Net Promoter Score](https://ajbsystems.co/net-promoter-score.html): Find the net promoter score from the percent of promoters and the percent of detractors. Free, in your browser, nothing saved.
+- [Normal Distribution Percentile](https://ajbsystems.co/normal-cdf-percent.html): Find the percent of a normal distribution below a z score, for z from -3 to 3. Free, in your browser, nothing saved.
+- [Nth Root Calculator](https://ajbsystems.co/nth-root-calculator.html): Find the nth root of a number, such as the cube root or fifth root. Free, in your browser, nothing saved.
+- [Nth Term of a Geometric Sequence](https://ajbsystems.co/nth-term-geometric.html): Find the nth term of a geometric sequence from the first term and the common ratio. Free, in your browser, nothing saved.
+- [Number Base Converter](https://ajbsystems.co/number-base-converter.html): Write a whole number in binary, octal, hexadecimal and any base from 2 to 36. Free, in your browser, nothing saved.
+- [Number Code Breaker](https://ajbsystems.co/number-code-breaker.html): Logic game: Crack a 3 number code in 8 guesses. Free, in your browser, nothing saved.
+- [Number Hunt 16](https://ajbsystems.co/number-hunt-16.html): Speed puzzle: Tap 1 to 16 in order. Free, in your browser, nothing saved.
+- [Number Hunt 25](https://ajbsystems.co/number-hunt-25.html): Speed puzzle: Tap 1 to 25 in order. Free, in your browser, nothing saved.
+- [Number Hunt 9](https://ajbsystems.co/number-hunt-9.html): Speed puzzle: Tap 1 to 9 in order, fast. Free, in your browser, nothing saved.
+- [Number Hunt Countdown 16](https://ajbsystems.co/number-hunt-countdown-16.html): Speed puzzle: Tap 16 down to 1. Free, in your browser, nothing saved.
+- [Number Hunt Countdown 25](https://ajbsystems.co/number-hunt-countdown-25.html): Speed puzzle: Tap 25 down to 1. Free, in your browser, nothing saved.
+- [Number Match 10 Pairs](https://ajbsystems.co/number-match-10-pairs.html): Memory game: Twenty number tiles. Free, in your browser, nothing saved.
+- [Number Match 6 Pairs](https://ajbsystems.co/number-match-6-pairs.html): Memory game: Match pairs of numbers. Free, in your browser, nothing saved.
+- [Number Needed to Treat](https://ajbsystems.co/number-needed-to-treat.html): Find the number needed to treat from the event rate in the control group and in the treated group. General information, not medical advice. Free, in your browser, nothing saved.
+- [Number of Diagonals in a Polygon](https://ajbsystems.co/diagonals-of-a-polygon.html): Find how many diagonals a polygon has from its number of sides. Free, in your browser, nothing saved.
+- [Number to Ordinal](https://ajbsystems.co/number-to-ordinal.html): Add the right ending to a whole number: 1st, 2nd, 3rd, 4th, 11th, 112th. Free, in your browser, nothing saved.
+- [Number to Words](https://ajbsystems.co/numword.html): Spell out a whole number in English words. Free, in your browser, nothing saved.
+- [Octahedron Volume](https://ajbsystems.co/volume-of-a-regular-octahedron.html): Find the volume of a regular octahedron from its edge length. Free, in your browser, nothing saved.
+- [Odd Angle Out 5x5](https://ajbsystems.co/odd-angle-out-5x5.html): Visual game: Small tilt differences on a big grid. Free, in your browser, nothing saved.
+- [Odd Number Hunt](https://ajbsystems.co/odd-number-hunt.html): Speed puzzle: Tap the odd numbers 1 to 31 in order. Free, in your browser, nothing saved.
+- [Odds Ratio](https://ajbsystems.co/odds-ratio.html): Find the odds ratio from the four counts of a 2 by 2 table. Free, in your browser, nothing saved.
+- [On Base Percentage](https://ajbsystems.co/on-base-percentage.html): Find on base percentage from hits, walks, hit by pitch, at bats and sacrifice flies. Free, in your browser, nothing saved.
+- [Ounces to Grams](https://ajbsystems.co/ounces-to-grams.html): Convert ounces to grams. Free, in your browser, nothing saved.
+- [Ounces to Kilograms](https://ajbsystems.co/ounces-to-kilograms.html): Convert ounces to kilograms. Free, in your browser, nothing saved.
+- [Ounces to Metric Tonnes](https://ajbsystems.co/ounces-to-metric-tonnes.html): Convert ounces to metric tonnes. Free, in your browser, nothing saved.
+- [Ounces to Milligrams](https://ajbsystems.co/ounces-to-milligrams.html): Convert ounces to milligrams. Free, in your browser, nothing saved.
+- [Ounces to Pounds](https://ajbsystems.co/ounces-to-pounds.html): Convert ounces to pounds. Free, in your browser, nothing saved.
+- [Ounces to Stone](https://ajbsystems.co/ounces-to-stone.html): Convert ounces to stone. Free, in your browser, nothing saved.
+- [Ounces to US tons](https://ajbsystems.co/ounces-to-us-tons.html): Convert ounces to US tons. Free, in your browser, nothing saved.
+- [Oven - Every Temperature at Once](https://ajbsystems.co/oven.html): Celsius, fan, Fahrenheit, and gas mark, converted both ways. Free, no account, nothing saved.
+- [Overall Equipment Effectiveness](https://ajbsystems.co/overall-equipment-effectiveness.html): Find OEE from the availability, performance and quality percentages. Free, in your browser, nothing saved.
+- [Parallax Distance](https://ajbsystems.co/parallax-distance.html): Find the distance to a star in parsecs from its parallax angle in arcseconds. Free, in your browser, nothing saved.
+- [Parallelogram Area from Vectors](https://ajbsystems.co/cross-product-area-2d.html): Find the area of the parallelogram built on two flat vectors. Free, in your browser, nothing saved.
+- [Pascal Row](https://ajbsystems.co/pascalrow.html): The numbers in any row of Pascal’s triangle. Free, in your browser, nothing saved.
+- [Pascal Triangle Rows](https://ajbsystems.co/pascals-triangle-rows.html): Print the first rows of Pascal triangle, each number the sum of the two above it. Free, in your browser, nothing saved.
+- [Pascals to Atmospheres](https://ajbsystems.co/pascals-to-atmospheres.html): Convert pascals to atmospheres. Free, in your browser, nothing saved.
+- [Pascals to Bar](https://ajbsystems.co/pascals-to-bar.html): Convert pascals to bar. Free, in your browser, nothing saved.
+- [Pascals to Kilopascals](https://ajbsystems.co/pascals-to-kilopascals.html): Convert pascals to kilopascals. Free, in your browser, nothing saved.
+- [Pascals to Millimetres Of Mercury](https://ajbsystems.co/pascals-to-millimetres-of-mercury.html): Convert pascals to millimetres of mercury. Free, in your browser, nothing saved.
+- [Pascals to Pounds Per Square Inch](https://ajbsystems.co/pascals-to-pounds-per-square-inch.html): Convert pascals to pounds per square inch. Free, in your browser, nothing saved.
+- [Password - Strong Passwords, Made Locally](https://ajbsystems.co/password.html): Random passwords from your device's own crypto. Nothing leaves the page. Free, no account.
+- [Password Entropy](https://ajbsystems.co/password-entropy.html): Find the entropy of a random password from its length and the size of the character set. Free, in your browser, nothing saved.
+- [PCR Copies](https://ajbsystems.co/pcr-copies.html): Find the copies after a number of PCR cycles from the starting copies, assuming perfect doubling. Free, in your browser, nothing saved.
+- [Percent Error](https://ajbsystems.co/percenterror.html): Percent error between a measured and an accepted value. Free, in your browser, nothing saved.
+- [Percent Yield](https://ajbsystems.co/percent-yield.html): Find the percent yield of a reaction from the actual and the theoretical yield. Free, in your browser, nothing saved.
+- [Percent — Every percentage, answered plainly — Adam Blutrich](https://ajbsystems.co/percent.html): Three percentage questions in one place: X% of Y, X as a percent of Y, and percent change between two numbers. Free, in your browser. By Adam Blutrich.
+- [Percentage Difference](https://ajbsystems.co/percentage-difference.html): Find the percentage difference between two values, using their average as the base. Free, in your browser, nothing saved.
+- [Perimeter of a Rectangle](https://ajbsystems.co/perimeter-of-a-rectangle.html): Find the perimeter of a rectangle from its length and width. Free, in your browser, nothing saved.
+- [pH From Concentration](https://ajbsystems.co/phvalue.html): pH from the hydrogen ion concentration in mol per litre. Free, in your browser, nothing saved.
+- [pH from Hydrogen Ion](https://ajbsystems.co/ph-from-hydrogen.html): Find the pH of a solution from the hydrogen ion concentration in moles per litre. Free, in your browser, nothing saved.
+- [Pick Theorem Area](https://ajbsystems.co/picks-theorem-area.html): Find the area of a polygon on a grid from its interior and boundary points. Free, in your browser, nothing saved.
+- [Pipe Material Volume](https://ajbsystems.co/volume-of-a-hollow-cylinder.html): Find the volume of material in a hollow cylinder from its outer radius, inner radius and height. Free, in your browser, nothing saved.
+- [Pizza Cuts](https://ajbsystems.co/lazycaterer.html): Maximum pieces from a number of straight cuts across a round pizza. Free, in your browser, nothing saved.
+- [Placeholder Text Generator](https://ajbsystems.co/placeholder-text-generator.html): Make placeholder text of the number of words you choose, starting with the classic Lorem ipsum opening. Free, in your browser, nothing saved.
+- [Poisson Probability](https://ajbsystems.co/poisson-probability.html): Find the chance of exactly k events from the average number of events in the period. Free, in your browser, nothing saved.
+- [Polar to Cartesian](https://ajbsystems.co/polar-to-cartesian.html): Convert a radius and an angle in degrees to x and y coordinates. Free, in your browser, nothing saved.
+- [Polarised Light Through a Filter](https://ajbsystems.co/malus-law.html): Find the light intensity after a polarising filter from the start intensity and the angle between the light and the filter. Free, in your browser, nothing saved.
+- [Poll Margin of Error](https://ajbsystems.co/poll-margin-of-error.html): Find the margin of error of a poll result from the result, the sample size and the z-score (1.96 is 95 percent). Free, in your browser, nothing saved.
+- [Pool Chlorine Dose](https://ajbsystems.co/pool-chlorine.html): Find the grams of 65 percent calcium hypochlorite to raise chlorine by a number of ppm in a pool of given litres. Free, in your browser, nothing saved.
+- [Pool Volume](https://ajbsystems.co/poolvolume.html): Volume of a rectangular pool in litres and cubic metres. Free, in your browser, nothing saved.
+- [Pounds Per Square Inch to Atmospheres](https://ajbsystems.co/pounds-per-square-inch-to-atmospheres.html): Convert pounds per square inch to atmospheres. Free, in your browser, nothing saved.
+- [Pounds Per Square Inch to Bar](https://ajbsystems.co/pounds-per-square-inch-to-bar.html): Convert pounds per square inch to bar. Free, in your browser, nothing saved.
+- [Pounds Per Square Inch to Kilopascals](https://ajbsystems.co/pounds-per-square-inch-to-kilopascals.html): Convert pounds per square inch to kilopascals. Free, in your browser, nothing saved.
+- [Pounds Per Square Inch to Millimetres Of Mercury](https://ajbsystems.co/pounds-per-square-inch-to-millimetres-of-mercury.html): Convert pounds per square inch to millimetres of mercury. Free, in your browser, nothing saved.
+- [Pounds Per Square Inch to Pascals](https://ajbsystems.co/pounds-per-square-inch-to-pascals.html): Convert pounds per square inch to pascals. Free, in your browser, nothing saved.
+- [Pounds to Grams](https://ajbsystems.co/pounds-to-grams.html): Convert pounds to grams. Free, in your browser, nothing saved.
+- [Pounds to Kilograms](https://ajbsystems.co/pounds-to-kilograms.html): Convert pounds to kilograms. Free, in your browser, nothing saved.
+- [Pounds to Metric Tonnes](https://ajbsystems.co/pounds-to-metric-tonnes.html): Convert pounds to metric tonnes. Free, in your browser, nothing saved.
+- [Pounds to Milligrams](https://ajbsystems.co/pounds-to-milligrams.html): Convert pounds to milligrams. Free, in your browser, nothing saved.
+- [Pounds to Ounces](https://ajbsystems.co/pounds-to-ounces.html): Convert pounds to ounces. Free, in your browser, nothing saved.
+- [Pounds to Stone](https://ajbsystems.co/pounds-to-stone.html): Convert pounds to stone. Free, in your browser, nothing saved.
+- [Pounds to US tons](https://ajbsystems.co/pounds-to-us-tons.html): Convert pounds to US tons. Free, in your browser, nothing saved.
+- [Power Ratio to Decibels](https://ajbsystems.co/power-ratio-to-decibels.html): Convert a power ratio to decibels. Free, in your browser, nothing saved.
+- [Pressure from Force](https://ajbsystems.co/pressure-from-force.html): Find pressure in pascals from a force in newtons and an area in square centimetres. Free, in your browser, nothing saved.
+- [Pressure Units](https://ajbsystems.co/pressure.html): Convert pressure between kPa, psi, bar and atmospheres. Free, in your browser, nothing saved.
+- [Prime Factors](https://ajbsystems.co/primefactor.html): Prime check and prime factorisation of a whole number. Free, in your browser, nothing saved.
+- [Primes Up To N](https://ajbsystems.co/primes-up-to-n.html): List every prime number up to a limit, with the count. Free, in your browser, nothing saved.
+- [Priming Sugar](https://ajbsystems.co/priming-sugar.html): Estimate the table sugar needed to carbonate a batch from the volume in litres and the volumes of CO2 wanted. Free, in your browser, nothing saved.
+- [Projectile Flight Time](https://ajbsystems.co/projectile-flight-time.html): Find how long a projectile stays in the air from its launch speed and angle on level ground. Free, in your browser, nothing saved.
+- [Projectile Maximum Height](https://ajbsystems.co/projectile-max-height.html): Find the highest point of a projectile from its launch speed and launch angle. Free, in your browser, nothing saved.
+- [Quick Digit Span](https://ajbsystems.co/quick-digit-span.html): Memory game: Numbers vanish fast. Free, in your browser, nothing saved.
+- [Quick Guess 20](https://ajbsystems.co/quick-guess-20.html): Number game: A small range, a few guesses. Free, in your browser, nothing saved.
+- [R-Value to U-Factor](https://ajbsystems.co/r-value-to-u-factor.html): Convert an insulation R-value to a U-factor, and back, in US units. Free, in your browser, nothing saved.
+- [Radiated Power](https://ajbsystems.co/stefan-boltzmann-power.html): Find the power radiated by a surface from its area, temperature in kelvin and emissivity. Free, in your browser, nothing saved.
+- [Radius from Diameter](https://ajbsystems.co/radius-from-diameter.html): Find the radius, circumference and area of a circle from its diameter. Free, in your browser, nothing saved.
+- [Rain Barrel Fill](https://ajbsystems.co/rain-barrel-fill.html): Find the litres collected from a roof area in square metres and the rainfall in millimetres. Free, in your browser, nothing saved.
+- [Ratio Solver](https://ajbsystems.co/ratio.html): Solve a missing value in a proportion. Free, in your browser, nothing saved.
+- [RC Time Constant Calculator](https://ajbsystems.co/rc-time-constant.html): Find the RC time constant and the time to reach 99 percent charge from a resistance and a capacitance. Free, in your browser, nothing saved.
+- [Recipe Scaler](https://ajbsystems.co/recipescale.html): Scale an ingredient amount to a new number of servings. Free, in your browser, nothing saved.
+- [Recipe Scaler](https://ajbsystems.co/recipe-scaler.html): Scale a list of ingredients to a new number of servings. Each line should start with the amount. Free, in your browser, nothing saved.
+- [Regular Polygon Apothem](https://ajbsystems.co/apothem-regular-polygon.html): Find the apothem of a regular polygon from its number of sides and its side length. Free, in your browser, nothing saved.
+- [Regular Polygon Area](https://ajbsystems.co/regular-polygon-area.html): Find the area of a regular polygon from the number of sides and the side length. Free, in your browser, nothing saved.
+- [Regular Polygon Side](https://ajbsystems.co/polygon-side-from-radius.html): Find the side of a regular polygon from the number of sides and the radius of the circle through its corners. Free, in your browser, nothing saved.
+- [Return on Assets](https://ajbsystems.co/return-on-assets.html): Find return on assets from net income and average total assets. Free, in your browser, nothing saved.
+- [Reynolds Number](https://ajbsystems.co/reynolds-number.html): Find the Reynolds number from the fluid density, speed, pipe diameter and viscosity. Free, in your browser, nothing saved.
+- [Right Triangle Hypotenuse](https://ajbsystems.co/right-triangle-hypotenuse.html): Find the hypotenuse of a right triangle from its two shorter sides. Free, in your browser, nothing saved.
+- [Right Triangle Missing Side](https://ajbsystems.co/right-triangle-missing-leg.html): Find the missing short side of a right triangle from the hypotenuse and one side. Free, in your browser, nothing saved.
+- [Right Triangle Side](https://ajbsystems.co/pythagoras.html): Find the hypotenuse or a missing leg of a right triangle. Free, in your browser, nothing saved.
+- [Roman - Roman Numeral Converter](https://ajbsystems.co/roman.html): Type a number or a numeral, get the other side instantly, with the working shown. Free, no account.
+- [Round Robin Schedule](https://ajbsystems.co/round-robin-schedule.html): List the teams and get a full round robin schedule where every team plays every other team once. An odd number of teams gets a BYE. Free, in your browser, nothing saved.
+- [SaaS Magic Number](https://ajbsystems.co/saas-magic-number.html): Find the magic number from the quarterly revenue change and the previous quarter sales and marketing spend. Free, in your browser, nothing saved.
+- [Scientific Notation](https://ajbsystems.co/scinotation.html): Any number in scientific notation with chosen significant figures. Free, in your browser, nothing saved.
+- [Score to Grade](https://ajbsystems.co/percentgrade.html): Percent and letter grade from a score and a total. Free, in your browser, nothing saved.
+- [Seconds to Days](https://ajbsystems.co/seconds-to-days.html): Convert seconds to days. Free, in your browser, nothing saved.
+- [Seconds to Hours](https://ajbsystems.co/seconds-to-hours.html): Convert seconds to hours. Free, in your browser, nothing saved.
+- [Seconds to Milliseconds](https://ajbsystems.co/seconds-to-milliseconds.html): Convert seconds to milliseconds. Free, in your browser, nothing saved.
+- [Seconds to Minutes](https://ajbsystems.co/seconds-to-minutes.html): Convert seconds to minutes. Free, in your browser, nothing saved.
+- [Seconds to Time](https://ajbsystems.co/duration.html): Convert seconds into days, hours, minutes and seconds. Free, in your browser, nothing saved.
+- [Seconds to Weeks](https://ajbsystems.co/seconds-to-weeks.html): Convert seconds to weeks. Free, in your browser, nothing saved.
+- [Semitone Ratio](https://ajbsystems.co/semitone-ratio.html): Find the frequency ratio for a number of semitones up or down. Free, in your browser, nothing saved.
+- [Sentence Case Converter](https://ajbsystems.co/sentence-case-converter.html): Turn text typed in ALL CAPS or mixed case into normal sentence case. Free, in your browser, nothing saved.
+- [Shadow Length](https://ajbsystems.co/shadow-length.html): Find the length of a shadow from the object height and the sun altitude angle. Free, in your browser, nothing saved.
+- [Sharpe Ratio](https://ajbsystems.co/sharpe-ratio.html): Find the Sharpe ratio from portfolio return, risk free rate and the standard deviation of returns. Free, in your browser, nothing saved.
+- [Shelf Spacing Calculator](https://ajbsystems.co/shelf-spacing.html): Find the equal gap between shelves from the total height, shelf thickness and number of shelves. Free, in your browser, nothing saved.
+- [Shooting Percentage](https://ajbsystems.co/field-goal-percentage.html): Find a shooting percentage from shots made and shots attempted. Free, in your browser, nothing saved.
+- [Significant Figures](https://ajbsystems.co/sigfigs.html): Round a number to a chosen count of significant figures. Free, in your browser, nothing saved.
+- [Skin Depth](https://ajbsystems.co/skin-depth.html): Find the skin depth of a conductor from the frequency in hertz and the resistivity in units of 1e-8 ohm metres (copper is 1.68). Free, in your browser, nothing saved.
+- [Slope of a Line](https://ajbsystems.co/slope-of-a-line.html): Find the slope and angle of a line through two points. Free, in your browser, nothing saved.
+- [Slugging Percentage](https://ajbsystems.co/slugging-percentage.html): Find slugging percentage from total bases and at bats. Free, in your browser, nothing saved.
+- [Snell Law Refraction](https://ajbsystems.co/snells-law-angle.html): Find the angle of refraction from the two refractive indices and the angle of incidence in degrees. Free, in your browser, nothing saved.
+- [Sod Rolls](https://ajbsystems.co/sod-rolls.html): Find how many sod rolls you need from the lawn area, the roll size and a waste allowance. Free, in your browser, nothing saved.
+- [Sortino Ratio](https://ajbsystems.co/sortino-ratio.html): Find the Sortino ratio from the return, the target or risk free rate and the downside deviation. General information, not advice. Free, in your browser, nothing saved.
+- [Speed Units](https://ajbsystems.co/knots.html): Convert a speed between km/h, mph, knots and metres per second. Free, in your browser, nothing saved.
+- [Sphere Cone Cylinder](https://ajbsystems.co/solidvolume.html): Volume of a sphere, cone or cylinder. Free, in your browser, nothing saved.
+- [Sphere Radius from Volume](https://ajbsystems.co/radius-from-sphere-volume.html): Find the radius of a sphere from its volume. Free, in your browser, nothing saved.
+- [Spherical Cap Surface Area](https://ajbsystems.co/spherical-cap-area.html): Find the curved surface area of a spherical cap from the sphere radius and the cap height. Free, in your browser, nothing saved.
+- [Spherical Cap Volume](https://ajbsystems.co/volume-of-a-spherical-cap.html): Find the volume of a spherical cap from the sphere radius and the cap height. Free, in your browser, nothing saved.
+- [Square Centimetres to Acres](https://ajbsystems.co/square-centimetres-to-acres.html): Convert square centimetres to acres. Free, in your browser, nothing saved.
+- [Square Centimetres to Hectares](https://ajbsystems.co/square-centimetres-to-hectares.html): Convert square centimetres to hectares. Free, in your browser, nothing saved.
+- [Square Centimetres to Square Inches](https://ajbsystems.co/square-centimetres-to-square-inches.html): Convert square centimetres to square inches. Free, in your browser, nothing saved.
+- [Square Centimetres to Square Kilometres](https://ajbsystems.co/square-centimetres-to-square-kilometres.html): Convert square centimetres to square kilometres. Free, in your browser, nothing saved.
+- [Square Centimetres to Square Metres](https://ajbsystems.co/square-centimetres-to-square-metres.html): Convert square centimetres to square metres. Free, in your browser, nothing saved.
+- [Square Centimetres to Square Miles](https://ajbsystems.co/square-centimetres-to-square-miles.html): Convert square centimetres to square miles. Free, in your browser, nothing saved.
+- [Square Centimetres to Square Yards](https://ajbsystems.co/square-centimetres-to-square-yards.html): Convert square centimetres to square yards. Free, in your browser, nothing saved.
+- [Square Inches to Acres](https://ajbsystems.co/square-inches-to-acres.html): Convert square inches to acres. Free, in your browser, nothing saved.
+- [Square Inches to Hectares](https://ajbsystems.co/square-inches-to-hectares.html): Convert square inches to hectares. Free, in your browser, nothing saved.
+- [Square Inches to Square Centimetres](https://ajbsystems.co/square-inches-to-square-centimetres.html): Convert square inches to square centimetres. Free, in your browser, nothing saved.
+- [Square Inches to Square Kilometres](https://ajbsystems.co/square-inches-to-square-kilometres.html): Convert square inches to square kilometres. Free, in your browser, nothing saved.
+- [Square Inches to Square Metres](https://ajbsystems.co/square-inches-to-square-metres.html): Convert square inches to square metres. Free, in your browser, nothing saved.
+- [Square Inches to Square Miles](https://ajbsystems.co/square-inches-to-square-miles.html): Convert square inches to square miles. Free, in your browser, nothing saved.
+- [Square Inches to Square Yards](https://ajbsystems.co/square-inches-to-square-yards.html): Convert square inches to square yards. Free, in your browser, nothing saved.
+- [Square Kilometres to Acres](https://ajbsystems.co/square-kilometres-to-acres.html): Convert square kilometres to acres. Free, in your browser, nothing saved.
+- [Square Kilometres to Hectares](https://ajbsystems.co/square-kilometres-to-hectares.html): Convert square kilometres to hectares. Free, in your browser, nothing saved.
+- [Square Kilometres to Square Centimetres](https://ajbsystems.co/square-kilometres-to-square-centimetres.html): Convert square kilometres to square centimetres. Free, in your browser, nothing saved.
+- [Square Kilometres to Square Inches](https://ajbsystems.co/square-kilometres-to-square-inches.html): Convert square kilometres to square inches. Free, in your browser, nothing saved.
+- [Square Kilometres to Square Metres](https://ajbsystems.co/square-kilometres-to-square-metres.html): Convert square kilometres to square metres. Free, in your browser, nothing saved.
+- [Square Kilometres to Square Miles](https://ajbsystems.co/square-kilometres-to-square-miles.html): Convert square kilometres to square miles. Free, in your browser, nothing saved.
+- [Square Kilometres to Square Yards](https://ajbsystems.co/square-kilometres-to-square-yards.html): Convert square kilometres to square yards. Free, in your browser, nothing saved.
+- [Square Metres to Acres](https://ajbsystems.co/square-metres-to-acres.html): Convert square metres to acres. Free, in your browser, nothing saved.
+- [Square Metres to Hectares](https://ajbsystems.co/square-metres-to-hectares.html): Convert square metres to hectares. Free, in your browser, nothing saved.
+- [Square Metres to Square Centimetres](https://ajbsystems.co/square-metres-to-square-centimetres.html): Convert square metres to square centimetres. Free, in your browser, nothing saved.
+- [Square Metres to Square Inches](https://ajbsystems.co/square-metres-to-square-inches.html): Convert square metres to square inches. Free, in your browser, nothing saved.
+- [Square Metres to Square Kilometres](https://ajbsystems.co/square-metres-to-square-kilometres.html): Convert square metres to square kilometres. Free, in your browser, nothing saved.
+- [Square Metres to Square Miles](https://ajbsystems.co/square-metres-to-square-miles.html): Convert square metres to square miles. Free, in your browser, nothing saved.
+- [Square Metres to Square Yards](https://ajbsystems.co/square-metres-to-square-yards.html): Convert square metres to square yards. Free, in your browser, nothing saved.
+- [Square Miles to Acres](https://ajbsystems.co/square-miles-to-acres.html): Convert square miles to acres. Free, in your browser, nothing saved.
+- [Square Miles to Hectares](https://ajbsystems.co/square-miles-to-hectares.html): Convert square miles to hectares. Free, in your browser, nothing saved.
+- [Square Miles to Square Centimetres](https://ajbsystems.co/square-miles-to-square-centimetres.html): Convert square miles to square centimetres. Free, in your browser, nothing saved.
+- [Square Miles to Square Inches](https://ajbsystems.co/square-miles-to-square-inches.html): Convert square miles to square inches. Free, in your browser, nothing saved.
+- [Square Miles to Square Kilometres](https://ajbsystems.co/square-miles-to-square-kilometres.html): Convert square miles to square kilometres. Free, in your browser, nothing saved.
+- [Square Miles to Square Metres](https://ajbsystems.co/square-miles-to-square-metres.html): Convert square miles to square metres. Free, in your browser, nothing saved.
+- [Square Miles to Square Yards](https://ajbsystems.co/square-miles-to-square-yards.html): Convert square miles to square yards. Free, in your browser, nothing saved.
+- [Square Yards to Acres](https://ajbsystems.co/square-yards-to-acres.html): Convert square yards to acres. Free, in your browser, nothing saved.
+- [Square Yards to Hectares](https://ajbsystems.co/square-yards-to-hectares.html): Convert square yards to hectares. Free, in your browser, nothing saved.
+- [Square Yards to Square Centimetres](https://ajbsystems.co/square-yards-to-square-centimetres.html): Convert square yards to square centimetres. Free, in your browser, nothing saved.
+- [Square Yards to Square Inches](https://ajbsystems.co/square-yards-to-square-inches.html): Convert square yards to square inches. Free, in your browser, nothing saved.
+- [Square Yards to Square Kilometres](https://ajbsystems.co/square-yards-to-square-kilometres.html): Convert square yards to square kilometres. Free, in your browser, nothing saved.
+- [Square Yards to Square Metres](https://ajbsystems.co/square-yards-to-square-metres.html): Convert square yards to square metres. Free, in your browser, nothing saved.
+- [Square Yards to Square Miles](https://ajbsystems.co/square-yards-to-square-miles.html): Convert square yards to square miles. Free, in your browser, nothing saved.
+- [Squares Sprint](https://ajbsystems.co/squares-sprint.html): Maths game: Squares of 2 to 15. Free, in your browser, nothing saved.
+- [Stall Speed in a Turn](https://ajbsystems.co/stall-speed-in-a-turn.html): Find the stall speed in a level turn from the wings level stall speed and the bank angle. Free, in your browser, nothing saved.
+- [Standard Deviation](https://ajbsystems.co/stddev.html): Mean and standard deviation of a list of numbers. Free, in your browser, nothing saved.
+- [Standard Drinks](https://ajbsystems.co/standard-drinks.html): Find US standard drinks from the volume in millilitres and the alcohol percentage. General information. Free, in your browser, nothing saved.
+- [Star Luminosity](https://ajbsystems.co/star-luminosity.html): Find a star luminosity in solar units from its radius in solar radii and its temperature in kelvin. Free, in your browser, nothing saved.
+- [Stone to Grams](https://ajbsystems.co/stone-to-grams.html): Convert stone to grams. Free, in your browser, nothing saved.
+- [Stone to Kilograms](https://ajbsystems.co/stone-to-kilograms.html): Convert stone to kilograms. Free, in your browser, nothing saved.
+- [Stone to Metric Tonnes](https://ajbsystems.co/stone-to-metric-tonnes.html): Convert stone to metric tonnes. Free, in your browser, nothing saved.
+- [Stone to Milligrams](https://ajbsystems.co/stone-to-milligrams.html): Convert stone to milligrams. Free, in your browser, nothing saved.
+- [Stone to Ounces](https://ajbsystems.co/stone-to-ounces.html): Convert stone to ounces. Free, in your browser, nothing saved.
+- [Stone to Pounds](https://ajbsystems.co/stone-to-pounds.html): Convert stone to pounds. Free, in your browser, nothing saved.
+- [Stone to US tons](https://ajbsystems.co/stone-to-us-tons.html): Convert stone to US tons. Free, in your browser, nothing saved.
+- [String Harmonic Frequency](https://ajbsystems.co/string-harmonic-frequency.html): Find a harmonic frequency of a string from the harmonic number, length, tension and mass per metre. Free, in your browser, nothing saved.
+- [Subtraction Sprint](https://ajbsystems.co/subtraction-sprint.html): Maths game: Take away, 60 seconds. Free, in your browser, nothing saved.
+- [Sum Numbers in Text](https://ajbsystems.co/sum-numbers-in-text.html): Paste any text and add up all the numbers in it. Good for receipts, notes and messy lists. Free, in your browser, nothing saved.
+- [Sum of the First N Cubes](https://ajbsystems.co/sum-of-first-n-cubes.html): Find the sum of the cubes of the whole numbers from 1 to N. Free, in your browser, nothing saved.
+- [Sum of the First N Numbers](https://ajbsystems.co/sum-of-first-n-numbers.html): Find the sum of the whole numbers from 1 to n, plus the sum of squares and cubes. Free, in your browser, nothing saved.
+- [Sum of the First N Squares](https://ajbsystems.co/sum-of-squares-first-n.html): Find the sum of the squares of the whole numbers from 1 to N. Free, in your browser, nothing saved.
+- [Surface Area of a Cylinder](https://ajbsystems.co/surface-area-of-a-cylinder.html): Find the surface area and volume of a cylinder from its radius and height. Free, in your browser, nothing saved.
+- [Surface Area of a Sphere](https://ajbsystems.co/surface-area-of-a-sphere.html): Find the surface area and volume of a sphere from its radius. Free, in your browser, nothing saved.
+- [Takt Time](https://ajbsystems.co/takt-time.html): Find the takt time from the available production minutes and the customer demand in units. Free, in your browser, nothing saved.
+- [Tank Volume](https://ajbsystems.co/tankfill.html): Volume of an upright cylindrical tank in litres. Free, in your browser, nothing saved.
+- [Telescope F Ratio](https://ajbsystems.co/telescope-f-ratio.html): Find the focal ratio from the focal length and aperture in millimetres. Free, in your browser, nothing saved.
+- [Terminal Velocity](https://ajbsystems.co/terminal-velocity.html): Find terminal velocity from the mass, air density, drag coefficient and frontal area. Free, in your browser, nothing saved.
+- [Tetrahedron Volume](https://ajbsystems.co/volume-of-a-regular-tetrahedron.html): Find the volume of a regular tetrahedron from its edge length. Free, in your browser, nothing saved.
+- [Text and Binary](https://ajbsystems.co/textbinary.html): Convert text to 8-bit binary and binary back to text. Free, in your browser, nothing saved.
+- [Text Repeater](https://ajbsystems.co/text-repeater.html): Repeat a word or phrase a number of times with a separator of your choice. Free, in your browser, nothing saved.
+- [Thin Zone Stop](https://ajbsystems.co/thin-zone-stop.html): Timing game: Ten percent wide. Precision only. Free, in your browser, nothing saved.
+- [Tile Count](https://ajbsystems.co/tile.html): Number of square tiles for a floor, waste included. Free, in your browser, nothing saved.
+- [Time Dilation](https://ajbsystems.co/time-dilation.html): Find the time dilation factor from a speed as a percent of the speed of light. Free, in your browser, nothing saved.
+- [Time Lapse Clip Length](https://ajbsystems.co/time-lapse-clip-length.html): Find the length of a time lapse clip from the real duration in minutes, the seconds between shots and the playback frames per second. Free, in your browser, nothing saved.
+- [Times Table List](https://ajbsystems.co/times-table-list.html): Print the times table for any whole number up to the length you choose. Free, in your browser, nothing saved.
+- [Times Table Sprint](https://ajbsystems.co/times-table-sprint.html): Maths game: Tables 2 to 9 against the clock. Free, in your browser, nothing saved.
+- [Tire Diameter](https://ajbsystems.co/tire-diameter.html): Find the tire diameter in inches from the width in millimetres, the aspect ratio and the rim size in inches. Free, in your browser, nothing saved.
+- [Title Case Converter](https://ajbsystems.co/title-case-converter.html): Turn any text into title case. Small words such as and, of and the stay lowercase unless they start or end the title. Free, in your browser, nothing saved.
+- [Torque Calculator](https://ajbsystems.co/torque-calculator.html): Find torque from the force in newtons, the lever arm in metres and the angle between them in degrees. Free, in your browser, nothing saved.
+- [Torus Surface Area](https://ajbsystems.co/torus-surface-area.html): Find the surface area of a torus from the distance to the tube centre and the tube radius. Free, in your browser, nothing saved.
+- [Transformer Voltage Calculator](https://ajbsystems.co/transformer-turns-ratio.html): Find the secondary voltage of a transformer from the primary voltage and the primary and secondary turns. Free, in your browser, nothing saved.
+- [Treynor Ratio](https://ajbsystems.co/treynor-ratio.html): Find the Treynor ratio from the portfolio return, the risk free rate and the beta. Free, in your browser, nothing saved.
+- [Triangle Angle Bisector Length](https://ajbsystems.co/angle-bisector-length.html): Find the length of the bisector from the angle between sides b and c to the side a. Free, in your browser, nothing saved.
+- [Triangle Angle from Sides](https://ajbsystems.co/triangle-angle-from-sides.html): Find the angle opposite side C of a triangle from its three side lengths. Free, in your browser, nothing saved.
+- [Triangle Area](https://ajbsystems.co/heron.html): Area and perimeter of a triangle from its three sides. Free, in your browser, nothing saved.
+- [Triangle Area from Coordinates](https://ajbsystems.co/triangle-area-from-points.html): Find the area of a triangle from the coordinates of its three corners. Free, in your browser, nothing saved.
+- [Triangle Area from Two Sides and an Angle](https://ajbsystems.co/triangle-area-sas.html): Find the area of a triangle from two sides and the angle between them in degrees. Free, in your browser, nothing saved.
+- [Triangle Inscribed Circle Radius](https://ajbsystems.co/triangle-inradius.html): Find the radius of the circle inside a triangle from its three sides. Free, in your browser, nothing saved.
+- [Triangle Median Length](https://ajbsystems.co/triangle-median.html): Find the length of the median to side A from the three sides of a triangle. Free, in your browser, nothing saved.
+- [Triangle Outer Circle Radius](https://ajbsystems.co/triangle-circumradius.html): Find the radius of the circle through all three corners of a triangle from its sides. Free, in your browser, nothing saved.
+- [Triangle Type](https://ajbsystems.co/triangletype.html): Classify a triangle by sides and angles. Free, in your browser, nothing saved.
+- [Triangular Number Index](https://ajbsystems.co/triangular-number-index.html): Find the position of a number in the triangular numbers. A whole result means it is one. Free, in your browser, nothing saved.
+- [Triangular Prism Volume](https://ajbsystems.co/volume-of-a-triangular-prism.html): Find the volume of a triangular prism from the triangle base and height and the prism length. Free, in your browser, nothing saved.
+- [True Shooting Percentage](https://ajbsystems.co/true-shooting-percentage.html): Find true shooting percentage from points, field goal attempts and free throw attempts. Free, in your browser, nothing saved.
+- [URLEncode - URL Encoder, Decoder and Parser](https://ajbsystems.co/urlencode.html): Encode text for URLs, decode percent-escapes, and split a URL into its parts and query params. Free, no account.
+- [US cups to Imperial Gallons](https://ajbsystems.co/us-cups-to-imperial-gallons.html): Convert US cups to imperial gallons. Free, in your browser, nothing saved.
+- [US cups to Litres](https://ajbsystems.co/us-cups-to-litres.html): Convert US cups to litres. Free, in your browser, nothing saved.
+- [US cups to Millilitres](https://ajbsystems.co/us-cups-to-millilitres.html): Convert US cups to millilitres. Free, in your browser, nothing saved.
+- [US cups to US fluid ounces](https://ajbsystems.co/us-cups-to-us-fluid-ounces.html): Convert US cups to US fluid ounces. Free, in your browser, nothing saved.
+- [US cups to US gallons](https://ajbsystems.co/us-cups-to-us-gallons.html): Convert US cups to US gallons. Free, in your browser, nothing saved.
+- [US cups to US pints](https://ajbsystems.co/us-cups-to-us-pints.html): Convert US cups to US pints. Free, in your browser, nothing saved.
+- [US cups to US quarts](https://ajbsystems.co/us-cups-to-us-quarts.html): Convert US cups to US quarts. Free, in your browser, nothing saved.
+- [US cups to US tablespoons](https://ajbsystems.co/us-cups-to-us-tablespoons.html): Convert US cups to US tablespoons. Free, in your browser, nothing saved.
+- [US cups to US teaspoons](https://ajbsystems.co/us-cups-to-us-teaspoons.html): Convert US cups to US teaspoons. Free, in your browser, nothing saved.
+- [US fluid ounces to Imperial Gallons](https://ajbsystems.co/us-fluid-ounces-to-imperial-gallons.html): Convert US fluid ounces to imperial gallons. Free, in your browser, nothing saved.
+- [US fluid ounces to Litres](https://ajbsystems.co/us-fluid-ounces-to-litres.html): Convert US fluid ounces to litres. Free, in your browser, nothing saved.
+- [US fluid ounces to Millilitres](https://ajbsystems.co/us-fluid-ounces-to-millilitres.html): Convert US fluid ounces to millilitres. Free, in your browser, nothing saved.
+- [US fluid ounces to US cups](https://ajbsystems.co/us-fluid-ounces-to-us-cups.html): Convert US fluid ounces to US cups. Free, in your browser, nothing saved.
+- [US fluid ounces to US gallons](https://ajbsystems.co/us-fluid-ounces-to-us-gallons.html): Convert US fluid ounces to US gallons. Free, in your browser, nothing saved.
+- [US fluid ounces to US pints](https://ajbsystems.co/us-fluid-ounces-to-us-pints.html): Convert US fluid ounces to US pints. Free, in your browser, nothing saved.
+- [US fluid ounces to US quarts](https://ajbsystems.co/us-fluid-ounces-to-us-quarts.html): Convert US fluid ounces to US quarts. Free, in your browser, nothing saved.
+- [US fluid ounces to US tablespoons](https://ajbsystems.co/us-fluid-ounces-to-us-tablespoons.html): Convert US fluid ounces to US tablespoons. Free, in your browser, nothing saved.
+- [US fluid ounces to US teaspoons](https://ajbsystems.co/us-fluid-ounces-to-us-teaspoons.html): Convert US fluid ounces to US teaspoons. Free, in your browser, nothing saved.
+- [US gallons to Imperial Gallons](https://ajbsystems.co/us-gallons-to-imperial-gallons.html): Convert US gallons to imperial gallons. Free, in your browser, nothing saved.
+- [US gallons to Litres](https://ajbsystems.co/us-gallons-to-litres.html): Convert US gallons to litres. Free, in your browser, nothing saved.
+- [US gallons to Millilitres](https://ajbsystems.co/us-gallons-to-millilitres.html): Convert US gallons to millilitres. Free, in your browser, nothing saved.
+- [US gallons to US cups](https://ajbsystems.co/us-gallons-to-us-cups.html): Convert US gallons to US cups. Free, in your browser, nothing saved.
+- [US gallons to US fluid ounces](https://ajbsystems.co/us-gallons-to-us-fluid-ounces.html): Convert US gallons to US fluid ounces. Free, in your browser, nothing saved.
+- [US gallons to US pints](https://ajbsystems.co/us-gallons-to-us-pints.html): Convert US gallons to US pints. Free, in your browser, nothing saved.
+- [US gallons to US quarts](https://ajbsystems.co/us-gallons-to-us-quarts.html): Convert US gallons to US quarts. Free, in your browser, nothing saved.
+- [US gallons to US tablespoons](https://ajbsystems.co/us-gallons-to-us-tablespoons.html): Convert US gallons to US tablespoons. Free, in your browser, nothing saved.
+- [US gallons to US teaspoons](https://ajbsystems.co/us-gallons-to-us-teaspoons.html): Convert US gallons to US teaspoons. Free, in your browser, nothing saved.
+- [US pints to Imperial Gallons](https://ajbsystems.co/us-pints-to-imperial-gallons.html): Convert US pints to imperial gallons. Free, in your browser, nothing saved.
+- [US pints to Litres](https://ajbsystems.co/us-pints-to-litres.html): Convert US pints to litres. Free, in your browser, nothing saved.
+- [US pints to Millilitres](https://ajbsystems.co/us-pints-to-millilitres.html): Convert US pints to millilitres. Free, in your browser, nothing saved.
+- [US pints to US cups](https://ajbsystems.co/us-pints-to-us-cups.html): Convert US pints to US cups. Free, in your browser, nothing saved.
+- [US pints to US fluid ounces](https://ajbsystems.co/us-pints-to-us-fluid-ounces.html): Convert US pints to US fluid ounces. Free, in your browser, nothing saved.
+- [US pints to US gallons](https://ajbsystems.co/us-pints-to-us-gallons.html): Convert US pints to US gallons. Free, in your browser, nothing saved.
+- [US pints to US quarts](https://ajbsystems.co/us-pints-to-us-quarts.html): Convert US pints to US quarts. Free, in your browser, nothing saved.
+- [US pints to US tablespoons](https://ajbsystems.co/us-pints-to-us-tablespoons.html): Convert US pints to US tablespoons. Free, in your browser, nothing saved.
+- [US pints to US teaspoons](https://ajbsystems.co/us-pints-to-us-teaspoons.html): Convert US pints to US teaspoons. Free, in your browser, nothing saved.
+- [US quarts to Imperial Gallons](https://ajbsystems.co/us-quarts-to-imperial-gallons.html): Convert US quarts to imperial gallons. Free, in your browser, nothing saved.
+- [US quarts to Litres](https://ajbsystems.co/us-quarts-to-litres.html): Convert US quarts to litres. Free, in your browser, nothing saved.
+- [US quarts to Millilitres](https://ajbsystems.co/us-quarts-to-millilitres.html): Convert US quarts to millilitres. Free, in your browser, nothing saved.
+- [US quarts to US cups](https://ajbsystems.co/us-quarts-to-us-cups.html): Convert US quarts to US cups. Free, in your browser, nothing saved.
+- [US quarts to US fluid ounces](https://ajbsystems.co/us-quarts-to-us-fluid-ounces.html): Convert US quarts to US fluid ounces. Free, in your browser, nothing saved.
+- [US quarts to US gallons](https://ajbsystems.co/us-quarts-to-us-gallons.html): Convert US quarts to US gallons. Free, in your browser, nothing saved.
+- [US quarts to US pints](https://ajbsystems.co/us-quarts-to-us-pints.html): Convert US quarts to US pints. Free, in your browser, nothing saved.
+- [US quarts to US tablespoons](https://ajbsystems.co/us-quarts-to-us-tablespoons.html): Convert US quarts to US tablespoons. Free, in your browser, nothing saved.
+- [US quarts to US teaspoons](https://ajbsystems.co/us-quarts-to-us-teaspoons.html): Convert US quarts to US teaspoons. Free, in your browser, nothing saved.
+- [US tablespoons to Imperial Gallons](https://ajbsystems.co/us-tablespoons-to-imperial-gallons.html): Convert US tablespoons to imperial gallons. Free, in your browser, nothing saved.
+- [US tablespoons to Litres](https://ajbsystems.co/us-tablespoons-to-litres.html): Convert US tablespoons to litres. Free, in your browser, nothing saved.
+- [US tablespoons to Millilitres](https://ajbsystems.co/us-tablespoons-to-millilitres.html): Convert US tablespoons to millilitres. Free, in your browser, nothing saved.
+- [US tablespoons to US cups](https://ajbsystems.co/us-tablespoons-to-us-cups.html): Convert US tablespoons to US cups. Free, in your browser, nothing saved.
+- [US tablespoons to US fluid ounces](https://ajbsystems.co/us-tablespoons-to-us-fluid-ounces.html): Convert US tablespoons to US fluid ounces. Free, in your browser, nothing saved.
+- [US tablespoons to US gallons](https://ajbsystems.co/us-tablespoons-to-us-gallons.html): Convert US tablespoons to US gallons. Free, in your browser, nothing saved.
+- [US tablespoons to US pints](https://ajbsystems.co/us-tablespoons-to-us-pints.html): Convert US tablespoons to US pints. Free, in your browser, nothing saved.
+- [US tablespoons to US quarts](https://ajbsystems.co/us-tablespoons-to-us-quarts.html): Convert US tablespoons to US quarts. Free, in your browser, nothing saved.
+- [US tablespoons to US teaspoons](https://ajbsystems.co/us-tablespoons-to-us-teaspoons.html): Convert US tablespoons to US teaspoons. Free, in your browser, nothing saved.
+- [US teaspoons to Imperial Gallons](https://ajbsystems.co/us-teaspoons-to-imperial-gallons.html): Convert US teaspoons to imperial gallons. Free, in your browser, nothing saved.
+- [US teaspoons to Litres](https://ajbsystems.co/us-teaspoons-to-litres.html): Convert US teaspoons to litres. Free, in your browser, nothing saved.
+- [US teaspoons to Millilitres](https://ajbsystems.co/us-teaspoons-to-millilitres.html): Convert US teaspoons to millilitres. Free, in your browser, nothing saved.
+- [US teaspoons to US cups](https://ajbsystems.co/us-teaspoons-to-us-cups.html): Convert US teaspoons to US cups. Free, in your browser, nothing saved.
+- [US teaspoons to US fluid ounces](https://ajbsystems.co/us-teaspoons-to-us-fluid-ounces.html): Convert US teaspoons to US fluid ounces. Free, in your browser, nothing saved.
+- [US teaspoons to US gallons](https://ajbsystems.co/us-teaspoons-to-us-gallons.html): Convert US teaspoons to US gallons. Free, in your browser, nothing saved.
+- [US teaspoons to US pints](https://ajbsystems.co/us-teaspoons-to-us-pints.html): Convert US teaspoons to US pints. Free, in your browser, nothing saved.
+- [US teaspoons to US quarts](https://ajbsystems.co/us-teaspoons-to-us-quarts.html): Convert US teaspoons to US quarts. Free, in your browser, nothing saved.
+- [US teaspoons to US tablespoons](https://ajbsystems.co/us-teaspoons-to-us-tablespoons.html): Convert US teaspoons to US tablespoons. Free, in your browser, nothing saved.
+- [US tons to Grams](https://ajbsystems.co/us-tons-to-grams.html): Convert US tons to grams. Free, in your browser, nothing saved.
+- [US tons to Kilograms](https://ajbsystems.co/us-tons-to-kilograms.html): Convert US tons to kilograms. Free, in your browser, nothing saved.
+- [US tons to Metric Tonnes](https://ajbsystems.co/us-tons-to-metric-tonnes.html): Convert US tons to metric tonnes. Free, in your browser, nothing saved.
+- [US tons to Milligrams](https://ajbsystems.co/us-tons-to-milligrams.html): Convert US tons to milligrams. Free, in your browser, nothing saved.
+- [US tons to Ounces](https://ajbsystems.co/us-tons-to-ounces.html): Convert US tons to ounces. Free, in your browser, nothing saved.
+- [US tons to Pounds](https://ajbsystems.co/us-tons-to-pounds.html): Convert US tons to pounds. Free, in your browser, nothing saved.
+- [US tons to Stone](https://ajbsystems.co/us-tons-to-stone.html): Convert US tons to stone. Free, in your browser, nothing saved.
+- [Viral Coefficient](https://ajbsystems.co/viral-coefficient.html): Find the viral coefficient from the invites each user sends and the percent of invites that convert. Free, in your browser, nothing saved.
+- [Volume of a Capsule](https://ajbsystems.co/volume-of-a-capsule.html): Find the volume of a capsule from its radius and cylinder length. Free, in your browser, nothing saved.
+- [Volume of a Cone](https://ajbsystems.co/volume-of-a-cone.html): Find the volume and slant height of a cone from its radius and height. Free, in your browser, nothing saved.
+- [Volume of a Cube](https://ajbsystems.co/volume-of-a-cube.html): Find the volume, surface area and diagonal of a cube from its side length. Free, in your browser, nothing saved.
+- [Volume of a Cylinder](https://ajbsystems.co/volume-of-a-cylinder.html): Find the volume and surface area of a cylinder from its radius and height. Free, in your browser, nothing saved.
+- [Volume of a Hemisphere](https://ajbsystems.co/volume-of-a-hemisphere.html): Find the volume of a hemisphere from its radius. Free, in your browser, nothing saved.
+- [Volume of a Sphere](https://ajbsystems.co/volume-of-a-sphere.html): Find the volume and surface area of a sphere from its radius. Free, in your browser, nothing saved.
+- [Volume of a Square Pyramid](https://ajbsystems.co/volume-of-a-pyramid.html): Find the volume of a square pyramid from its base side and height. Free, in your browser, nothing saved.
+- [Volume of a Torus](https://ajbsystems.co/volume-of-a-torus.html): Find the volume and surface area of a torus (doughnut) from its two radii. Free, in your browser, nothing saved.
+- [Volume of an Ellipsoid](https://ajbsystems.co/volume-of-an-ellipsoid.html): Find the volume of an ellipsoid from its three semi-axes. Free, in your browser, nothing saved.
+- [Waist to Height Ratio](https://ajbsystems.co/waist-to-height-ratio.html): Find your waist to height ratio from your waist and height in the same unit. A ratio under 0.5 is a common guideline. Free, in your browser, nothing saved.
+- [Waist to Hip Ratio](https://ajbsystems.co/waist-to-hip-ratio.html): Find your waist to hip ratio from your waist and hip measurements in the same unit. Free, in your browser, nothing saved.
+- [Wall Heat Loss](https://ajbsystems.co/wall-heat-loss.html): Find the heat lost through a wall from its U value in BTU per hour per square foot per degree F, area and temperature difference. Free, in your browser, nothing saved.
+- [Warm Cold Number 100](https://ajbsystems.co/warm-cold-number-100.html): Number game: Higher or lower, plus how close you are. Free, in your browser, nothing saved.
+- [Warm Cold Number 1000](https://ajbsystems.co/warm-cold-number-1000.html): Number game: Hot and cold hints on a big range. Free, in your browser, nothing saved.
+- [Warm Cold Number 10000](https://ajbsystems.co/warm-cold-number-10000.html): Number game: Ten thousand numbers, fifteen guesses. Free, in your browser, nothing saved.
+- [Watt Hours to BTU](https://ajbsystems.co/watt-hours-to-btu.html): Convert watt hours to BTU. Free, in your browser, nothing saved.
+- [Watt Hours to Joules](https://ajbsystems.co/watt-hours-to-joules.html): Convert watt hours to joules. Free, in your browser, nothing saved.
+- [Watt Hours to Kilojoules](https://ajbsystems.co/watt-hours-to-kilojoules.html): Convert watt hours to kilojoules. Free, in your browser, nothing saved.
+- [Watt Hours to Kilowatt Hours](https://ajbsystems.co/watt-hours-to-kilowatt-hours.html): Convert watt hours to kilowatt hours. Free, in your browser, nothing saved.
+- [Watts to Kilowatts](https://ajbsystems.co/watts-to-kilowatts.html): Convert watts to kilowatts. Free, in your browser, nothing saved.
+- [Watts to Mechanical Horsepower](https://ajbsystems.co/watts-to-mechanical-horsepower.html): Convert watts to mechanical horsepower. Free, in your browser, nothing saved.
+- [Weeks to Days](https://ajbsystems.co/weeks-to-days.html): Convert weeks to days. Free, in your browser, nothing saved.
+- [Weeks to Hours](https://ajbsystems.co/weeks-to-hours.html): Convert weeks to hours. Free, in your browser, nothing saved.
+- [Weeks to Milliseconds](https://ajbsystems.co/weeks-to-milliseconds.html): Convert weeks to milliseconds. Free, in your browser, nothing saved.
+- [Weeks to Minutes](https://ajbsystems.co/weeks-to-minutes.html): Convert weeks to minutes. Free, in your browser, nothing saved.
+- [Weeks to Seconds](https://ajbsystems.co/weeks-to-seconds.html): Convert weeks to seconds. Free, in your browser, nothing saved.
+- [Wide Pool Code Breaker](https://ajbsystems.co/wide-pool-code-breaker.html): Logic game: Four slots, eight numbers, no repeats. Free, in your browser, nothing saved.
+- [Win Percentage Calculator](https://ajbsystems.co/win-percentage.html): Find a win percentage from wins, losses and ties (a tie counts as half a win). Free, in your browser, nothing saved.
+- [Wire Resistance](https://ajbsystems.co/wire-resistance.html): Find the resistance of a wire from its length in metres, cross section in square millimetres and resistivity (copper is 1.68 in units of 1e-8 ohm metres). Free, in your browser, nothing saved.
+- [Word Wrap Text](https://ajbsystems.co/word-wrap-text.html): Wrap a long line of text at a set number of characters without cutting words in half. Free, in your browser, nothing saved.
+- [Work Done by a Force](https://ajbsystems.co/work-done.html): Find the work done by a force from the force, the distance and the angle between them in degrees. Free, in your browser, nothing saved.
+- [Yards to Centimetres](https://ajbsystems.co/yards-to-centimetres.html): Convert yards to centimetres. Free, in your browser, nothing saved.
+- [Yards to Inches](https://ajbsystems.co/yards-to-inches.html): Convert yards to inches. Free, in your browser, nothing saved.
+- [Yards to Kilometres](https://ajbsystems.co/yards-to-kilometres.html): Convert yards to kilometres. Free, in your browser, nothing saved.
+- [Yards to Metres](https://ajbsystems.co/yards-to-metres.html): Convert yards to metres. Free, in your browser, nothing saved.
+- [Yards to Miles](https://ajbsystems.co/yards-to-miles.html): Convert yards to miles. Free, in your browser, nothing saved.
+- [Yards to Millimetres](https://ajbsystems.co/yards-to-millimetres.html): Convert yards to millimetres. Free, in your browser, nothing saved.
+- [Yards to Nautical Miles](https://ajbsystems.co/yards-to-nautical-miles.html): Convert yards to nautical miles. Free, in your browser, nothing saved.
+- [Year Progress](https://ajbsystems.co/yearprogress.html): The day of the year and percent of the year gone. Free, in your browser, nothing saved.
+
+## Money and business
+
+- [Absolute Magnitude](https://ajbsystems.co/absolute-magnitude.html): Find absolute magnitude from the apparent magnitude and the distance in parsecs. Free, in your browser, nothing saved.
+- [Acres to Square Feet](https://ajbsystems.co/acres-to-square-feet.html): Convert acres to square feet. Free, in your browser, nothing saved.
+- [Air Changes per Hour](https://ajbsystems.co/air-changes-per-hour.html): Find the air changes per hour of a room from the airflow in cubic feet per minute and the room volume in cubic feet. Free, in your browser, nothing saved.
+- [Air Conditioner BTU for a Room](https://ajbsystems.co/btu-room-size.html): Estimate the cooling a room needs in BTU per hour from its area in square feet. A rule of thumb. Free, in your browser, nothing saved.
+- [Amps to Watts Calculator](https://ajbsystems.co/amps-to-watts.html): Convert amps to watts from the current and the voltage (direct current or a power factor of 1). Free, in your browser, nothing saved.
+- [Annual Plan Saving](https://ajbsystems.co/subscription-annual-saving.html): Find how much a yearly plan saves against paying monthly from the monthly and annual prices. Free, in your browser, nothing saved.
+- [Appliance Power Cost](https://ajbsystems.co/electricity.html): Monthly electricity cost of any appliance. Free, in your browser, nothing saved.
+- [Approximate Yield to Maturity](https://ajbsystems.co/approx-yield-to-maturity.html): Estimate the yield to maturity of a bond from the yearly coupon, face value, price and years left. Free, in your browser, nothing saved.
+- [APR to APY Calculator](https://ajbsystems.co/apr-to-apy.html): Convert an annual percentage rate to an annual percentage yield for a number of compounding periods per year. Free, in your browser, nothing saved.
+- [APY to APR Calculator](https://ajbsystems.co/apy-to-apr.html): Convert an annual percentage yield to the nominal annual rate for a number of compounding periods per year. Free, in your browser, nothing saved.
+- [Area Units](https://ajbsystems.co/areaunits.html): Convert an area between square metres, square feet, acres and hectares. Free, in your browser, nothing saved.
+- [Bills - Every Due Date, One List](https://ajbsystems.co/bills.html): Log each bill once, see what is due and when. Stays on your device. Free, no account.
+- [Blink - The 20-20-20 Rest](https://ajbsystems.co/blink.html): Every 20 minutes, look 20 feet away for 20 seconds. Free, no account.
+- [Board Feet](https://ajbsystems.co/board-feet.html): Find board feet of lumber from the thickness and width in inches, the length in feet and the number of pieces. Free, in your browser, nothing saved.
+- [Bond Current Yield](https://ajbsystems.co/bond-current-yield.html): Find the current yield of a bond from its yearly coupon payment and its market price. Free, in your browser, nothing saved.
+- [Bond Price](https://ajbsystems.co/bond-price.html): Find the price of a bond that pays yearly coupons from the face value, coupon rate, market yield and years to maturity. Free, in your browser, nothing saved.
+- [Break Even Price](https://ajbsystems.co/break-even-price.html): Find the price per unit that breaks even from the cost per unit, fixed costs and expected units sold. Free, in your browser, nothing saved.
+- [Break Even Revenue](https://ajbsystems.co/break-even-revenue.html): Find the sales revenue at break even from fixed costs and the contribution margin ratio. Free, in your browser, nothing saved.
+- [Break-Even Units](https://ajbsystems.co/breakeven.html): Units you must sell before you start making money. Free, in your browser, nothing saved.
+- [Budget — Give every dollar a job — Adam Blutrich](https://ajbsystems.co/budget.html): A calm monthly budget on the 50/30/20 plan: needs, wants, savings, and what is left unplanned. Free, private, saved in your browser. By Adam Blutrich.
+- [Bulb Swap Savings](https://ajbsystems.co/bulbswap.html): Yearly savings from swapping old bulbs for LEDs. Free, in your browser, nothing saved.
+- [Burn Multiple](https://ajbsystems.co/burn-multiple.html): Find the burn multiple from the net burn and the net new annual recurring revenue. Free, in your browser, nothing saved.
+- [CAC Payback Months](https://ajbsystems.co/cac-payback-months.html): Find the months to earn back customer acquisition cost from the cost, the monthly revenue per customer and the gross margin. Free, in your browser, nothing saved.
+- [CAGR Calculator](https://ajbsystems.co/cagr-calculator.html): Find the compound annual growth rate from a start value, end value and number of years. Free, in your browser, nothing saved.
+- [Cantilever Tip Deflection](https://ajbsystems.co/cantilever-deflection.html): Find the tip deflection of a cantilever with a load at the end from the load, length, modulus and second moment of area. Free, in your browser, nothing saved.
+- [Capital Gains Tax](https://ajbsystems.co/capital-gains-tax.html): Find the tax on a gain from the sale price, the cost and the tax rate. General information, not tax advice. Free, in your browser, nothing saved.
+- [Capitals - The Flash Quiz](https://ajbsystems.co/capitals.html): Capital cities, one card at a time. How many can you streak? Free, no account, nothing saved.
+- [CAPM Expected Return](https://ajbsystems.co/capm-expected-return.html): Find the expected return of an investment from the risk free rate, beta and the market return. Free, in your browser, nothing saved.
+- [Car Cost Per Month](https://ajbsystems.co/carowner.html): True monthly cost of a car with depreciation and running costs. Free, in your browser, nothing saved.
+- [Card - What to Write, When Words Are Hard](https://ajbsystems.co/card.html): Pick the occasion and the tone. Get a message you can make your own. Free, no account.
+- [Card Payoff Time](https://ajbsystems.co/cardpayoff.html): Months and interest to clear a card at a fixed payment. Free, in your browser, nothing saved.
+- [Carpet Square Yards](https://ajbsystems.co/carpet-square-yards.html): Find the carpet you need in square yards from the room length and width in feet and a waste allowance. Free, in your browser, nothing saved.
+- [Cash Conversion Cycle](https://ajbsystems.co/cash-conversion-cycle.html): Find the cash conversion cycle from days inventory, days sales outstanding and days payables outstanding. Free, in your browser, nothing saved.
+- [Cashback Card Check](https://ajbsystems.co/cashback.html): Net yearly value of a cashback card after its fee. Free, in your browser, nothing saved.
+- [Centimetres to Feet](https://ajbsystems.co/centimetres-to-feet.html): Convert centimetres to feet. Free, in your browser, nothing saved.
+- [Coffee - The Right Ratio](https://ajbsystems.co/coffee.html): Beans to water by method, dialed to your strength. Free, no account, nothing saved.
+- [Coffee Extraction Yield](https://ajbsystems.co/coffee-extraction-yield.html): Find the extraction yield of a brew from the TDS percent, the beverage weight and the coffee dose. Free, in your browser, nothing saved.
+- [Commission Pay](https://ajbsystems.co/commission.html): Total pay from a base amount and a commission rate. Free, in your browser, nothing saved.
+- [Commute Cost](https://ajbsystems.co/commute.html): Yearly cost, distance and hours of your commute. Free, in your browser, nothing saved.
+- [Compound — Small deposits, long years — Adam Blutrich](https://ajbsystems.co/compound.html): Compound interest with a live growth curve: starting amount, monthly addition, return rate and years, with what you put in versus what growth earned. By Adam Blutrich.
+- [Continuous Compounding](https://ajbsystems.co/continuous-compounding.html): Find the value of money that grows continuously from the starting amount, yearly rate and years. Free, in your browser, nothing saved.
+- [Contribution Margin](https://ajbsystems.co/contribution-margin.html): Find the contribution margin per unit and as a percent of price from price and variable cost. Free, in your browser, nothing saved.
+- [Cost per Click](https://ajbsystems.co/cost-per-click.html): Find the cost per click from ad spend and clicks. Free, in your browser, nothing saved.
+- [Cost Per Serving](https://ajbsystems.co/costperserving.html): Cost per serving from a recipe total. Free, in your browser, nothing saved.
+- [Cost per Square Foot](https://ajbsystems.co/cost-per-square-foot.html): Find the cost per square foot, and per square metre, from a total price and an area in square feet. Free, in your browser, nothing saved.
+- [Cost per Thousand Impressions](https://ajbsystems.co/cost-per-thousand-impressions.html): Find the cost per thousand ad impressions from ad spend and impressions. Free, in your browser, nothing saved.
+- [Cost Per Use](https://ajbsystems.co/costperuse.html): The true cost of an item per use over its life. Free, in your browser, nothing saved.
+- [Credit Utilization](https://ajbsystems.co/credit-utilization.html): Find credit utilization from a card balance and its limit. Free, in your browser, nothing saved.
+- [Current Ratio Calculator](https://ajbsystems.co/current-ratio.html): Find the current ratio of a business from its current assets and current liabilities. Free, in your browser, nothing saved.
+- [Customer Acquisition Cost](https://ajbsystems.co/customer-acquisition-cost.html): Find customer acquisition cost from sales and marketing spend and the new customers won. Free, in your browser, nothing saved.
+- [Daily Interest](https://ajbsystems.co/dailyinterest.html): Interest per day, month and year on a balance. Free, in your browser, nothing saved.
+- [Days Inventory Outstanding](https://ajbsystems.co/days-inventory-outstanding.html): Find days inventory outstanding from average inventory and the cost of goods sold for the year. Free, in your browser, nothing saved.
+- [Debt Service Coverage Ratio](https://ajbsystems.co/debt-service-coverage.html): Find the debt service coverage ratio from yearly net operating income and yearly debt payments. Free, in your browser, nothing saved.
+- [Debt to Equity Ratio](https://ajbsystems.co/debt-to-equity.html): Find the debt to equity ratio from total debt and total shareholder equity. Free, in your browser, nothing saved.
+- [Debt to Income Ratio](https://ajbsystems.co/back-end-dti.html): Find the debt to income ratio from total monthly debt payments and gross monthly income. Free, in your browser, nothing saved.
+- [Debt-to-Income](https://ajbsystems.co/debtratio.html): Debt-to-income ratio with a plain range label. Free, in your browser, nothing saved.
+- [Density Altitude](https://ajbsystems.co/density-altitude.html): Estimate density altitude from the pressure altitude in feet and the outside temperature in C. Free, in your browser, nothing saved.
+- [Displacement Length Ratio](https://ajbsystems.co/displacement-length-ratio.html): Find the displacement length ratio of a boat from its weight in pounds and its waterline length in feet. Free, in your browser, nothing saved.
+- [Dividend Payout Ratio](https://ajbsystems.co/dividend-payout-ratio.html): Find the dividend payout ratio from dividends paid and net income. Free, in your browser, nothing saved.
+- [Dividend Yield Calculator](https://ajbsystems.co/dividend-yield.html): Find the dividend yield from the yearly dividend per share and the share price. Free, in your browser, nothing saved.
+- [Dollar Cost Average Price](https://ajbsystems.co/dollar-cost-average-price.html): Find your average cost per share when you invest the same amount at three different prices. Free, in your browser, nothing saved.
+- [Doubling Time Calculator](https://ajbsystems.co/doubling-time.html): Find how many years it takes money to double at a yearly compound growth rate. Free, in your browser, nothing saved.
+- [Down Payment](https://ajbsystems.co/downpayment.html): Down payment and loan amount from a price and a percentage. Free, in your browser, nothing saved.
+- [Economic Order Quantity](https://ajbsystems.co/economic-order-quantity.html): Find the order size that minimises cost from the yearly demand, the cost per order and the holding cost per unit per year. Free, in your browser, nothing saved.
+- [Effective Tax Rate](https://ajbsystems.co/effective-tax-rate.html): Find your effective tax rate from the tax paid and your income. Free, in your browser, nothing saved.
+- [Enterprise Value](https://ajbsystems.co/enterprise-value.html): Find enterprise value from market capitalisation, total debt and cash. Free, in your browser, nothing saved.
+- [Equity Multiplier](https://ajbsystems.co/equity-multiplier.html): Find the equity multiplier from total assets and shareholder equity. Free, in your browser, nothing saved.
+- [EV Cost per 100 km](https://ajbsystems.co/ev-cost-per-100km.html): Find the electricity cost of 100 kilometres from the consumption in kWh per 100 km and the price per kWh. Free, in your browser, nothing saved.
+- [Exchange Fee](https://ajbsystems.co/exchangefee.html): Money received after a currency exchange fee. Free, in your browser, nothing saved.
+- [Extension Cord Voltage Drop](https://ajbsystems.co/extension-cord-voltage-drop.html): Find the voltage drop on a copper cord from the length, current, supply voltage and wire gauge (AWG 14, 12, 10 or 8). Free, in your browser, nothing saved.
+- [Extra Payment Payoff](https://ajbsystems.co/loanextra.html): Interest and months saved by paying extra each month. Free, in your browser, nothing saved.
+- [Fee Drag Over Years](https://ajbsystems.co/fee-drag-over-years.html): Find how much a yearly fee costs over time from the start amount, return, expense ratio and years. A projection, not advice. Free, in your browser, nothing saved.
+- [Feet and Centimetres](https://ajbsystems.co/heightconv.html): Convert a height between feet and inches and centimetres. Free, in your browser, nothing saved.
+- [Feet Per Second to Kilometres Per Hour](https://ajbsystems.co/feet-per-second-to-kilometres-per-hour.html): Convert feet per second to kilometres per hour. Free, in your browser, nothing saved.
+- [Feet Per Second to Knots](https://ajbsystems.co/feet-per-second-to-knots.html): Convert feet per second to knots. Free, in your browser, nothing saved.
+- [Feet Per Second to Metres Per Second](https://ajbsystems.co/feet-per-second-to-metres-per-second.html): Convert feet per second to metres per second. Free, in your browser, nothing saved.
+- [Feet Per Second to Miles Per Hour](https://ajbsystems.co/feet-per-second-to-miles-per-hour.html): Convert feet per second to miles per hour. Free, in your browser, nothing saved.
+- [Feet to Centimetres](https://ajbsystems.co/feet-to-centimetres.html): Convert feet to centimetres. Free, in your browser, nothing saved.
+- [Feet to Inches](https://ajbsystems.co/feet-to-inches.html): Convert feet to inches. Free, in your browser, nothing saved.
+- [Feet to Kilometres](https://ajbsystems.co/feet-to-kilometres.html): Convert feet to kilometres. Free, in your browser, nothing saved.
+- [Feet to Metres](https://ajbsystems.co/feet-to-metres.html): Convert feet to metres. Free, in your browser, nothing saved.
+- [Feet to Miles](https://ajbsystems.co/feet-to-miles.html): Convert feet to miles. Free, in your browser, nothing saved.
+- [Feet to Millimetres](https://ajbsystems.co/feet-to-millimetres.html): Convert feet to millimetres. Free, in your browser, nothing saved.
+- [Feet to Nautical Miles](https://ajbsystems.co/feet-to-nautical-miles.html): Convert feet to nautical miles. Free, in your browser, nothing saved.
+- [Feet to Yards](https://ajbsystems.co/feet-to-yards.html): Convert feet to yards. Free, in your browser, nothing saved.
+- [Fence Pickets](https://ajbsystems.co/fence-pickets.html): Find how many pickets a fence needs from its length in feet, the picket width in inches and the gap in inches. Free, in your browser, nothing saved.
+- [Final - Exam Grade Calculator](https://ajbsystems.co/final.html): Enter your current mark, the exam weight and the grade you want. final shows the exact exam mark you need. Free, no account, nothing saved.
+- [Financial Independence Number](https://ajbsystems.co/fire-number.html): Find the savings target for a yearly spending level and a withdrawal rate. A rule of thumb, not advice. Free, in your browser, nothing saved.
+- [Flash - Flashcards That Stay Yours](https://ajbsystems.co/flash.html): Type your cards, tap to flip, no account. Saved only on your device.
+- [Freelance Rate](https://ajbsystems.co/freelance.html): Hourly rate needed to reach a yearly income goal. Free, in your browser, nothing saved.
+- [GCD and LCM](https://ajbsystems.co/gcdlcm.html): Greatest common divisor and least common multiple of two numbers. Free, in your browser, nothing saved.
+- [Gift - Ideas That Fit the Person](https://ajbsystems.co/gift.html): Pick who and the budget. Get grounded ideas, keep a shortlist. Free, no account.
+- [Grocery Per Day](https://ajbsystems.co/groceryday.html): Grocery cost per person per day from a monthly total. Free, in your browser, nothing saved.
+- [Gross Profit Margin](https://ajbsystems.co/gross-profit-margin.html): Find the gross profit margin from revenue and the cost of goods sold. Free, in your browser, nothing saved.
+- [Gross Rent Multiplier](https://ajbsystems.co/gross-rent-multiplier.html): Find the gross rent multiplier from a property price and its yearly rent. Free, in your browser, nothing saved.
+- [Hectares to Square Feet](https://ajbsystems.co/hectares-to-square-feet.html): Convert hectares to square feet. Free, in your browser, nothing saved.
+- [Holding Period Return](https://ajbsystems.co/holding-period-return.html): Find the total return of an investment from the buy price, the sell price and the income received. General information, not advice. Free, in your browser, nothing saved.
+- [Horsepower from Torque](https://ajbsystems.co/horsepower-from-torque.html): Find horsepower from torque in pound feet and engine speed in rpm. Free, in your browser, nothing saved.
+- [Hourly - What Your Time Earns](https://ajbsystems.co/hourly.html): Salary to hourly in one field, with your earnings ticking live. Free, no account, nothing saved.
+- [Housing Cost Ratio](https://ajbsystems.co/front-end-dti.html): Find the housing cost ratio from monthly housing cost and gross monthly income. Free, in your browser, nothing saved.
+- [Hull Speed](https://ajbsystems.co/hull-speed.html): Estimate the hull speed of a displacement boat from its waterline length in feet. Free, in your browser, nothing saved.
+- [HVAC Sensible Heat](https://ajbsystems.co/hvac-sensible-heat.html): Find the sensible heat carried by an air flow from the airflow in cubic feet per minute and the temperature difference in F. Free, in your browser, nothing saved.
+- [Inches to Feet](https://ajbsystems.co/inches-to-feet.html): Convert inches to feet. Free, in your browser, nothing saved.
+- [Inductor Energy](https://ajbsystems.co/inductor-energy.html): Find the energy stored in an inductor from its inductance in millihenries and the current in amps. Free, in your browser, nothing saved.
+- [Inflation Value](https://ajbsystems.co/inflation.html): Future price and buying power at a steady inflation rate. Free, in your browser, nothing saved.
+- [Interest Coverage Ratio](https://ajbsystems.co/interest-coverage-ratio.html): Find the interest coverage ratio from operating profit and interest expense. Free, in your browser, nothing saved.
+- [Interest Only Payment](https://ajbsystems.co/interest-only-payment.html): Find the monthly payment on an interest only loan from the loan amount and the yearly rate. Free, in your browser, nothing saved.
+- [Internal Rate of Return](https://ajbsystems.co/irr-two-years.html): Find the internal rate of return of a project with an initial investment and cash flows in years 1 and 2. Free, in your browser, nothing saved.
+- [Inventory Turnover](https://ajbsystems.co/inventory-turnover.html): Find inventory turnover and days of stock from cost of goods sold and average inventory. Free, in your browser, nothing saved.
+- [Inverting Op Amp Gain](https://ajbsystems.co/inverting-op-amp-gain.html): Find the gain of an inverting op amp from the feedback and input resistors. Free, in your browser, nothing saved.
+- [Invoice — Bill it properly, in minutes — Adam Blutrich](https://ajbsystems.co/invoice.html): Clean invoices with line items, quantities, rates and tax, ready to print or save as PDF. Free, no account. By Adam Blutrich.
+- [Kelly Fraction](https://ajbsystems.co/kelly-fraction.html): Find the Kelly fraction from the win chance and the payoff ratio. General information, not advice. Free, in your browser, nothing saved.
+- [Kilometres Per Hour to Feet Per Second](https://ajbsystems.co/kilometres-per-hour-to-feet-per-second.html): Convert kilometres per hour to feet per second. Free, in your browser, nothing saved.
+- [Kilometres to Feet](https://ajbsystems.co/kilometres-to-feet.html): Convert kilometres to feet. Free, in your browser, nothing saved.
+- [Knots to Feet Per Second](https://ajbsystems.co/knots-to-feet-per-second.html): Convert knots to feet per second. Free, in your browser, nothing saved.
+- [LED Resistor Calculator](https://ajbsystems.co/led-resistor.html): Find the series resistor for an LED from the supply voltage, LED forward voltage and LED current. Free, in your browser, nothing saved.
+- [LED Strip Power](https://ajbsystems.co/led-strip-power.html): Find the power of an LED strip from its length in metres and its watts per metre, plus the current at the supply voltage. Free, in your browser, nothing saved.
+- [Loan Balance After N Payments](https://ajbsystems.co/loan-balance-after-payments.html): Find the balance left on a fixed loan after a number of monthly payments, from the loan, yearly rate, term in months and payments made. Free, in your browser, nothing saved.
+- [Loan Payoff Time](https://ajbsystems.co/loan-payoff-time.html): Find how many months it takes to pay off a balance from the balance, yearly rate and monthly payment. Free, in your browser, nothing saved.
+- [Loan to Value Ratio](https://ajbsystems.co/loan-to-value.html): Find the loan to value ratio from a loan amount and the property value. Free, in your browser, nothing saved.
+- [Lorentz Force](https://ajbsystems.co/lorentz-force.html): Find the force on a moving charge from the charge in coulombs, speed and magnetic field. The charge moves at right angles to the field. Free, in your browser, nothing saved.
+- [LTV to CAC Ratio](https://ajbsystems.co/ltv-to-cac-ratio.html): Find the ratio of customer lifetime value to the cost of winning the customer. Free, in your browser, nothing saved.
+- [Lumens Needed](https://ajbsystems.co/light-lumens-needed.html): Find the lumens a room needs from its area in square feet and the foot-candles you want (20 for living areas, 50 for kitchens). Free, in your browser, nothing saved.
+- [Lunch - Pack or Buy, in Real Dollars](https://ajbsystems.co/lunch.html): What buying lunch actually costs you a year, next to packing it. Free, no account, nothing saved.
+- [Magnetic Force on a Wire](https://ajbsystems.co/magnetic-force-on-wire.html): Find the force on a wire in a magnetic field from the field strength, current, length and angle. Free, in your browser, nothing saved.
+- [Magnitude to Brightness Ratio](https://ajbsystems.co/magnitude-brightness-ratio.html): Find how many times brighter a star is than another from their apparent magnitudes. Free, in your browser, nothing saved.
+- [Margin and Markup](https://ajbsystems.co/margin.html): Margin and markup from a cost and a selling price. Free, in your browser, nothing saved.
+- [Margin Call Price](https://ajbsystems.co/margin-call-price.html): Find the price at which a margin call would trigger from the buy price, the percent borrowed and the maintenance level. General information, not advice. Free, in your browser, nothing saved.
+- [Margin to Markup](https://ajbsystems.co/markup-from-margin.html): Convert a gross margin percent to the markup percent on cost it needs. Free, in your browser, nothing saved.
+- [Markup Calculator](https://ajbsystems.co/markup-calculator.html): Find the markup percent from a cost and a selling price, and the margin it gives. Free, in your browser, nothing saved.
+- [Meeting Cost](https://ajbsystems.co/meetingcost.html): The cost of a meeting from attendees, hourly cost and length. Free, in your browser, nothing saved.
+- [Metres Per Second to Feet Per Second](https://ajbsystems.co/metres-per-second-to-feet-per-second.html): Convert metres per second to feet per second. Free, in your browser, nothing saved.
+- [Metres to Feet](https://ajbsystems.co/metres-to-feet.html): Convert metres to feet. Free, in your browser, nothing saved.
+- [Miles Per Hour to Feet Per Second](https://ajbsystems.co/miles-per-hour-to-feet-per-second.html): Convert miles per hour to feet per second. Free, in your browser, nothing saved.
+- [Miles to Feet](https://ajbsystems.co/miles-to-feet.html): Convert miles to feet. Free, in your browser, nothing saved.
+- [Millimetres to Feet](https://ajbsystems.co/millimetres-to-feet.html): Convert millimetres to feet. Free, in your browser, nothing saved.
+- [Mintick - Watch Today Pay](https://ajbsystems.co/mintick.html): Your pay, ticking up live as the workday runs. Free, no account, nothing saved.
+- [Mortgage — The real cost of the loan — Adam Blutrich](https://ajbsystems.co/mortgage.html): Monthly payment, total interest and payoff date for a home loan, with term comparison and a principal-versus-interest split. By Adam Blutrich.
+- [Mulch Bags](https://ajbsystems.co/mulch-depth-bags.html): Find how many 2 cubic foot bags of mulch cover a bed from the area in square feet and the depth in inches. Free, in your browser, nothing saved.
+- [Nautical Miles to Feet](https://ajbsystems.co/nautical-miles-to-feet.html): Convert nautical miles to feet. Free, in your browser, nothing saved.
+- [Net Present Value](https://ajbsystems.co/net-present-value.html): Find the net present value of an investment with three yearly cash flows and a discount rate. Free, in your browser, nothing saved.
+- [Net Profit Margin](https://ajbsystems.co/net-profit-margin.html): Find net profit margin from net profit and revenue. Free, in your browser, nothing saved.
+- [Non Inverting Op Amp Gain](https://ajbsystems.co/noninverting-op-amp-gain.html): Find the gain of a non inverting op amp from the feedback resistor and the resistor to ground. Free, in your browser, nothing saved.
+- [Odd Angle Out 3x3](https://ajbsystems.co/odd-angle-out-3x3.html): Visual game: Find the bar tilted differently. Free, in your browser, nothing saved.
+- [Odd Shade Out 3x3](https://ajbsystems.co/odd-shade-out-3x3.html): Visual game: Pick the tile with a different shade. Free, in your browser, nothing saved.
+- [Odd Size Out 3x3](https://ajbsystems.co/odd-size-out-3x3.html): Visual game: Find the dot that is a different size. Free, in your browser, nothing saved.
+- [Original Price](https://ajbsystems.co/origprice.html): Find the price before a discount from the sale price. Free, in your browser, nothing saved.
+- [Overtime Pay](https://ajbsystems.co/overtime.html): Weekly pay when hours past a limit earn extra. Free, in your browser, nothing saved.
+- [Pavers Needed](https://ajbsystems.co/pavers-needed.html): Find how many pavers you need from the area in square feet, the paver size in inches and a waste allowance. Free, in your browser, nothing saved.
+- [Pay Converter](https://ajbsystems.co/paycalc.html): Convert an hourly rate to weekly, monthly and yearly pay. Free, in your browser, nothing saved.
+- [Payback Period](https://ajbsystems.co/payback.html): Months for monthly savings to repay an upfront cost. Free, in your browser, nothing saved.
+- [Payback Years](https://ajbsystems.co/solarpay.html): Years for savings to repay what a purchase cost. Free, in your browser, nothing saved.
+- [Payday - What You Can Spend Today](https://ajbsystems.co/payday.html): Money left, days left, one daily number. Free, no account, saved only on your device.
+- [PEG Ratio](https://ajbsystems.co/peg-ratio.html): Find the PEG ratio from the price to earnings ratio and the expected yearly earnings growth. General information, not advice. Free, in your browser, nothing saved.
+- [Perpetuity Value](https://ajbsystems.co/perpetuity-value.html): Find the present value of a payment that repeats forever, from the yearly payment and the discount rate. Free, in your browser, nothing saved.
+- [Phrase - Your Own Travel Phrase Cards](https://ajbsystems.co/phrase.html): Save the sentences you actually need, in the language you need them. Flip to practice. Free, no account.
+- [Pizza Value](https://ajbsystems.co/pizza.html): Compare two pizza sizes by price per square inch. Free, in your browser, nothing saved.
+- [Plan Compare](https://ajbsystems.co/phoneplan.html): Total cost of two phone plans over a period. Free, in your browser, nothing saved.
+- [Position Size](https://ajbsystems.co/position-size.html): Find the number of shares to buy from the account size, the percent you risk, the entry price and the stop price. General information, not advice. Free, in your browser, nothing saved.
+- [Present Value](https://ajbsystems.co/presentvalue.html): Present value of equal monthly payments at a yearly rate. Free, in your browser, nothing saved.
+- [Present Value of an Annuity](https://ajbsystems.co/present-value-annuity.html): Find the present value of equal yearly payments from the payment, yearly rate and years. Free, in your browser, nothing saved.
+- [Price Before Tax](https://ajbsystems.co/sales-tax-reverse.html): Find the price before sales tax from a total paid and the tax rate. Free, in your browser, nothing saved.
+- [Price for a Target Margin](https://ajbsystems.co/price-from-margin.html): Find the selling price that gives a target gross margin from a cost. Free, in your browser, nothing saved.
+- [Price to Book Ratio](https://ajbsystems.co/price-to-book.html): Find the price to book ratio from a share price and book value per share. Free, in your browser, nothing saved.
+- [Price to Earnings Ratio](https://ajbsystems.co/price-to-earnings.html): Find the price to earnings ratio from a share price and earnings per share. Free, in your browser, nothing saved.
+- [Price to Sales Ratio](https://ajbsystems.co/price-to-sales.html): Find the price to sales ratio from market capitalisation and yearly sales. Free, in your browser, nothing saved.
+- [Profitability Index](https://ajbsystems.co/profitability-index.html): Find the profitability index from the present value of cash flows and the initial investment. Free, in your browser, nothing saved.
+- [Property Tax from Mill Rate](https://ajbsystems.co/property-tax-mill-rate.html): Find the yearly property tax from the assessed value and the mill rate (dollars per 1,000 of value). Free, in your browser, nothing saved.
+- [Prorated Rent](https://ajbsystems.co/prorate.html): Rent owed when you move in partway through a month. Free, in your browser, nothing saved.
+- [Quick Ratio Calculator](https://ajbsystems.co/quick-ratio.html): Find the quick (acid test) ratio from cash, receivables and current liabilities. Free, in your browser, nothing saved.
+- [Rafter Length](https://ajbsystems.co/rafter-length.html): Find the rafter length from the horizontal run in feet and the roof pitch as rise per 12 inches of run. Free, in your browser, nothing saved.
+- [Raise Calculator](https://ajbsystems.co/raise.html): See your new salary and pay per period after a raise. Free, in your browser, nothing saved.
+- [Real Interest Rate](https://ajbsystems.co/real-interest-rate.html): Find the real interest rate from a nominal rate and an inflation rate using the Fisher equation. Free, in your browser, nothing saved.
+- [Regular Savings Future Value](https://ajbsystems.co/annuity-future-value.html): Find the future value of equal deposits made at the end of each period, at a fixed rate per period. Free, in your browser, nothing saved.
+- [Rent Budget](https://ajbsystems.co/rent-affordability.html): Find a rent budget from monthly income and the share of income you want to spend on rent. Free, in your browser, nothing saved.
+- [Rent Split](https://ajbsystems.co/rentsplit.html): Split the rent by how big each room is. Free, in your browser, nothing saved.
+- [Rental Yield](https://ajbsystems.co/rentalyield.html): Gross and net rental yield from price, rent and costs. Free, in your browser, nothing saved.
+- [Repeating Dates List](https://ajbsystems.co/repeating-dates-list.html): List a run of dates that repeat every so many days, such as every 14 days for ten pay periods. Free, in your browser, nothing saved.
+- [Resistor Power](https://ajbsystems.co/resistor-power-dissipation.html): Find the power a resistor dissipates from the current in milliamps and the resistance in ohms. Free, in your browser, nothing saved.
+- [Resting Calories from Lean Mass](https://ajbsystems.co/katch-mcardle-bmr.html): Estimate resting calories from lean body mass in kilograms. An estimate, not medical advice. Free, in your browser, nothing saved.
+- [Retirement Number](https://ajbsystems.co/retire.html): Savings needed to draw a monthly income at a set rate. Free, in your browser, nothing saved.
+- [Risk Reward Ratio](https://ajbsystems.co/risk-reward-ratio.html): Find the risk reward ratio from the entry, the stop and the target price. Free, in your browser, nothing saved.
+- [ROI and Growth Rate](https://ajbsystems.co/roi.html): Return on investment and the yearly growth rate behind it. Free, in your browser, nothing saved.
+- [Room Volume Calculator](https://ajbsystems.co/room-volume.html): Find the volume of a room in cubic feet, cubic metres and litres from its length, width and height in feet. Free, in your browser, nothing saved.
+- [Round-Up Savings](https://ajbsystems.co/roundup.html): Yearly savings from rounding purchases up to the next dollar. Free, in your browser, nothing saved.
+- [Rule of 40](https://ajbsystems.co/rule-of-40.html): Find the rule of 40 score for a software company from yearly revenue growth and profit margin. Free, in your browser, nothing saved.
+- [Salary to Hourly](https://ajbsystems.co/salaryhourly.html): Hourly rate from a yearly salary and working time. Free, in your browser, nothing saved.
+- [Sales Tax](https://ajbsystems.co/salestax.html): Add sales tax to a price or find the price before tax. Free, in your browser, nothing saved.
+- [Savings - Watch the Jar Fill](https://ajbsystems.co/savings.html): Pick a goal, log what you put away, watch it fill. Stays on your device. Free, no account.
+- [Savings Rate](https://ajbsystems.co/savingsrate.html): Savings rate from income and spending. Free, in your browser, nothing saved.
+- [Secret Santa Draw](https://ajbsystems.co/santa.html): Draw gift-giving pairs with nobody drawing themselves. Free, in your browser, nothing saved.
+- [Shingle Bundles](https://ajbsystems.co/roofing-shingle-bundles.html): Find how many shingle bundles a roof needs from the roof area in square feet and a waste allowance, at 3 bundles per 100 square feet. Free, in your browser, nothing saved.
+- [Shipping Weight](https://ajbsystems.co/dimweight.html): Dimensional weight and billable weight of a parcel. Free, in your browser, nothing saved.
+- [Shower Cost](https://ajbsystems.co/showercost.html): Water used and cost per shower and per month. Free, in your browser, nothing saved.
+- [Simple Interest](https://ajbsystems.co/simpleinterest.html): Simple interest and total owed on an amount over time. Free, in your browser, nothing saved.
+- [Sinking Fund Payment](https://ajbsystems.co/sinking-fund-payment.html): Find the yearly payment needed to reach a target amount, from the target, the yearly rate and the number of years. Free, in your browser, nothing saved.
+- [Sleep Debt](https://ajbsystems.co/sleepdebt.html): Sleep debt or surplus over a run of nights. Free, in your browser, nothing saved.
+- [Solenoid Magnetic Field](https://ajbsystems.co/solenoid-field.html): Find the magnetic field inside a long solenoid from the turns, length and current. Free, in your browser, nothing saved.
+- [Sourdough Feed Amounts](https://ajbsystems.co/sourdough-feed.html): Find the flour and water to feed a starter at a 1 to a to b ratio from the starter weight. Free, in your browser, nothing saved.
+- [Split — The bill, settled fairly — Adam Blutrich](https://ajbsystems.co/split.html): Split a bill equally or itemized, with tax and tip handled fairly, rounding that adds up, and a summary you can paste. By Adam Blutrich.
+- [Square Centimetres to Square Feet](https://ajbsystems.co/square-centimetres-to-square-feet.html): Convert square centimetres to square feet. Free, in your browser, nothing saved.
+- [Square Feet to Acres](https://ajbsystems.co/square-feet-to-acres.html): Convert square feet to acres. Free, in your browser, nothing saved.
+- [Square Feet to Hectares](https://ajbsystems.co/square-feet-to-hectares.html): Convert square feet to hectares. Free, in your browser, nothing saved.
+- [Square Feet to Square Centimetres](https://ajbsystems.co/square-feet-to-square-centimetres.html): Convert square feet to square centimetres. Free, in your browser, nothing saved.
+- [Square Feet to Square Inches](https://ajbsystems.co/square-feet-to-square-inches.html): Convert square feet to square inches. Free, in your browser, nothing saved.
+- [Square Feet to Square Kilometres](https://ajbsystems.co/square-feet-to-square-kilometres.html): Convert square feet to square kilometres. Free, in your browser, nothing saved.
+- [Square Feet to Square Metres](https://ajbsystems.co/square-feet-to-square-metres.html): Convert square feet to square metres. Free, in your browser, nothing saved.
+- [Square Feet to Square Miles](https://ajbsystems.co/square-feet-to-square-miles.html): Convert square feet to square miles. Free, in your browser, nothing saved.
+- [Square Feet to Square Yards](https://ajbsystems.co/square-feet-to-square-yards.html): Convert square feet to square yards. Free, in your browser, nothing saved.
+- [Square Inches to Square Feet](https://ajbsystems.co/square-inches-to-square-feet.html): Convert square inches to square feet. Free, in your browser, nothing saved.
+- [Square Kilometres to Square Feet](https://ajbsystems.co/square-kilometres-to-square-feet.html): Convert square kilometres to square feet. Free, in your browser, nothing saved.
+- [Square Metres to Square Feet](https://ajbsystems.co/square-metres-to-square-feet.html): Convert square metres to square feet. Free, in your browser, nothing saved.
+- [Square Miles to Square Feet](https://ajbsystems.co/square-miles-to-square-feet.html): Convert square miles to square feet. Free, in your browser, nothing saved.
+- [Square Yards to Square Feet](https://ajbsystems.co/square-yards-to-square-feet.html): Convert square yards to square feet. Free, in your browser, nothing saved.
+- [Stacked Discount](https://ajbsystems.co/discount.html): The real price after two discounts are applied in a row. Free, in your browser, nothing saved.
+- [Stacked Discounts](https://ajbsystems.co/discountstack.html): Final price after two discounts applied one after the other. Free, in your browser, nothing saved.
+- [Stock Split Adjusted Price](https://ajbsystems.co/stock-split-adjusted-price.html): Find the price after a split such as 3 for 1 from the old price and the split ratio. Free, in your browser, nothing saved.
+- [Subcount - What Your Subscriptions Really Cost](https://ajbsystems.co/subcount.html): List your subscriptions, see the yearly total in one number. Free, no account, saved only on your device.
+- [Tables - Times Tables, Drilled Kindly](https://ajbsystems.co/tables.html): Multiplication practice that adapts to what you miss. Free, no account, nothing saved.
+- [Take-Home Pay](https://ajbsystems.co/takehome.html): Estimated take-home pay with a flat tax and savings rate. Free, in your browser, nothing saved.
+- [Tax Equivalent Yield](https://ajbsystems.co/tax-equivalent-yield.html): Find the taxable yield that matches a tax free yield at your tax rate. Free, in your browser, nothing saved.
+- [Three Phase Power](https://ajbsystems.co/three-phase-power.html): Find real power in a three phase system from line voltage, line current and power factor. Free, in your browser, nothing saved.
+- [Time to a Savings Goal](https://ajbsystems.co/time-to-savings-goal.html): Find how many months it takes to reach a savings goal from a monthly deposit and a yearly rate. Free, in your browser, nothing saved.
+- [Time to Triple Calculator](https://ajbsystems.co/tripling-time.html): Find how many years it takes money to triple at a yearly compound growth rate. Free, in your browser, nothing saved.
+- [Timestamp - Unix Time Converter](https://ajbsystems.co/timestamp.html): The current Unix time, live. Convert a timestamp to a readable date, or a date back to a timestamp. Free, no account.
+- [Tipping - What to Leave, Where](https://ajbsystems.co/tipping.html): Tip customs by country: restaurants, taxis, hotels. Free, no account, nothing saved.
+- [Trip Fuel Cost](https://ajbsystems.co/fuelcost.html): Fuel cost and litres for a trip of any length. Free, in your browser, nothing saved.
+- [True Airspeed Estimate](https://ajbsystems.co/true-airspeed-estimate.html): Estimate true airspeed from indicated airspeed and altitude using the 2 percent per 1,000 feet rule. Free, in your browser, nothing saved.
+- [Unit - Which Is Actually Cheaper](https://ajbsystems.co/unit.html): Enter two sizes and prices; unit shows which one is actually cheaper per 100 g. Free, no account, nothing saved.
+- [Unit Price Compare](https://ajbsystems.co/unitprice.html): Compare two packages by price per 100 units. Free, in your browser, nothing saved.
+- [Units for a Profit Target](https://ajbsystems.co/target-profit-units.html): Find how many units you must sell to reach a profit target from fixed costs, price, variable cost and the target. Free, in your browser, nothing saved.
+- [Utilisation Rate](https://ajbsystems.co/utilisation-rate.html): Find the utilisation rate from the billable hours and the available hours. Free, in your browser, nothing saved.
+- [Utility Share](https://ajbsystems.co/utilityshare.html): Split a shared bill by the days each person was there. Free, in your browser, nothing saved.
+- [Water Bill](https://ajbsystems.co/waterbill.html): Water bill from usage, a rate and a fixed charge. Free, in your browser, nothing saved.
+- [Watts to Amps Calculator](https://ajbsystems.co/watts-to-amps.html): Convert watts to amps from the power and the voltage (direct current or a power factor of 1). Free, in your browser, nothing saved.
+- [Weighted Average Cost of Capital](https://ajbsystems.co/wacc.html): Find the weighted average cost of capital from equity value, debt value, cost of equity, cost of debt and tax rate. Free, in your browser, nothing saved.
+- [Wire Voltage Drop](https://ajbsystems.co/wire-voltage-drop.html): Find the voltage drop of a copper wire from the current, one way length in metres and the cross section in square millimetres. Free, in your browser, nothing saved.
+- [Word Game Score](https://ajbsystems.co/word-game-score.html): Add up the standard tile values of a word in the classic English letter-tile word game, with an optional double or triple word multiplier. Free, in your browser, nothing saved.
+- [Working Capital Calculator](https://ajbsystems.co/working-capital.html): Find working capital from current assets and current liabilities. Free, in your browser, nothing saved.
+- [Yards to Feet](https://ajbsystems.co/yards-to-feet.html): Convert yards to feet. Free, in your browser, nothing saved.
+
+## Health and fitness
+
+- [3D Print Filament Length](https://ajbsystems.co/filament-length-3d-print.html): Find the length of filament from its weight, diameter and density. Free, in your browser, nothing saved.
+- [Amdahl Speedup](https://ajbsystems.co/amdahl-speedup.html): Find the speedup from adding processors from the share of the work that runs in parallel. Free, in your browser, nothing saved.
+- [Atbash Cipher](https://ajbsystems.co/atbash-cipher.html): Encode or decode text with the Atbash cipher, where a becomes z, b becomes y and so on. Run it again to decode. Free, in your browser, nothing saved.
+- [Base64 - Encode and Decode Base64](https://ajbsystems.co/base64.html): Text to Base64 and back, with full Unicode support. Runs entirely in your browser. Free, no account.
+- [Battery Runtime](https://ajbsystems.co/battery.html): Runtime of a battery from its capacity and the device draw. Free, in your browser, nothing saved.
+- [Blink Reflex](https://ajbsystems.co/blink-reflex.html): Reaction game: A very short wait, so you cannot guess. Free, in your browser, nothing saved.
+- [BMI Check](https://ajbsystems.co/bmi.html): Body mass index and its standard range. Free, in your browser, nothing saved.
+- [BMI Prime](https://ajbsystems.co/bmi-prime.html): Find BMI prime from the weight in kilograms and the height in centimetres. General information, not medical advice. Free, in your browser, nothing saved.
+- [Body Fat Mass](https://ajbsystems.co/body-fat-mass.html): Find fat mass and lean mass in kilograms from body weight and a body fat percentage. General information, not medical advice. Free, in your browser, nothing saved.
+- [Body Surface Area Calculator](https://ajbsystems.co/body-surface-area.html): Find body surface area with the Mosteller formula from height in centimetres and weight in kilograms. Free, in your browser, nothing saved.
+- [Brine Salt](https://ajbsystems.co/brine-salt.html): Find the grams of salt for a brine from the water in millilitres and the salt percent by weight. Free, in your browser, nothing saved.
+- [BTU to Calories](https://ajbsystems.co/btu-to-calories.html): Convert BTU to calories. Free, in your browser, nothing saved.
+- [BTU to Kilocalories](https://ajbsystems.co/btu-to-kilocalories.html): Convert BTU to kilocalories. Free, in your browser, nothing saved.
+- [Calories Burned by MET](https://ajbsystems.co/calories-burned-met.html): Find the calories burned from the activity MET value, body weight in kilograms and the minutes. Free, in your browser, nothing saved.
+- [Calories by Activity](https://ajbsystems.co/metburn.html): Calories burned from an activity MET value, weight and time. Free, in your browser, nothing saved.
+- [Calories from Macros](https://ajbsystems.co/calories-from-macros.html): Find calories from grams of protein, carbohydrate and fat at 4, 4 and 9 per gram. Free, in your browser, nothing saved.
+- [Calories to BTU](https://ajbsystems.co/calories-to-btu.html): Convert calories to BTU. Free, in your browser, nothing saved.
+- [Calories to Joules](https://ajbsystems.co/calories-to-joules.html): Convert calories to joules. Free, in your browser, nothing saved.
+- [Calories to Kilocalories](https://ajbsystems.co/calories-to-kilocalories.html): Convert calories to kilocalories. Free, in your browser, nothing saved.
+- [Calories to Kilojoules](https://ajbsystems.co/calories-to-kilojoules.html): Convert calories to kilojoules. Free, in your browser, nothing saved.
+- [Calories to Kilowatt Hours](https://ajbsystems.co/calories-to-kilowatt-hours.html): Convert calories to kilowatt hours. Free, in your browser, nothing saved.
+- [Calories to Watt Hours](https://ajbsystems.co/calories-to-watt-hours.html): Convert calories to watt hours. Free, in your browser, nothing saved.
+- [Cash Runway](https://ajbsystems.co/cash-runway.html): Find how many months your cash lasts from the cash balance and the monthly burn. Free, in your browser, nothing saved.
+- [Collatz Steps](https://ajbsystems.co/collatz.html): Steps for a number to reach 1 by halving evens and tripling odds plus 1. Free, in your browser, nothing saved.
+- [Collatz Steps](https://ajbsystems.co/collatz-steps.html): Count the steps for a number to reach 1 under the Collatz rule, and the highest value on the way. Free, in your browser, nothing saved.
+- [Cooper Test VO2 Max](https://ajbsystems.co/cooper-test-vo2max.html): Estimate VO2 max from the distance covered in a 12 minute run, in metres, using the Cooper formula. Free, in your browser, nothing saved.
+- [Course Grade](https://ajbsystems.co/coursegrade.html): Weighted course grade from scores and weights. Free, in your browser, nothing saved.
+- [CPU Execution Time](https://ajbsystems.co/cpu-execution-time.html): Find a program run time from the instruction count in millions, the cycles per instruction and the clock speed in GHz. Free, in your browser, nothing saved.
+- [Crosswind Component](https://ajbsystems.co/crosswind-component.html): Find the crosswind part of the wind from its speed and its angle off the runway heading. Free, in your browser, nothing saved.
+- [Cups of Water to Grams](https://ajbsystems.co/cups-of-water-to-grams.html): Convert cups of water to grams, with ounces. Free, in your browser, nothing saved.
+- [Daily Calories](https://ajbsystems.co/calories.html): Estimated daily calorie burn from the Mifflin-St Jeor formula. Free, in your browser, nothing saved.
+- [Dilution Calculator](https://ajbsystems.co/dilution-calculator.html): Find the final volume or the water to add when diluting a solution, from starting and target concentration. Free, in your browser, nothing saved.
+- [Dough Hydration](https://ajbsystems.co/baker-hydration.html): Find dough hydration as a baker percentage from the weight of water and flour. Free, in your browser, nothing saved.
+- [Energy Units](https://ajbsystems.co/energyunits.html): Convert energy between kilowatt-hours, joules, kilocalories and BTU. Free, in your browser, nothing saved.
+- [ERA Calculator](https://ajbsystems.co/earned-run-average.html): Find a baseball pitcher earned run average from earned runs and innings pitched. Free, in your browser, nothing saved.
+- [Fast Echo 3x3](https://ajbsystems.co/fast-echo-3x3.html): Memory game: Tiles flash for a blink. Free, in your browser, nothing saved.
+- [Foggy Maze 8x8](https://ajbsystems.co/foggy-maze-8x8.html): Maze game: You only see three steps ahead. Free, in your browser, nothing saved.
+- [Grams of Water to Cups](https://ajbsystems.co/grams-of-water-to-cups.html): Convert grams of water to US cups, with tablespoons. Free, in your browser, nothing saved.
+- [Gravel Weight](https://ajbsystems.co/gravel.html): Tonnes of gravel or stone for a bed, path or drive. Free, in your browser, nothing saved.
+- [Hashtag Maker](https://ajbsystems.co/hashtag-maker.html): Turn each line into a clean CamelCase hashtag with no spaces or symbols. Free, in your browser, nothing saved.
+- [Heart Rate Reserve](https://ajbsystems.co/heart-rate-reserve.html): Find heart rate reserve from a maximum and a resting heart rate. General information, not medical advice. Free, in your browser, nothing saved.
+- [Heart Rate Training Zone](https://ajbsystems.co/karvonen-zone.html): Find a target heart rate with the Karvonen method from max, resting rate and the intensity percent. Free, in your browser, nothing saved.
+- [Heart Rate Zones](https://ajbsystems.co/heartzones.html): Five heart rate zones from an age-based maximum. Free, in your browser, nothing saved.
+- [Heat Energy Calculator](https://ajbsystems.co/specific-heat-energy.html): Find the heat energy needed to change the temperature of a mass, from the mass in kilograms, the specific heat in J/kg/K (water is 4186) and the temperature change. Free, in your browser, nothing saved.
+- [Indent Lines](https://ajbsystems.co/indent-lines.html): Add the same number of spaces to the start of every line, or take them away. Free, in your browser, nothing saved.
+- [Jetlag - Land Ahead of It](https://ajbsystems.co/jetlag.html): A day-by-day sleep shift plan for your flight. Free, no account.
+- [Joules to Calories](https://ajbsystems.co/joules-to-calories.html): Convert joules to calories. Free, in your browser, nothing saved.
+- [Joules to Kilocalories](https://ajbsystems.co/joules-to-kilocalories.html): Convert joules to kilocalories. Free, in your browser, nothing saved.
+- [JSON Formatter](https://ajbsystems.co/json-formatter.html): Check that JSON is valid and print it with clean two space indents. Free, in your browser, nothing saved.
+- [Kilocalories to BTU](https://ajbsystems.co/kilocalories-to-btu.html): Convert kilocalories to BTU. Free, in your browser, nothing saved.
+- [Kilocalories to Calories](https://ajbsystems.co/kilocalories-to-calories.html): Convert kilocalories to calories. Free, in your browser, nothing saved.
+- [Kilocalories to Joules](https://ajbsystems.co/kilocalories-to-joules.html): Convert kilocalories to joules. Free, in your browser, nothing saved.
+- [Kilocalories to Kilojoules](https://ajbsystems.co/kilocalories-to-kilojoules.html): Convert kilocalories to kilojoules. Free, in your browser, nothing saved.
+- [Kilocalories to Kilowatt Hours](https://ajbsystems.co/kilocalories-to-kilowatt-hours.html): Convert kilocalories to kilowatt hours. Free, in your browser, nothing saved.
+- [Kilocalories to Watt Hours](https://ajbsystems.co/kilocalories-to-watt-hours.html): Convert kilocalories to watt hours. Free, in your browser, nothing saved.
+- [Kilojoules to Calories](https://ajbsystems.co/kilojoules-to-calories.html): Convert kilojoules to calories. Free, in your browser, nothing saved.
+- [Kilojoules to Kilocalories](https://ajbsystems.co/kilojoules-to-kilocalories.html): Convert kilojoules to kilocalories. Free, in your browser, nothing saved.
+- [Kilowatt Hours to Calories](https://ajbsystems.co/kilowatt-hours-to-calories.html): Convert kilowatt hours to calories. Free, in your browser, nothing saved.
+- [Kilowatt Hours to Kilocalories](https://ajbsystems.co/kilowatt-hours-to-kilocalories.html): Convert kilowatt hours to kilocalories. Free, in your browser, nothing saved.
+- [Latent Heat Energy](https://ajbsystems.co/latent-heat-energy.html): Find the energy to melt or boil a mass from the mass in kilograms and the latent heat in kilojoules per kilogram (ice melting is 334, water boiling 2257). Free, in your browser, nothing saved.
+- [Laundry - The Stain, Out](https://ajbsystems.co/laundry.html): Pick the stain, pick the fabric, get the steps. Free, no account, nothing saved.
+- [Lawn Seed](https://ajbsystems.co/lawnseed.html): Grass seed weight for a lawn area and sowing rate. Free, in your browser, nothing saved.
+- [Macro Grams](https://ajbsystems.co/macro.html): Grams of protein, carbs and fat for a calorie goal. Free, in your browser, nothing saved.
+- [Mixing Temperature](https://ajbsystems.co/mixing-water-temperature.html): Find the final temperature when two amounts of water mix from the masses and temperatures. Free, in your browser, nothing saved.
+- [Moonlog - A Quiet Sleep Log](https://ajbsystems.co/moonlog.html): When you slept, how you felt, and the shape of your week. Stays on your device. Free, no account.
+- [Number List Sorter](https://ajbsystems.co/number-list-sorter.html): Paste numbers separated by spaces, commas or lines and get them sorted both ways. Free, in your browser, nothing saved.
+- [One Rep Max Calculator](https://ajbsystems.co/one-rep-max.html): Estimate a one rep max from the weight lifted and the repetitions, using the Epley formula. Free, in your browser, nothing saved.
+- [Pace - Running Pace Calculator](https://ajbsystems.co/pace.html): Distance and finish time in. Pace per km and per mile, speed, and even splits out. Free, no account.
+- [Pace and Speed](https://ajbsystems.co/pacespeed.html): Convert a running pace per kilometre to speed and back. Free, in your browser, nothing saved.
+- [Pipe Flow Rate](https://ajbsystems.co/pipe-flow-rate.html): Find the flow in litres per second from the pipe diameter in centimetres and the water speed in metres per second. Free, in your browser, nothing saved.
+- [Pipe Volume](https://ajbsystems.co/pipevolume.html): Litres of water inside a round pipe. Free, in your browser, nothing saved.
+- [Plants - Water Them When They Need It](https://ajbsystems.co/plants.html): Add each plant and its type. See what is thirsty today. Free, no account.
+- [Power to Weight Ratio](https://ajbsystems.co/power-to-weight-ratio.html): Find a cyclist power to weight ratio in watts per kilogram. Free, in your browser, nothing saved.
+- [Power Units](https://ajbsystems.co/powerunits.html): Convert power between watts, kilowatts and horsepower. Free, in your browser, nothing saved.
+- [Proscons - Weigh It Properly](https://ajbsystems.co/proscons.html): Pros on one side, cons on the other, weights on both. A verdict bar tells you the truth. Free, no account, nothing saved.
+- [Protein Intake](https://ajbsystems.co/protein-intake.html): Find a daily protein target in grams from body weight in kilograms and grams per kilogram. General information, not medical advice. Free, in your browser, nothing saved.
+- [Pythagorean Win Expectation](https://ajbsystems.co/pythagorean-expectation.html): Find the expected win percentage from runs scored and runs allowed. Free, in your browser, nothing saved.
+- [Race Finish Time](https://ajbsystems.co/pace-per-km-to-finish.html): Find your finish time in minutes from your pace per kilometre and the race distance. Free, in your browser, nothing saved.
+- [Race Times](https://ajbsystems.co/racetimes.html): Finish times for 5K, 10K, half and full marathon from a pace per kilometre. Free, in your browser, nothing saved.
+- [RAID Usable Capacity](https://ajbsystems.co/raid-usable-capacity.html): Find the usable space of a RAID array from the number of disks, the size of each and the parity disks. Free, in your browser, nothing saved.
+- [Rain Harvest](https://ajbsystems.co/rainharvest.html): Litres of rainwater a roof can collect a year. Free, in your browser, nothing saved.
+- [Random Walk Distance](https://ajbsystems.co/random-walk-distance.html): Find the average distance from the start after n random steps of length one along a line. Free, in your browser, nothing saved.
+- [Reading Pace](https://ajbsystems.co/bookpace.html): Pages per day needed to finish a book by a deadline. Free, in your browser, nothing saved.
+- [Regex - Test Patterns Against Real Text](https://ajbsystems.co/regex.html): Type a pattern, see every match highlighted and counted. Free, no account, runs in your browser.
+- [Roast Time](https://ajbsystems.co/roast-time.html): Find the roasting time from the weight in pounds and the minutes per pound. Free, in your browser, nothing saved.
+- [Roof Pitch](https://ajbsystems.co/roofpitch.html): Roof angle in degrees from rise per 12 units of run. Free, in your browser, nothing saved.
+- [Serial Dilution](https://ajbsystems.co/serial-dilution-final.html): Find the concentration after a series of equal dilutions from the start concentration, the dilution factor and the steps. Free, in your browser, nothing saved.
+- [Sleep Cycles](https://ajbsystems.co/sleepcycle.html): Bedtimes for a wake time using 90-minute sleep cycles. Free, in your browser, nothing saved.
+- [Slow Echo 4x4](https://ajbsystems.co/slow-echo-4x4.html): Memory game: Slow flashes, long runs. Free, in your browser, nothing saved.
+- [Spaced Repetition Planner](https://ajbsystems.co/spaced-repetition-planner.html): Pick the day you learned something and get six review dates at days 1, 3, 7, 14, 30 and 60. Free, in your browser, nothing saved.
+- [Stair Angle](https://ajbsystems.co/stair-rise-run-angle.html): Find the stair angle from the rise and the run of one step in inches. Free, in your browser, nothing saved.
+- [Stair Steps](https://ajbsystems.co/stairs.html): Number of steps and riser height for a total rise. Free, in your browser, nothing saved.
+- [Steps per Minute Calculator](https://ajbsystems.co/walking-cadence.html): Find your walking or running cadence in steps per minute from a step count and time in minutes. Free, in your browser, nothing saved.
+- [Steps to Distance](https://ajbsystems.co/steps.html): Distance and a rough calorie figure from a step count. Free, in your browser, nothing saved.
+- [Stride Length](https://ajbsystems.co/stride-length.html): Find your average step length in centimetres from a distance walked in metres and the steps taken. Free, in your browser, nothing saved.
+- [Sunrise - Sleep in Whole Cycles](https://ajbsystems.co/sunrise.html): Enter your wake time. Get bedtimes at the end of full 90-minute sleep cycles. Free, no account.
+- [Sweat Rate](https://ajbsystems.co/sweat-rate.html): Find a sweat rate from the weight before and after exercise, the fluid you drank and the hours. Free, in your browser, nothing saved.
+- [Swim Pace per 100 m](https://ajbsystems.co/swim-pace-per-100m.html): Find your swim pace per 100 metres from a distance in metres and a time in minutes. Free, in your browser, nothing saved.
+- [Text Truncator](https://ajbsystems.co/text-truncator.html): Shorten a text to a character limit and add an ellipsis, cutting at a word break where it can. Free, in your browser, nothing saved.
+- [Timer - Everything at Once](https://ajbsystems.co/timer.html): A multi-timer for cooking several dishes. Named timers, all running together. Free, no account.
+- [Torricelli Outflow Speed](https://ajbsystems.co/torricelli-speed.html): Find the speed of water leaving a hole from the depth of water above it. Free, in your browser, nothing saved.
+- [Training Volume](https://ajbsystems.co/training-volume.html): Find total training volume from sets, reps per set and the weight lifted. Free, in your browser, nothing saved.
+- [Two Asset Portfolio Risk](https://ajbsystems.co/two-asset-portfolio-risk.html): Find the standard deviation of a two asset portfolio from the weight in asset 1, both standard deviations and their correlation. Free, in your browser, nothing saved.
+- [VO2 Max from a 1.5 Mile Run](https://ajbsystems.co/vo2max-1-5-mile-run.html): Estimate VO2 max from your time for a 1.5 mile run in minutes, using the Cooper formula 483 / time + 3.5. Free, in your browser, nothing saved.
+- [Water Heater Heat Up Time](https://ajbsystems.co/water-heater-recovery.html): Find the hours to heat a tank from its gallons, the temperature rise in F and the heater input in BTU per hour at 100 percent efficiency. Free, in your browser, nothing saved.
+- [Water Intake](https://ajbsystems.co/waterintake.html): A general daily water guide from weight and exercise. Free, in your browser, nothing saved.
+- [Water Pressure at Depth](https://ajbsystems.co/hydrostatic-pressure.html): Find the pressure from a column of liquid from its density in kg/m3 (water is 1000) and the depth in metres. Free, in your browser, nothing saved.
+- [Watt Hours to Calories](https://ajbsystems.co/watt-hours-to-calories.html): Convert watt hours to calories. Free, in your browser, nothing saved.
+- [Watt Hours to Kilocalories](https://ajbsystems.co/watt-hours-to-kilocalories.html): Convert watt hours to kilocalories. Free, in your browser, nothing saved.
+- [Weeks to Goal Weight](https://ajbsystems.co/target-weight-date.html): Find the weeks to reach a goal weight from your weight, goal and weekly change in kilograms. Free, in your browser, nothing saved.
+- [Weight Change Time Estimate](https://ajbsystems.co/weight-change-time.html): Estimate how many weeks it takes to lose weight at a steady daily calorie deficit, using the rough 3,500 calories per pound rule. Free, in your browser, nothing saved.
+- [Weight on Another Planet](https://ajbsystems.co/weight-on-another-planet.html): Find your weight in newtons on another world from your mass and the gravity there (Mars is 3.71, Moon 1.62). Free, in your browser, nothing saved.
+- [Weighted Average](https://ajbsystems.co/weightedavg.html): Weighted average of values with their weights. Free, in your browser, nothing saved.
+- [Weighted Mean of Three](https://ajbsystems.co/weighted-mean-three.html): Find the weighted mean of three values from the values and their weights. Free, in your browser, nothing saved.
+- [Whitespace Cleaner](https://ajbsystems.co/whitespace-cleaner.html): Remove extra spaces, tabs and blank lines from pasted text. Free, in your browser, nothing saved.
+
+## Time and dates
+
+- [555 Timer Frequency](https://ajbsystems.co/timer-555-astable.html): Find the output frequency of a 555 timer in astable mode from R1 and R2 in kilohms and C in microfarads. Free, in your browser, nothing saved.
+- [555 Timer Pulse Length](https://ajbsystems.co/timer-555-monostable.html): Find the pulse length of a 555 timer in monostable mode from R in kilohms and C in microfarads. Free, in your browser, nothing saved.
+- [Age on Mars](https://ajbsystems.co/age-on-mars.html): Find how old someone would be in Mars years from their age in Earth years. Free, in your browser, nothing saved.
+- [Age — Exact age calculator — Adam Blutrich](https://ajbsystems.co/age.html): Your exact age in years, months and days, plus weeks, days, your weekday of birth and next birthday. Free, private, instant. By Adam Blutrich.
+- [AJB Cookie and Storage Notice](https://ajbsystems.co/storage.html): AJB Cookie and Storage Notice for AJB websites and digital products.
+- [Bandwidth Delay Product](https://ajbsystems.co/bandwidth-delay-product.html): Find how much data is in flight on a link from its bandwidth in megabits per second and round trip time in milliseconds. Free, in your browser, nothing saved.
+- [Birthday Countdown](https://ajbsystems.co/birthdaycountdown.html): Days from a chosen date to the next birthday. Free, in your browser, nothing saved.
+- [Capacitor Energy Calculator](https://ajbsystems.co/capacitor-energy.html): Find the energy stored in a capacitor from its capacitance in microfarads and the voltage. Free, in your browser, nothing saved.
+- [Cleanup - The 15-Minute Room Reset](https://ajbsystems.co/cleanup.html): Four timed zones, one reset room. The clock does the motivating. Free, no account.
+- [Clock Time Plus](https://ajbsystems.co/timeadd.html): The clock time after adding or subtracting minutes. Free, in your browser, nothing saved.
+- [Combinations](https://ajbsystems.co/combinatorics.html): Combinations and permutations of n items taken k at a time. Free, in your browser, nothing saved.
+- [Date Plus Days](https://ajbsystems.co/dateadd.html): The date and weekday after adding or subtracting days. Free, in your browser, nothing saved.
+- [Dead Reckoning Offsets](https://ajbsystems.co/dead-reckoning-offsets.html): Find how far north you move from a speed, a time and a bearing. The east distance is in the note. Free, in your browser, nothing saved.
+- [Degree of Operating Leverage](https://ajbsystems.co/degree-of-operating-leverage.html): Find the degree of operating leverage from the contribution margin and operating income. Free, in your browser, nothing saved.
+- [Dog Age in Human Years](https://ajbsystems.co/dog-age-human-years.html): Estimate a dog age in human years from its age, using the formula 16 ln(age) + 31. An estimate for fun. Free, in your browser, nothing saved.
+- [Easy Digit Span](https://ajbsystems.co/easy-digit-span.html): Memory game: Two digits to start, plenty of time. Free, in your browser, nothing saved.
+- [Echo Delay Time](https://ajbsystems.co/delay-time-ms.html): Find the delay time in milliseconds for a quarter note at a given tempo. Free, in your browser, nothing saved.
+- [EV Charge Time](https://ajbsystems.co/ev-charge-time.html): Find the hours to add energy to an electric car battery from the energy needed, charger power and charging efficiency. Free, in your browser, nothing saved.
+- [Exam Pacing](https://ajbsystems.co/examtime.html): Minutes per question with time kept for review. Free, in your browser, nothing saved.
+- [Fair - One Controller, Two Kids](https://ajbsystems.co/fair.html): Timed turns for one shared thing. Big clock, fair swap. Free, no account, nothing saved.
+- [Fast Marker Stop](https://ajbsystems.co/fast-marker-stop.html): Timing game: A quick marker, a wide zone. Free, in your browser, nothing saved.
+- [Flooring Boxes Needed](https://ajbsystems.co/flooring-boxes-needed.html): Find how many boxes of flooring you need from the room size, coverage per box and a waste allowance. Free, in your browser, nothing saved.
+- [Frame Time](https://ajbsystems.co/frame-time.html): Find the time each frame takes from the frames per second. Free, in your browser, nothing saved.
+- [Free Fall](https://ajbsystems.co/freefall.html): Fall time and final speed for a drop height, ignoring air. Free, in your browser, nothing saved.
+- [Golden Hour - Sunrise and Sunset Times](https://ajbsystems.co/goldenhour.html): Today's golden hour, sunrise and sunset times for your city, computed in your browser. Free, no account, nothing saved.
+- [Growth Rate Constant](https://ajbsystems.co/growth-rate-constant.html): Find the exponential growth rate constant from a start count, an end count and the elapsed time. Free, in your browser, nothing saved.
+- [Half-Life Decay Calculator](https://ajbsystems.co/radioactive-decay.html): Find how much of a substance remains after some time, from its half-life. Free, in your browser, nothing saved.
+- [Hours Worked](https://ajbsystems.co/hoursbetween.html): Hours worked between a start and end time, with a break. Free, in your browser, nothing saved.
+- [Leave-By Time](https://ajbsystems.co/airport.html): The time to leave home for a flight. Free, in your browser, nothing saved.
+- [Light Travel Time](https://ajbsystems.co/light-travel-time.html): Find how long light takes to cover a distance in kilometres. Prefilled for the Sun to Earth. Free, in your browser, nothing saved.
+- [Logistic Growth](https://ajbsystems.co/logistic-growth.html): Find a population after time t from the start, the carrying capacity and the growth rate. Free, in your browser, nothing saved.
+- [Map Scale Distance](https://ajbsystems.co/map-scale-distance.html): Find the real distance in kilometres from a distance on the map in centimetres and the map scale. Free, in your browser, nothing saved.
+- [Mileage Claim](https://ajbsystems.co/mileage.html): Mileage reimbursement from distance and a rate per kilometre. Free, in your browser, nothing saved.
+- [Moonphase - Tonight's Moon](https://ajbsystems.co/moonphase.html): Tonight's moon, huge on a dark page, with the phase named and the next full moon counted down. Free, no account, nothing saved.
+- [Narrowing Zone](https://ajbsystems.co/narrowing-zone.html): Timing game: The zone gets thinner every round. Free, in your browser, nothing saved.
+- [Network Latency from Distance](https://ajbsystems.co/network-latency-distance.html): Find the best possible round trip time in milliseconds over fibre from the one way distance in kilometres. Free, in your browser, nothing saved.
+- [Newton Law of Cooling](https://ajbsystems.co/newtons-cooling.html): Find the temperature of an object after time t from its start temperature, the surroundings, the cooling constant and the time. Free, in your browser, nothing saved.
+- [Ohm and Watt](https://ajbsystems.co/wattage.html): Watts and ohms from volts and amps. Free, in your browser, nothing saved.
+- [Outlier Fences](https://ajbsystems.co/outlier-fences.html): Find the upper fence for outliers from the first and third quartiles using 1.5 times the interquartile range. Free, in your browser, nothing saved.
+- [Plants per Bed](https://ajbsystems.co/seed-spacing.html): Find the plants that fit in a bed from the bed length, bed width and the spacing between plants, all in centimetres. Free, in your browser, nothing saved.
+- [Pomodoro - 25 Minutes On, 5 Minutes Off](https://ajbsystems.co/pomodoro.html): The classic focus cycle with a task label and a round counter. Free, no account.
+- [Power from Work](https://ajbsystems.co/mechanical-power-from-work.html): Find power from work done and the time taken. Free, in your browser, nothing saved.
+- [Projectile Range Calculator](https://ajbsystems.co/projectile-range.html): Find the range, peak height and flight time of a projectile on flat ground with no air resistance. Free, in your browser, nothing saved.
+- [Quarter Finder](https://ajbsystems.co/quarterfinder.html): The calendar quarter a date falls in. Free, in your browser, nothing saved.
+- [Questions - 100 Good Questions](https://ajbsystems.co/questions.html): A hundred good questions to ask the people you love, dealt one at a time. Free, no account, nothing saved.
+- [Race Time Predictor](https://ajbsystems.co/race-time-predictor.html): Predict a race time from a known time and distance and the new distance, using the Riegel formula. An estimate. Free, in your browser, nothing saved.
+- [Ranker - This or That, Until It Is Obvious](https://ajbsystems.co/ranker.html): List your options, then pick between two at a time until one wins. Free, no account.
+- [RC Charging Voltage](https://ajbsystems.co/rc-charge-voltage.html): Find the voltage across a charging capacitor after a time from the supply, resistor, capacitor and time in milliseconds. Free, in your browser, nothing saved.
+- [Reorder Point](https://ajbsystems.co/reorder-point.html): Find the stock level to reorder at from the daily demand, the lead time in days and the safety stock. Free, in your browser, nothing saved.
+- [RL Time Constant](https://ajbsystems.co/rl-time-constant.html): Find the time constant of an RL circuit from the inductance in millihenries and the resistance in ohms. Free, in your browser, nothing saved.
+- [Rowing Watts from Split](https://ajbsystems.co/rowing-watts-from-split.html): Find the power from a 500 metre split time in seconds, using the Concept2 formula. Free, in your browser, nothing saved.
+- [Safety Stock](https://ajbsystems.co/safety-stock.html): Find the safety stock from the z score for your service level, the daily demand standard deviation and the lead time in days. Free, in your browser, nothing saved.
+- [Shift Hours Calculator](https://ajbsystems.co/shift-hours-calculator.html): Add up hours worked from start and end times, one shift per line, with a break taken off each shift. Overnight shifts work. Free, in your browser, nothing saved.
+- [Slow Digit Span](https://ajbsystems.co/slow-digit-span.html): Memory game: Lots of time to look, harder to recall. Free, in your browser, nothing saved.
+- [Slow Drift Stop](https://ajbsystems.co/slow-drift-stop.html): Timing game: A slow marker and a thin zone. Free, in your browser, nothing saved.
+- [Speeding Marker Stop](https://ajbsystems.co/speeding-marker-stop.html): Timing game: Wide zone, very fast marker. Free, in your browser, nothing saved.
+- [Stop in the Zone](https://ajbsystems.co/stop-in-the-zone.html): Timing game: Stop the marker inside the bright zone. Free, in your browser, nothing saved.
+- [Stopwatch - Precise Stopwatch with Laps](https://ajbsystems.co/stopwatch.html): A clean stopwatch with lap times and keyboard control. Free, no account, nothing stored.
+- [Study - Focus Timer](https://ajbsystems.co/study.html): Focus blocks with breaks between. Pick your lengths and rounds, press start. Free, no account, settings saved on your device.
+- [Tea - Steep It Right](https://ajbsystems.co/tea.html): Pick a tea, get the right time and temperature, and a quiet timer. Free, no account, nothing saved.
+- [Thin Lens Image Distance](https://ajbsystems.co/thin-lens-image-distance.html): Find the image distance and magnification of a thin lens from its focal length and the object distance. Free, in your browser, nothing saved.
+- [TV Viewing Distance](https://ajbsystems.co/tv-viewing-distance.html): Find a comfortable viewing distance range for a TV from its diagonal size, using 1.2 to 1.6 times the diagonal as a rule of thumb. Free, in your browser, nothing saved.
+- [Two Row Take Away](https://ajbsystems.co/two-row-take-away.html): Strategy game: Two rows, take from one at a time. Free, in your browser, nothing saved.
+- [Voltage - Plugs and Power, by Country](https://ajbsystems.co/voltage.html): Will your charger work there? Plug type, voltage, and whether you need an adapter. Free, no account.
+- [Voltage Divider Output](https://ajbsystems.co/voltage-divider-output.html): Find the output voltage of a divider from the input voltage and the two resistors. Free, in your browser, nothing saved.
+- [Weekday Finder](https://ajbsystems.co/weekday.html): Find which weekday any date falls on. Free, in your browser, nothing saved.
+- [Window - A Quiet Sky for Right Now](https://ajbsystems.co/window.html): A calm sky that matches your real time of day. Free, no account, nothing saved.
+- [Workday Counter](https://ajbsystems.co/workdays.html): Add workdays to a date or count weekdays between two dates. Free, in your browser, nothing saved.
+- [Zones - What Time Is It There](https://ajbsystems.co/zones.html): Clean live clocks for the places you care about. Free, no account, nothing saved.
+
+## Writing and text
+
+- [Acronym Maker](https://ajbsystems.co/acronym.html): Build an acronym from the first letter of every word. Free, in your browser, nothing saved.
+- [Acronym Maker](https://ajbsystems.co/acronym-maker.html): Turn a phrase into an acronym from the first letter of each word. Free, in your browser, nothing saved.
+- [Add Text to Lines](https://ajbsystems.co/add-text-to-lines.html): Add the same text to the start and the end of every line, useful for quotes, tags and code. Free, in your browser, nothing saved.
+- [Alternating Case Text](https://ajbsystems.co/alternating-case-text.html): Make text alternate between lower and upper case, letter by letter. Free, in your browser, nothing saved.
+- [Anagram Check](https://ajbsystems.co/anagram.html): Check whether two words or phrases are anagrams. Free, in your browser, nothing saved.
+- [Arrow Clash Hard](https://ajbsystems.co/arrow-clash-hard.html): Focus game: The word almost always lies. Free, in your browser, nothing saved.
+- [Backward Digit Sprint](https://ajbsystems.co/backward-digit-sprint.html): Memory game: Reverse recall under a short clock. Free, in your browser, nothing saved.
+- [Caesar Shift](https://ajbsystems.co/caesar.html): Encode or decode text with a Caesar letter shift. Free, in your browser, nothing saved.
+- [Cents Between Two Pitches](https://ajbsystems.co/cents-between-notes.html): Find the difference in cents between two frequencies. Free, in your browser, nothing saved.
+- [Cite - MLA and APA Citations](https://ajbsystems.co/cite.html): Paste a source, answer three fields, get a clean MLA or APA citation to copy. Free, no account, nothing saved.
+- [Common Letter](https://ajbsystems.co/charfreq.html): Find the most frequent letter in a text. Free, in your browser, nothing saved.
+- [Count Occurrences](https://ajbsystems.co/count-occurrences.html): Count how many times a word or phrase appears in a text, with or without matching case. Free, in your browser, nothing saved.
+- [CSV - Paste a CSV, Get a Real Table](https://ajbsystems.co/csv.html): Turn comma-separated text into a sortable table with row counts. Free, no account, nothing uploaded.
+- [DateDiff - Days Between Two Dates](https://ajbsystems.co/datediff.html): Pick two dates, get the exact gap in days, weeks and months. Add or subtract days from any date. Free, no account.
+- [Diff - Compare Two Texts Line by Line](https://ajbsystems.co/diff.html): See exactly what changed between two versions. Added, removed, unchanged. Free, no account.
+- [Email Address Extractor](https://ajbsystems.co/email-address-extractor.html): Find every email address in a block of text and list each one once. Free, in your browser, nothing saved.
+- [Essay - The Scaffold That Writes Itself](https://ajbsystems.co/essay.html): Thesis, three points, pacing by word count. A skeleton you fill in. Free, no account, nothing saved.
+- [Find and Replace Text](https://ajbsystems.co/find-and-replace-text.html): Replace every copy of a word or phrase in a text with something else. Free, in your browser, nothing saved.
+- [Follow the Arrow](https://ajbsystems.co/follow-the-arrow.html): Focus game: Tap where the arrow points, ignore the word. Free, in your browser, nothing saved.
+- [Follow the Word](https://ajbsystems.co/follow-the-word.html): Focus game: Tap what the word says, ignore the arrow. Free, in your browser, nothing saved.
+- [Format - JSON Formatter and Validator](https://ajbsystems.co/format.html): Paste JSON, get it pretty-printed, minified or told exactly where it breaks. Free, no account.
+- [Free Cash Flow Yield](https://ajbsystems.co/free-cash-flow-yield.html): Find the free cash flow yield from the free cash flow and the market value. General information, not advice. Free, in your browser, nothing saved.
+- [Hashtag and Mention Extractor](https://ajbsystems.co/hashtag-and-mention-extractor.html): List every hashtag and @mention in a block of text, each one once. Free, in your browser, nothing saved.
+- [Historyline - Build a Timeline You Can Print](https://ajbsystems.co/historyline.html): Add dated events and watch them line up. For essays, study and projects. Free, no account.
+- [HTML Escape Text](https://ajbsystems.co/html-escape-text.html): Replace the characters & < > " and ' with their HTML codes so they show as text on a web page. Free, in your browser, nothing saved.
+- [Isogram Checker](https://ajbsystems.co/isogram-checker.html): Check whether a word has no repeating letters. Free, in your browser, nothing saved.
+- [Letter Frequency Counter](https://ajbsystems.co/letter-frequency-counter.html): Count how often each letter appears in a text and see the five most common. Free, in your browser, nothing saved.
+- [Lines to Comma List](https://ajbsystems.co/lines-to-comma-list.html): Join lines of text into a single comma separated list, or the other way round. Free, in your browser, nothing saved.
+- [Link Extractor](https://ajbsystems.co/link-extractor.html): Find all web links in a block of text and list each one once. Free, in your browser, nothing saved.
+- [List to Bullets](https://ajbsystems.co/list-to-bullets.html): Turn lines of text into a bulleted list. Pick the bullet symbol you want. Free, in your browser, nothing saved.
+- [Log Mean Temperature Difference](https://ajbsystems.co/log-mean-temperature-difference.html): Find the log mean temperature difference from the temperature differences at the two ends of a heat exchanger. Free, in your browser, nothing saved.
+- [Long Word Typing Test](https://ajbsystems.co/long-word-typing-test.html): Typing game: Words of 7 to 9 letters, 60 seconds. Free, in your browser, nothing saved.
+- [Markdown — Write once, formatted as you go — Adam Blutrich](https://ajbsystems.co/markdown.html): A markdown editor with a live preview beside it, word count, and autosave in your browser. Free, no account. By Adam Blutrich.
+- [Morse Code](https://ajbsystems.co/morse.html): Translate text to Morse code and Morse back to text. Free, in your browser, nothing saved.
+- [Nth Term of an Arithmetic Sequence](https://ajbsystems.co/nth-term-arithmetic.html): Find the nth term of an arithmetic sequence from the first term and the common difference. Free, in your browser, nothing saved.
+- [Odd Size Out 4x4](https://ajbsystems.co/odd-size-out-4x4.html): Visual game: Size differences on sixteen tiles. Free, in your browser, nothing saved.
+- [Palindrome Check](https://ajbsystems.co/palindrome.html): Check whether text is a palindrome. Free, in your browser, nothing saved.
+- [Parametric Value at Risk](https://ajbsystems.co/parametric-value-at-risk.html): Estimate the loss you should not exceed from the portfolio value, daily standard deviation, z score and days. General information, not advice. Free, in your browser, nothing saved.
+- [Phonetic Alphabet Speller](https://ajbsystems.co/phonetic-alphabet-speller.html): Spell any word with the NATO phonetic alphabet, with digits left as they are. Free, in your browser, nothing saved.
+- [Pig Latin Translator](https://ajbsystems.co/pig-latin-translator.html): Translate English words into Pig Latin. Words starting with a vowel get way, others move the opening consonants to the end and add ay. Free, in your browser, nothing saved.
+- [Positive Predictive Value](https://ajbsystems.co/positive-predictive-value.html): Find the chance a positive result is true from sensitivity, specificity and how common the condition is. Information only, not medical advice. Free, in your browser, nothing saved.
+- [Post Length Checker](https://ajbsystems.co/post-length-checker.html): Count the characters in a post and see how many are left against a limit such as 280. Free, in your browser, nothing saved.
+- [Pulse Pressure](https://ajbsystems.co/pulse-pressure.html): Find pulse pressure from the systolic and diastolic readings. General information, not medical advice. Free, in your browser, nothing saved.
+- [Readability Score](https://ajbsystems.co/readability-score.html): Estimate the Flesch reading ease of a text from words per sentence and syllables per word. The syllable count is an estimate. Free, in your browser, nothing saved.
+- [Reading Time Estimate](https://ajbsystems.co/reading-time-estimate.html): Paste text and get the reading time from its word count and your reading speed. Free, in your browser, nothing saved.
+- [Readtime - How Long Is This, Really](https://ajbsystems.co/readtime.html): Paste any text, see how long it takes to read and how hard it reads. Free, no account, nothing saved.
+- [Relative Risk](https://ajbsystems.co/relative-risk.html): Find the relative risk from the cases and totals in an exposed and an unexposed group. Free, in your browser, nothing saved.
+- [Remove Line Breaks](https://ajbsystems.co/remove-line-breaks.html): Join a text that has hard line breaks into one paragraph, such as text copied from a PDF. Free, in your browser, nothing saved.
+- [Repeated Word Finder](https://ajbsystems.co/repeated-word-finder.html): Find words typed twice in a row, such as "the the", in a draft. Free, in your browser, nothing saved.
+- [Reverse Echo 3x3](https://ajbsystems.co/reverse-echo-3x3.html): Memory game: Repeat the pattern backwards. Free, in your browser, nothing saved.
+- [Reverse Echo 4x4](https://ajbsystems.co/reverse-echo-4x4.html): Memory game: Backwards on a big grid. Free, in your browser, nothing saved.
+- [Reverse Line Order](https://ajbsystems.co/reverse-line-order.html): Flip a list so the last line comes first. Free, in your browser, nothing saved.
+- [Reverse Text](https://ajbsystems.co/reversetext.html): Reverse the letters or the word order of a text. Free, in your browser, nothing saved.
+- [Reverse Word Order](https://ajbsystems.co/reverse-word-order.html): Flip the order of the words in a sentence, or the order of the lines in a list. Free, in your browser, nothing saved.
+- [Short Word Typing Test](https://ajbsystems.co/short-word-typing-test.html): Typing game: Words of 3 to 4 letters, 30 seconds. Free, in your browser, nothing saved.
+- [SMS Segment Counter](https://ajbsystems.co/sms-segment-counter.html): Count how many SMS segments a message needs: 160 characters for one, 153 each for longer ones. Emoji and symbols outside the basic set switch to 70 and 67. Free, in your browser, nothing saved.
+- [Sort Letters in a Word](https://ajbsystems.co/sort-letters-in-word.html): Sort the letters of a word or phrase from A to Z. Useful for anagram checks. Free, in your browser, nothing saved.
+- [Sort Lines](https://ajbsystems.co/sortlines.html): Sort lines alphabetically, numerically or remove duplicates. Free, in your browser, nothing saved.
+- [Sort Words Alphabetically](https://ajbsystems.co/sort-words-alphabetically.html): Sort the words in a sentence from A to Z or Z to A, ignoring case. Free, in your browser, nothing saved.
+- [Text Box Maker](https://ajbsystems.co/text-box-maker.html): Put lines of text inside a plain text box, handy for README files and code comments. Free, in your browser, nothing saved.
+- [Text Counter](https://ajbsystems.co/wordcount.html): Count words, characters and sentences in any text. Free, in your browser, nothing saved.
+- [Text Size in Bytes](https://ajbsystems.co/text-size-in-bytes.html): Find the size of a text in bytes (UTF-8), characters and lines. Free, in your browser, nothing saved.
+- [Typing - How Fast Are Your Hands](https://ajbsystems.co/typing.html): A clean sixty-second typing test. Words per minute and accuracy, nothing else. Free, no account, nothing saved.
+- [Typing Test 30 Seconds](https://ajbsystems.co/typing-test-30.html): Typing game: Thirty seconds of words. Free, in your browser, nothing saved.
+- [URL Slug](https://ajbsystems.co/slug.html): Turn any title into a clean lowercase URL slug. Free, in your browser, nothing saved.
+- [Vowel Counter](https://ajbsystems.co/vowelcount.html): Count vowels and consonants in any text. Free, in your browser, nothing saved.
+- [Word Clash Hard](https://ajbsystems.co/word-clash-hard.html): Focus game: The arrow almost always lies. Free, in your browser, nothing saved.
+- [Word Clash Minute](https://ajbsystems.co/word-clash-minute.html): Focus game: One full minute of reading against the arrow. Free, in your browser, nothing saved.
+- [Word Frequency Counter](https://ajbsystems.co/word-frequency-counter.html): Count how often each word appears and see the five most used. Free, in your browser, nothing saved.
+
+## Home and travel
+
+- [Arrhenius Rate Constant](https://ajbsystems.co/arrhenius-rate.html): Find a reaction rate constant from the pre-exponential factor, the activation energy in kJ per mole and the temperature in kelvin. Free, in your browser, nothing saved.
+- [Baking Pan Scaling](https://ajbsystems.co/baking-pan-scaling.html): Find the factor to scale a recipe from a round pan to another round pan using their diameters. Free, in your browser, nothing saved.
+- [Cabin - The Carry-On Rules](https://ajbsystems.co/cabin.html): Liquid limits, bag sizes, what gets confiscated. Before the security line, not at it. Free, no account.
+- [Compost - Bin It Right](https://ajbsystems.co/compost.html): Search any scrap, learn if it goes in the green bin. Free, no account, nothing saved.
+- [Coulomb Law Force](https://ajbsystems.co/coulomb-force.html): Find the electric force between two point charges in microcoulombs at a distance in metres. Free, in your browser, nothing saved.
+- [Electric Field Strength](https://ajbsystems.co/electric-field-strength.html): Find the electric field at a distance from a point charge, from the charge in microcoulombs and the distance in metres. Free, in your browser, nothing saved.
+- [Electricity CO2](https://ajbsystems.co/electricity-co2.html): Estimate the CO2 of electricity use in kilograms from the kWh and the grid grams of CO2 per kWh. Free, in your browser, nothing saved.
+- [Frozen - Can You Freeze It](https://ajbsystems.co/frozen.html): Search any food, find out if it freezes and how. Free, no account, nothing saved.
+- [Gas Density](https://ajbsystems.co/gas-density.html): Find the density of a gas from the pressure in kilopascals, the molar mass and the temperature in kelvin. Free, in your browser, nothing saved.
+- [Gas Molecule Speed](https://ajbsystems.co/gas-rms-speed.html): Find the typical speed of gas molecules from the temperature in kelvin and the molar mass in grams per mole. Free, in your browser, nothing saved.
+- [Gibbs Free Energy](https://ajbsystems.co/gibbs-free-energy.html): Find the Gibbs free energy change from the enthalpy change in kJ per mole, the temperature in kelvin and the entropy change in J per mole kelvin. Free, in your browser, nothing saved.
+- [Halve - Scale Any Recipe](https://ajbsystems.co/halve.html): Paste a recipe, pick a factor, every amount scales. Free, no account, nothing saved.
+- [Kinetic Energy](https://ajbsystems.co/kineticenergy.html): Kinetic energy from mass and speed. Free, in your browser, nothing saved.
+- [Leftovers - Still Good?](https://ajbsystems.co/leftovers.html): How long cooked food actually keeps in the fridge, searchable. Free, no account, nothing saved.
+- [Mass Energy Equivalence](https://ajbsystems.co/mass-energy-equivalence.html): Find the energy in joules locked in a mass in kilograms. Free, in your browser, nothing saved.
+- [Momentum Calculator](https://ajbsystems.co/momentum-calculator.html): Find the momentum and kinetic energy of a moving object. Free, in your browser, nothing saved.
+- [Pack - The List That Builds Itself](https://ajbsystems.co/pack.html): Pick the trip, get the list. Check things off as they go in the bag. Stays on your device. Free, no account.
+- [Paint Needed](https://ajbsystems.co/paint.html): Litres of paint for the walls of a room. Free, in your browser, nothing saved.
+- [Photon Energy](https://ajbsystems.co/photon-energy.html): Find the energy of a photon in electronvolts from its wavelength in nanometres. Free, in your browser, nothing saved.
+- [Potential Energy Calculator](https://ajbsystems.co/gravitational-potential-energy.html): Find the gravitational potential energy of an object from its mass and height. Free, in your browser, nothing saved.
+- [Rotational Kinetic Energy](https://ajbsystems.co/rotational-kinetic-energy.html): Find the energy of a spinning body from its moment of inertia and its speed in rpm. Free, in your browser, nothing saved.
+- [Substitute - Ingredient Swaps](https://ajbsystems.co/substitute.html): Out of eggs mid-recipe? Pick the ingredient, get the swap and the amounts. Free, no account, nothing saved.
+- [Target Tap Triple](https://ajbsystems.co/target-tap-triple.html): Aim game: Three dots at once. Free, in your browser, nothing saved.
+- [Trip Clothes Planner](https://ajbsystems.co/trip-clothes-planner.html): Get a simple packing count for clothes from the length of a trip, with a rule of thumb for each item. Choose 1 if you can do laundry. Free, in your browser, nothing saved.
+- [Trip CO2](https://ajbsystems.co/trip-co2.html): Estimate the CO2 of a drive in kilograms from the distance in kilometres and grams of CO2 per kilometre for your car. Free, in your browser, nothing saved.
+- [Triple Letter Code](https://ajbsystems.co/triple-letter-code.html): Logic game: Three slots from five letters. Free, in your browser, nothing saved.
+
+## Study and learning
+
+- [Book Value per Share](https://ajbsystems.co/book-value-per-share.html): Find book value per share from shareholder equity and shares outstanding. Free, in your browser, nothing saved.
+- [Element - The Whole Table, Pocket Size](https://ajbsystems.co/element.html): All 118 elements in a real periodic table. Tap any tile for the details. Free, no account.
+- [Euler Buckling Load](https://ajbsystems.co/euler-buckling-load.html): Find the critical load of a slender column from the modulus in GPa, second moment in cm4, end factor K and length in metres. Free, in your browser, nothing saved.
+- [False Signal Reflex](https://ajbsystems.co/false-signal-reflex.html): Reaction game: Tap on white only. Ignore the grey flash. Free, in your browser, nothing saved.
+- [GPA - Know Where You Stand](https://ajbsystems.co/gpa.html): Courses, credits, letter grades. Your GPA on the 4.0 scale, saved on your device. Free, no account.
+- [Lightning Distance](https://ajbsystems.co/lightning-distance.html): Find how far away lightning struck from the seconds between the flash and the thunder. Free, in your browser, nothing saved.
+- [Mean Arterial Pressure](https://ajbsystems.co/mean-arterial-pressure.html): Find mean arterial pressure and pulse pressure from systolic and diastolic readings in mmHg. Free, in your browser, nothing saved.
+- [ND Filter Stops](https://ajbsystems.co/nd-filter-stops.html): Find the stops of light an ND filter blocks from its density factor (for example 64 or 1000). Free, in your browser, nothing saved.
+- [Revision Split](https://ajbsystems.co/revision.html): Topics per day to cover everything before the exam. Free, in your browser, nothing saved.
+- [Thermal Stress](https://ajbsystems.co/thermal-stress.html): Find the stress in a bar that cannot expand from the modulus in GPa, expansion coefficient in 1e-6 per K and the temperature change. Free, in your browser, nothing saved.
+
+## Developer tools
+
+- [Audio File Size](https://ajbsystems.co/audio-file-size.html): Find the size of an uncompressed audio file in megabytes from the sample rate, bit depth, channels and length. Free, in your browser, nothing saved.
+- [Colour Harmony Finder](https://ajbsystems.co/colour-harmony-finder.html): Enter a hex colour and get its complement, triad and analogous colours by rotating the hue. Free, in your browser, nothing saved.
+- [Colour Shades Generator](https://ajbsystems.co/colour-shades-generator.html): Enter a hex colour and get four lighter and four darker shades, as hex codes. Free, in your browser, nothing saved.
+- [CSV to Markdown Table](https://ajbsystems.co/csv-to-markdown-table.html): Turn comma separated rows into a Markdown table. The first row becomes the header. Free, in your browser, nothing saved.
+- [Download Time Calculator](https://ajbsystems.co/download-time.html): Find how long a download takes from the file size in megabytes and the connection speed in megabits per second. Free, in your browser, nothing saved.
+- [Raw Image Size](https://ajbsystems.co/image-file-size.html): Find the uncompressed size of an image in megabytes from its width, height and bits per pixel. Free, in your browser, nothing saved.
+- [Video File Size](https://ajbsystems.co/video-file-size.html): Find the size of a video in gigabytes from the bitrate in megabits per second and the length in minutes. Free, in your browser, nothing saved.
+
+## Other
+
+- [2 by 2 Eigenvalues](https://ajbsystems.co/eigenvalue-2x2.html): Find the larger eigenvalue of a 2 by 2 matrix. The smaller is in the note. Free, in your browser, nothing saved.
+- [3 by 3 Determinant](https://ajbsystems.co/determinant-3x3.html): Find the determinant of a 3 by 3 matrix. Enter the rows left to right. Free, in your browser, nothing saved.
+- [3D Dot Product](https://ajbsystems.co/dot-product-3d.html): Find the dot product of two three dimensional vectors. Free, in your browser, nothing saved.
+- [3D Vector Length](https://ajbsystems.co/vector-magnitude-3d.html): Find the length of a three dimensional vector from its x, y and z parts. Free, in your browser, nothing saved.
+- [500 Rule](https://ajbsystems.co/star-trail-rule.html): Find the longest exposure before stars trail from the focal length in millimetres and the crop factor. Free, in your browser, nothing saved.
+- [Air Pressure at Altitude](https://ajbsystems.co/altitude-air-pressure.html): Estimate air pressure from the altitude in metres, up to 11,000 m. Free, in your browser, nothing saved.
+- [AJB Acceptable Use Policy](https://ajbsystems.co/acceptable-use.html): AJB Acceptable Use Policy for AJB websites and digital products.
+- [AJB Accessibility Statement](https://ajbsystems.co/accessibility.html): AJB Accessibility Statement for AJB websites and digital products.
+- [AJB Copyright and Intellectual Property Notice](https://ajbsystems.co/copyright.html): AJB Copyright and Intellectual Property Notice for AJB websites and digital products.
+- [AJB Disclaimer](https://ajbsystems.co/disclaimer.html): AJB Disclaimer for AJB websites and digital products.
+- [Anchor - 5 4 3 2 1 Grounding](https://ajbsystems.co/anchor.html): A slow walk through the 5-4-3-2-1 grounding practice. Free, no account, nothing saved.
+- [Annualised Volatility](https://ajbsystems.co/annualised-volatility.html): Find yearly volatility from the daily standard deviation of returns, using 252 trading days. Free, in your browser, nothing saved.
+- [Arithmetic Series](https://ajbsystems.co/arithseries.html): The nth term and the sum of an arithmetic series. Free, in your browser, nothing saved.
+- [Arrow Clash Minute](https://ajbsystems.co/arrow-clash-minute.html): Focus game: One full minute. Free, in your browser, nothing saved.
+- [Arrow Clash Sprint](https://ajbsystems.co/arrow-clash-sprint.html): Focus game: Fifteen seconds of pure focus. Free, in your browser, nothing saved.
+- [Baseboard Length Calculator](https://ajbsystems.co/baseboard-length.html): Find the length of baseboard for a room from its length and width, less the width of doorways. Free, in your browser, nothing saved.
+- [Beat Frequency](https://ajbsystems.co/beat-frequency.html): Find the beat frequency heard when two close tones sound together. Free, in your browser, nothing saved.
+- [Belt Length](https://ajbsystems.co/belt-length.html): Find the length of an open belt around two pulleys from the centre distance and the two diameters. Free, in your browser, nothing saved.
+- [Bernoulli Pressure Change](https://ajbsystems.co/bernoulli-pressure-change.html): Find the pressure change when a fluid speeds up or slows down at the same height. Free, in your browser, nothing saved.
+- [Beta](https://ajbsystems.co/beta-from-covariance.html): Find a beta from the covariance of the asset with the market and the variance of the market. Free, in your browser, nothing saved.
+- [Bike Speed from Cadence](https://ajbsystems.co/bike-speed-from-cadence.html): Find your speed from the pedalling cadence, the front and rear teeth and the wheel circumference in millimetres. Free, in your browser, nothing saved.
+- [Binomial Probability](https://ajbsystems.co/binomial-probability.html): Find the chance of exactly k successes in n trials from the chance of success on each trial. Free, in your browser, nothing saved.
+- [Birthday Paradox](https://ajbsystems.co/birthdayodds.html): Chance two people in a group share a birthday. Free, in your browser, nothing saved.
+- [Boiling Point Elevation](https://ajbsystems.co/boiling-point-elevation.html): Find how much a solute raises the boiling point from the van t Hoff factor, the ebullioscopic constant and the molality. Free, in your browser, nothing saved.
+- [Braking Distance](https://ajbsystems.co/stopping-distance-friction.html): Find the braking distance from the speed in km per hour and the friction coefficient of the road. Free, in your browser, nothing saved.
+- [Brick Count](https://ajbsystems.co/bricks.html): Bricks needed for a wall with a waste allowance. Free, in your browser, nothing saved.
+- [Caffeine Left](https://ajbsystems.co/caffeine.html): Caffeine remaining after hours using a half-life. Free, in your browser, nothing saved.
+- [Capacitive Reactance](https://ajbsystems.co/capacitive-reactance.html): Find the reactance of a capacitor from the frequency in hertz and the capacitance in microfarads. Free, in your browser, nothing saved.
+- [Capacitors in Series](https://ajbsystems.co/series-capacitors.html): Find the total capacitance of two capacitors in series. Free, in your browser, nothing saved.
+- [Capitalisation Rate](https://ajbsystems.co/cap-rate.html): Find the capitalisation rate from yearly net operating income and the property value. Free, in your browser, nothing saved.
+- [Carnot Efficiency](https://ajbsystems.co/carnot-efficiency.html): Find the maximum efficiency of a heat engine from the hot and cold temperatures in kelvin. Free, in your browser, nothing saved.
+- [Cash on Cash Return](https://ajbsystems.co/cash-on-cash-return.html): Find cash on cash return from the cash you put in and the yearly net cash flow. Free, in your browser, nothing saved.
+- [Centre of Mass of Two Bodies](https://ajbsystems.co/centre-of-mass-two-bodies.html): Find the balance point of two masses on a line from their masses and positions. Free, in your browser, nothing saved.
+- [Chebyshev Bound](https://ajbsystems.co/chebyshev-bound.html): Find the least share of any data set that lies within k standard deviations of the mean. Free, in your browser, nothing saved.
+- [Chi Square, Two Categories](https://ajbsystems.co/chi-square-two-categories.html): Find the chi square statistic for two categories from the observed and expected counts. Free, in your browser, nothing saved.
+- [Chore Rota Maker](https://ajbsystems.co/chore-rota-maker.html): List the people and the chores and get a rota that rotates the jobs each week. Free, in your browser, nothing saved.
+- [Click Through Rate](https://ajbsystems.co/click-through-rate.html): Find click through rate from clicks and impressions. Free, in your browser, nothing saved.
+- [Cloud Base Height](https://ajbsystems.co/cloud-base-height.html): Estimate the height of the cloud base from the ground temperature and the dew point in degrees C. Free, in your browser, nothing saved.
+- [Coefficient of Variation](https://ajbsystems.co/coefficient-of-variation.html): Find the coefficient of variation from a standard deviation and a mean. Free, in your browser, nothing saved.
+- [Cohens d](https://ajbsystems.co/cohens-d.html): Find Cohens d effect size from two group means and their pooled standard deviation. Free, in your browser, nothing saved.
+- [Coil Q Factor](https://ajbsystems.co/coil-q-factor.html): Find the Q factor of a coil from the frequency in hertz, inductance in millihenries and series resistance in ohms. Free, in your browser, nothing saved.
+- [Combinations with Repetition](https://ajbsystems.co/combinations-with-repetition.html): Find how many ways to pick k items from n types when you can pick the same type again. Free, in your browser, nothing saved.
+- [Compare Two Lists](https://ajbsystems.co/compare-two-lists.html): Paste two lists and see which items are only in the first, only in the second, and in both. Free, in your browser, nothing saved.
+- [Confidence Interval for a Mean](https://ajbsystems.co/confidence-interval-width.html): Find the plus or minus of a confidence interval for a mean from the standard deviation, sample size and z-score. Free, in your browser, nothing saved.
+- [Conversion Rate](https://ajbsystems.co/conversion-rate.html): Find a conversion rate from conversions and visitors. Free, in your browser, nothing saved.
+- [Cross Flip 3x3](https://ajbsystems.co/cross-flip-3x3.html): Puzzle game: A press flips its whole row and column. Free, in your browser, nothing saved.
+- [Cross Flip 4x4](https://ajbsystems.co/cross-flip-4x4.html): Puzzle game: Row and column flip on sixteen tiles. Free, in your browser, nothing saved.
+- [Customer Churn Rate](https://ajbsystems.co/churn-rate.html): Find the churn rate from customers lost in a period and customers at the start. Free, in your browser, nothing saved.
+- [Cyclotron Radius](https://ajbsystems.co/cyclotron-radius.html): Find the radius of a charged particle path in a magnetic field from the mass, speed, charge and field. Free, in your browser, nothing saved.
+- [De Broglie Wavelength](https://ajbsystems.co/de-broglie-wavelength.html): Find the wavelength of a moving particle from its mass in kilograms and speed in metres per second. Prefilled for an electron. Free, in your browser, nothing saved.
+- [Decibel Addition](https://ajbsystems.co/decibel-sum.html): Find the combined sound level of two sources from their levels in decibels. Free, in your browser, nothing saved.
+- [Decoy Storm Reflex](https://ajbsystems.co/decoy-storm-reflex.html): Reaction game: Half the signals are fakes. Free, in your browser, nothing saved.
+- [Deja - What That Money Bought](https://ajbsystems.co/deja.html): What $20 bought in 1980 versus today. An inflation mirror. Free, no account, nothing saved.
+- [Derangements](https://ajbsystems.co/derangements.html): Find how many ways to rearrange n items so that none stays in its original place. Free, in your browser, nothing saved.
+- [Dew Point](https://ajbsystems.co/dew-point.html): Find the dew point from the air temperature in degrees C and the relative humidity. Free, in your browser, nothing saved.
+- [Diagonal Flip 4x4](https://ajbsystems.co/diagonal-flip-4x4.html): Puzzle game: A press flips the diagonals. Free, in your browser, nothing saved.
+- [Diagonal Flip 5x5](https://ajbsystems.co/diagonal-flip-5x5.html): Puzzle game: Diagonals on a bigger board. Free, in your browser, nothing saved.
+- [Digits in a Factorial](https://ajbsystems.co/digits-in-factorial.html): Find how many digits n factorial has. Free, in your browser, nothing saved.
+- [Digits in a Power](https://ajbsystems.co/digits-in-power.html): Find how many digits a to the power b has. Free, in your browser, nothing saved.
+- [Distance Between 3D Points](https://ajbsystems.co/distance-between-3d-points.html): Find the distance between two points in three dimensions. Free, in your browser, nothing saved.
+- [Distance Between Parallel Lines](https://ajbsystems.co/distance-between-parallel-lines.html): Find the distance between the parallel lines Ax + By + C1 = 0 and Ax + By + C2 = 0. Free, in your browser, nothing saved.
+- [Distance Between Two Points](https://ajbsystems.co/distance-between-two-points.html): Find the distance and midpoint between two points from their x and y coordinates. Free, in your browser, nothing saved.
+- [Distance from a Point to a Line](https://ajbsystems.co/point-to-line-distance.html): Find the distance from a point to the line Ax + By + C = 0. Free, in your browser, nothing saved.
+- [Distance from a Point to a Plane](https://ajbsystems.co/point-to-plane-distance.html): Find the distance from a point to the plane Ax + By + Cz + D = 0. Free, in your browser, nothing saved.
+- [Dividend Growth Value](https://ajbsystems.co/gordon-growth-value.html): Find the value of a share from next year dividend, the return you require and the dividend growth rate. Free, in your browser, nothing saved.
+- [Doppler Effect for Sound](https://ajbsystems.co/doppler-effect-sound.html): Find the frequency you hear from a moving sound source or observer in air at 343 metres per second. Free, in your browser, nothing saved.
+- [Drifting Dot Aim](https://ajbsystems.co/drifting-dot-aim.html): Aim game: The dot slides around the box. Free, in your browser, nothing saved.
+- [Easy Take Away 12](https://ajbsystems.co/easy-take-away-12.html): Strategy game: A small row and a forgetful computer. Free, in your browser, nothing saved.
+- [EBITDA Margin](https://ajbsystems.co/ebitda-margin.html): Find the EBITDA margin from EBITDA and revenue. Free, in your browser, nothing saved.
+- [Elastic Collision Speed](https://ajbsystems.co/elastic-collision-speed.html): Find the speed of object 1 after a head on elastic collision from both masses and both start speeds. Free, in your browser, nothing saved.
+- [Ellipse Circumference](https://ajbsystems.co/ellipse-circumference.html): Estimate the circumference of an ellipse from its two semi-axes. Free, in your browser, nothing saved.
+- [Ellipse Eccentricity](https://ajbsystems.co/ellipse-eccentricity.html): Find the eccentricity of an ellipse from its semi major and semi minor axes. Free, in your browser, nothing saved.
+- [Emergency Fund](https://ajbsystems.co/emergencyfund.html): Target emergency fund and how long it takes to save. Free, in your browser, nothing saved.
+- [Endurance Target Tap](https://ajbsystems.co/endurance-target-tap.html): Aim game: A full minute of steady aim. Free, in your browser, nothing saved.
+- [Entropy Change](https://ajbsystems.co/entropy-change-heat.html): Find the entropy change when heat flows at a steady temperature, from the heat in joules and the temperature in kelvin. Free, in your browser, nothing saved.
+- [Equivalent Focal Length](https://ajbsystems.co/equivalent-focal-length.html): Find the 35 mm equivalent focal length from a lens focal length and a sensor crop factor. Free, in your browser, nothing saved.
+- [Escape Velocity Calculator](https://ajbsystems.co/escape-velocity.html): Find the escape velocity from the mass of a planet in kilograms and the distance from its centre in metres. Prefilled for Earth. Free, in your browser, nothing saved.
+- [Exponential Smoothing Forecast](https://ajbsystems.co/exponential-smoothing-forecast.html): Find the next forecast from the smoothing factor, the last actual value and the last forecast. Free, in your browser, nothing saved.
+- [Find Repeats](https://ajbsystems.co/finddupes.html): List the lines that appear more than once. Free, in your browser, nothing saved.
+- [First Success on Trial k](https://ajbsystems.co/geometric-distribution.html): Find the chance the first success comes on a given trial from the chance of success on each trial. Free, in your browser, nothing saved.
+- [Five Dot Burst](https://ajbsystems.co/five-dot-burst.html): Aim game: Five dots on screen, ten seconds. Free, in your browser, nothing saved.
+- [Floor Joist Count Calculator](https://ajbsystems.co/joist-count.html): Find how many joists a floor or deck needs from its length and joist spacing. Free, in your browser, nothing saved.
+- [Foggy Maze 10x10](https://ajbsystems.co/foggy-maze-10x10.html): Maze game: Fog on a bigger maze. Free, in your browser, nothing saved.
+- [Freezing Point Depression](https://ajbsystems.co/freezing-point-depression.html): Find how much a solute lowers the freezing point from the van t Hoff factor, the cryoscopic constant and the molality. Free, in your browser, nothing saved.
+- [Frequency to Period](https://ajbsystems.co/frequency-to-period.html): Find the period of a wave in milliseconds from its frequency in hertz. Free, in your browser, nothing saved.
+- [Friction Force](https://ajbsystems.co/friction-force.html): Find the friction force on a flat surface from the mass and the friction coefficient. Free, in your browser, nothing saved.
+- [Future Purchasing Power](https://ajbsystems.co/purchasing-power-future.html): Find what an amount will be worth in todays money after years of inflation. Free, in your browser, nothing saved.
+- [Geometric Series](https://ajbsystems.co/geomseries.html): The nth term and the sum of a geometric series. Free, in your browser, nothing saved.
+- [Grateful - One Line a Day](https://ajbsystems.co/grateful.html): One line a day you are thankful for. No streaks, no guilt. Saved only on this device.
+- [Gravitational Force](https://ajbsystems.co/gravitational-force.html): Find the gravitational force between two masses from the masses in kilograms and the distance in metres. Prefilled for Earth and the Moon. Free, in your browser, nothing saved.
+- [Grow - A Focus Tree](https://ajbsystems.co/grow.html): Put the phone down. A tree grows on screen while you don't touch it. Free, no account, nothing leaves your device.
+- [Habits — Small days, kept — Adam Blutrich](https://ajbsystems.co/habits.html): A quiet streak tracker: add habits, tap the days you kept them, watch streaks grow. Saved in your browser. By Adam Blutrich.
+- [Haiku Syllable Counter](https://ajbsystems.co/haiku-syllable-counter.html): Estimate the syllables on each line of a poem and check for the 5-7-5 haiku shape. Syllable counts are estimates. Free, in your browser, nothing saved.
+- [Half Life from Rate Constant](https://ajbsystems.co/half-life-from-rate.html): Find the half life of a first order process from its rate constant. Free, in your browser, nothing saved.
+- [Half Wave Dipole Length](https://ajbsystems.co/half-wave-dipole-length.html): Find the length of a half wave dipole antenna from the frequency in megahertz. Free, in your browser, nothing saved.
+- [Handshake Count](https://ajbsystems.co/handshakes.html): Handshakes when every person shakes hands once with everyone. Free, in your browser, nothing saved.
+- [Hardy Weinberg Carriers](https://ajbsystems.co/hardy-weinberg-carriers.html): Find the share of a population that carries one copy of an allele from the allele frequency, assuming Hardy Weinberg balance. Free, in your browser, nothing saved.
+- [Heat Index](https://ajbsystems.co/heat-index-f.html): Find the heat index in degrees F from the air temperature in F and the relative humidity. Free, in your browser, nothing saved.
+- [Higher or Lower 10](https://ajbsystems.co/higher-or-lower-10.html): Probability game: A tiny range, mostly luck and nerve. Free, in your browser, nothing saved.
+- [Higher or Lower 1000](https://ajbsystems.co/higher-or-lower-1000.html): Probability game: A huge range, steady streaks. Free, in your browser, nothing saved.
+- [Higher or Lower One Life](https://ajbsystems.co/higher-or-lower-one-life.html): Probability game: One wrong guess ends it. Free, in your browser, nothing saved.
+- [Hoop Stress](https://ajbsystems.co/hoop-stress.html): Find the hoop stress in a thin walled pipe from the pressure in megapascals, the radius and the wall thickness in millimetres. Free, in your browser, nothing saved.
+- [Hubble Law Speed](https://ajbsystems.co/hubble-law-speed.html): Find how fast a galaxy moves away from its distance in megaparsecs and the Hubble constant. Free, in your browser, nothing saved.
+- [Hush - Soft Brown Noise](https://ajbsystems.co/hush.html): Soft brown noise made in your browser. One knob, nothing downloaded. Free, no account.
+- [Hydrogen Spectral Line](https://ajbsystems.co/rydberg-hydrogen-wavelength.html): Find the wavelength of the hydrogen line for a jump from an upper level to a lower level. Free, in your browser, nothing saved.
+- [Inductive Reactance](https://ajbsystems.co/inductive-reactance.html): Find the reactance of an inductor from the frequency in hertz and the inductance in millihenries. Free, in your browser, nothing saved.
+- [Initial Bearing](https://ajbsystems.co/initial-bearing.html): Find the compass bearing to start on from one point toward another, from latitudes and longitudes in degrees. Free, in your browser, nothing saved.
+- [Initials Maker](https://ajbsystems.co/initials-maker.html): Turn full names into initials, one name per line. Free, in your browser, nothing saved.
+- [Inverse Square Law](https://ajbsystems.co/inverse-square-law.html): Find the intensity at a new distance from the intensity at a first distance. Free, in your browser, nothing saved.
+- [Jensen Alpha](https://ajbsystems.co/jensen-alpha.html): Find Jensens alpha from the portfolio return, the risk free rate, beta and the market return. Free, in your browser, nothing saved.
+- [Knitting Cast On Count](https://ajbsystems.co/knitting-cast-on.html): Find the stitches to cast on from your gauge over 10 cm and the width you want. Free, in your browser, nothing saved.
+- [Last One Loses 21](https://ajbsystems.co/last-one-loses-21.html): Strategy game: Avoid taking the last one. Free, in your browser, nothing saved.
+- [Last One Loses 31](https://ajbsystems.co/last-one-loses-31.html): Strategy game: A longer misere row. Free, in your browser, nothing saved.
+- [LC Resonant Frequency](https://ajbsystems.co/lc-resonant-frequency.html): Find the resonant frequency of an LC circuit from the inductance in millihenries and the capacitance in microfarads. Free, in your browser, nothing saved.
+- [Leap Year Check](https://ajbsystems.co/leapyear.html): Whether a year is a leap year and the next one. Free, in your browser, nothing saved.
+- [Lens Power in Diopters](https://ajbsystems.co/lens-power-diopters.html): Find the optical power of a lens in diopters from its focal length in millimetres. Free, in your browser, nothing saved.
+- [Letter Code Breaker](https://ajbsystems.co/letter-code-breaker.html): Logic game: Crack a 4 letter code from A to F. Free, in your browser, nothing saved.
+- [Letter Match 12 Pairs](https://ajbsystems.co/letter-match-12-pairs.html): Memory game: A bigger board of letters. Free, in your browser, nothing saved.
+- [Letter Match 8 Pairs](https://ajbsystems.co/letter-match-8-pairs.html): Memory game: Match pairs of letters. Free, in your browser, nothing saved.
+- [Lever Effort Force](https://ajbsystems.co/lever-effort-force.html): Find the force needed to balance a load on a lever from the load, the load arm and the effort arm. Free, in your browser, nothing saved.
+- [Light Grid 3x3](https://ajbsystems.co/light-grid-3x3.html): Puzzle game: Press a tile to flip it and its neighbours. Free, in your browser, nothing saved.
+- [Light Grid 4x4](https://ajbsystems.co/light-grid-4x4.html): Puzzle game: Same rule, sixteen tiles. Free, in your browser, nothing saved.
+- [Light Grid 5x5](https://ajbsystems.co/light-grid-5x5.html): Puzzle game: The big one. Free, in your browser, nothing saved.
+- [Line of Best Fit](https://ajbsystems.co/linefit.html): Least-squares line through paired x and y values. Free, in your browser, nothing saved.
+- [Line Through Two Points](https://ajbsystems.co/line-y-intercept.html): Find the y intercept of the line through two points. Free, in your browser, nothing saved.
+- [Long Corridor Maze](https://ajbsystems.co/long-corridor-maze.html): Maze game: A wide 12 by 6 maze. Free, in your browser, nothing saved.
+- [Long Start Digit Span](https://ajbsystems.co/long-start-digit-span.html): Memory game: Begin with seven digits. Free, in your browser, nothing saved.
+- [Loop Maze 8x8](https://ajbsystems.co/loop-maze-8x8.html): Maze game: Extra openings give more than one route. Free, in your browser, nothing saved.
+- [Marathon Reflex](https://ajbsystems.co/marathon-reflex.html): Reaction game: Twenty rounds. Stay sharp to the end. Free, in your browser, nothing saved.
+- [Margin of Safety](https://ajbsystems.co/margin-of-safety.html): Find the margin of safety from actual sales and break even sales. Free, in your browser, nothing saved.
+- [Master Code 12](https://ajbsystems.co/master-code-12.html): Logic game: Five slots from twelve letters. Free, in your browser, nothing saved.
+- [Maze 10x10](https://ajbsystems.co/maze-10x10.html): Maze game: A hundred cells. Free, in your browser, nothing saved.
+- [Maze 12x12](https://ajbsystems.co/maze-12x12.html): Maze game: A long walk. Free, in your browser, nothing saved.
+- [Maze 8x8](https://ajbsystems.co/maze-8x8.html): Maze game: A mid-size maze. Free, in your browser, nothing saved.
+- [Measure - Cups to Grams, Honestly](https://ajbsystems.co/measure.html): Cups to grams by ingredient, because a cup of flour is not a cup of sugar. Free, no account, nothing saved.
+- [Meat for a Barbecue](https://ajbsystems.co/bbq-meat-quantity.html): Find the pounds of meat to buy from the guests and the pounds per person (0.5 is a common guide). Free, in your browser, nothing saved.
+- [Megapixels](https://ajbsystems.co/megapixels.html): Find megapixels from the width and height in pixels. Free, in your browser, nothing saved.
+- [Moles from Mass](https://ajbsystems.co/moles-from-mass.html): Find the amount of a substance in moles from its mass in grams and its molar mass. Free, in your browser, nothing saved.
+- [Moment of Inertia of a Rod](https://ajbsystems.co/moment-of-inertia-rod.html): Find the moment of inertia of a thin rod spinning about its centre from its mass and length. Free, in your browser, nothing saved.
+- [Moment of Inertia of a Solid Sphere](https://ajbsystems.co/moment-of-inertia-sphere.html): Find the moment of inertia of a solid sphere from its mass and radius. Free, in your browser, nothing saved.
+- [Nernst Equation](https://ajbsystems.co/nernst-potential.html): Find the cell potential at 25 C from the standard potential, the electrons transferred and the reaction quotient. Free, in your browser, nothing saved.
+- [No Repeat Letter Code](https://ajbsystems.co/no-repeat-letter-code.html): Logic game: Four letters, none used twice. Free, in your browser, nothing saved.
+- [Normal Distribution Height](https://ajbsystems.co/normal-density.html): Find the height of the normal bell curve at a point from the mean and the standard deviation. Free, in your browser, nothing saved.
+- [Normal Probability Between Two Values](https://ajbsystems.co/normal-probability-between.html): Find the chance a normal variable falls between two values from the mean and the standard deviation. Free, in your browser, nothing saved.
+- [Odd Shade Out 5x5](https://ajbsystems.co/odd-shade-out-5x5.html): Visual game: Twenty-five tiles, one off shade. Free, in your browser, nothing saved.
+- [Odd Shade Sudden Death](https://ajbsystems.co/odd-shade-sudden-death.html): Visual game: One life only. Free, in your browser, nothing saved.
+- [One Sample t Statistic](https://ajbsystems.co/one-sample-t-statistic.html): Find the t statistic of a sample mean against a target value from the standard deviation and sample size. Free, in your browser, nothing saved.
+- [Open Channel Velocity](https://ajbsystems.co/manning-velocity.html): Find flow speed in an open channel from the roughness n, the hydraulic radius in metres and the slope as a decimal. Free, in your browser, nothing saved.
+- [Open Pipe Harmonic](https://ajbsystems.co/open-pipe-frequency.html): Find a harmonic frequency of a pipe open at both ends from the harmonic, length and speed of sound. Free, in your browser, nothing saved.
+- [Operating Margin](https://ajbsystems.co/operating-margin.html): Find the operating margin from operating income and revenue. Free, in your browser, nothing saved.
+- [Orbital Period Calculator](https://ajbsystems.co/orbital-period.html): Find the orbital period of a small body from the central mass in kilograms and the orbit radius in metres. Prefilled for the Moon around Earth. Free, in your browser, nothing saved.
+- [Orbital Speed](https://ajbsystems.co/orbital-speed.html): Find the speed of a circular orbit from the central mass in kilograms and the orbit radius in metres. Prefilled for a low Earth orbit. Free, in your browser, nothing saved.
+- [Osmotic Pressure](https://ajbsystems.co/osmotic-pressure.html): Find the osmotic pressure from the van t Hoff factor, molarity and temperature in kelvin. Free, in your browser, nothing saved.
+- [Pangram Checker](https://ajbsystems.co/pangram-checker.html): Check whether a sentence uses every letter of the alphabet, and see which letters are missing. Free, in your browser, nothing saved.
+- [Pantry - Meals From What You Have](https://ajbsystems.co/pantry.html): Type three ingredients you have and get meals you can actually make tonight. Free, no account, nothing saved.
+- [Parabola Focal Length](https://ajbsystems.co/parabola-focal-length.html): Find the focal length of a parabola y = a x squared from the coefficient a. Free, in your browser, nothing saved.
+- [Parabola Vertex](https://ajbsystems.co/parabola-vertex.html): Find the x value of the vertex of a parabola from a, b and c in y = ax2 + bx + c. Free, in your browser, nothing saved.
+- [Parallel Resistors Calculator](https://ajbsystems.co/parallel-resistors.html): Find the combined resistance of three resistors connected in parallel. Free, in your browser, nothing saved.
+- [Party Drinks](https://ajbsystems.co/partydrinks.html): How many drinks to buy for a party of any length. Free, in your browser, nothing saved.
+- [Pattern Echo 2x2](https://ajbsystems.co/pattern-echo-2x2.html): Memory game: The gentle version on four tiles. Free, in your browser, nothing saved.
+- [Pattern Echo 3x3](https://ajbsystems.co/pattern-echo-3x3.html): Memory game: Watch the tiles light up, then repeat them. Free, in your browser, nothing saved.
+- [Pattern Echo 4x4](https://ajbsystems.co/pattern-echo-4x4.html): Memory game: Sixteen tiles to keep track of. Free, in your browser, nothing saved.
+- [Pattern Echo 5x5](https://ajbsystems.co/pattern-echo-5x5.html): Memory game: Twenty-five tiles. Big memory test. Free, in your browser, nothing saved.
+- [Pendulum Period Calculator](https://ajbsystems.co/pendulum-period.html): Find the period of a simple pendulum from its length for small swings. Free, in your browser, nothing saved.
+- [Pet Food Days](https://ajbsystems.co/petfood.html): Days a bag of pet food lasts at a daily amount. Free, in your browser, nothing saved.
+- [Picture Hanging Height](https://ajbsystems.co/picture-hanging-height.html): Find the nail height for a picture from the centre height, frame height and the drop of the wire. Free, in your browser, nothing saved.
+- [Pipe Pressure Drop](https://ajbsystems.co/pipe-pressure-drop.html): Find the pressure drop in a pipe from the friction factor, length, diameter, fluid density and speed. Free, in your browser, nothing saved.
+- [Pixel Density (PPI) Calculator](https://ajbsystems.co/pixel-density.html): Find the pixels per inch of a screen from its resolution and diagonal size. Free, in your browser, nothing saved.
+- [Pizza Count](https://ajbsystems.co/pizzaparty.html): How many pizzas to order for a group. Free, in your browser, nothing saved.
+- [pKa from Ka](https://ajbsystems.co/pka-from-ka.html): Find the pKa of an acid from its Ka. Free, in your browser, nothing saved.
+- [Points Per Game](https://ajbsystems.co/points-per-game.html): Find points per game from the total points and games played. Free, in your browser, nothing saved.
+- [Poiseuille Flow Rate](https://ajbsystems.co/poiseuille-flow-rate.html): Find the flow through a narrow pipe from its radius, length, the pressure drop and the fluid viscosity. Free, in your browser, nothing saved.
+- [Pooled Standard Deviation](https://ajbsystems.co/pooled-standard-deviation.html): Find the pooled standard deviation of two samples. Free, in your browser, nothing saved.
+- [Power Factor Correction](https://ajbsystems.co/power-factor-correction.html): Find the reactive power a capacitor bank must supply to raise power factor from one value to another. Free, in your browser, nothing saved.
+- [Pressure Head](https://ajbsystems.co/pressure-head.html): Find the height of a fluid column from a pressure in kilopascals and the fluid density. Free, in your browser, nothing saved.
+- [Print Size from Pixels](https://ajbsystems.co/print-size-from-pixels.html): Find the print size in inches from the pixels along one side and the print resolution in dots per inch. Free, in your browser, nothing saved.
+- [Process Capability Cpk](https://ajbsystems.co/process-capability-index.html): Find Cpk from the upper and lower limits, the process mean and the standard deviation. Free, in your browser, nothing saved.
+- [Pulley Speed](https://ajbsystems.co/pulley-output-speed.html): Find the speed of a driven pulley from the driver speed in rpm and the two pulley diameters. Free, in your browser, nothing saved.
+- [Pump Power](https://ajbsystems.co/pump-power.html): Find the shaft power for a pump from the flow in litres per second, the head in metres and the pump efficiency. Free, in your browser, nothing saved.
+- [Quadratic Roots](https://ajbsystems.co/quadratic.html): Real or complex roots of a quadratic equation. Free, in your browser, nothing saved.
+- [Quick Code Breaker](https://ajbsystems.co/quick-code-breaker.html): Logic game: Two slots, four letters, a short game. Free, in your browser, nothing saved.
+- [Quick Reflex Sprint](https://ajbsystems.co/quick-reflex-sprint.html): Reaction game: Short waits, ten rounds, fast taps. Free, in your browser, nothing saved.
+- [R Squared from Errors](https://ajbsystems.co/r-squared-from-errors.html): Find R squared from the residual sum of squares and the total sum of squares. Free, in your browser, nothing saved.
+- [RC Filter Cutoff](https://ajbsystems.co/rc-filter-cutoff.html): Find the cutoff frequency of an RC filter from the resistance in ohms and the capacitance in microfarads. Free, in your browser, nothing saved.
+- [Real Return](https://ajbsystems.co/real-return.html): Find the real rate of return from a nominal return and the inflation rate. Free, in your browser, nothing saved.
+- [Redshift to Speed](https://ajbsystems.co/redshift-speed.html): Find the recession speed from a redshift z using the relativistic formula. Free, in your browser, nothing saved.
+- [Reflex Tap Test](https://ajbsystems.co/reflex-tap-test.html): Reaction game: Tap the moment the box turns white. Free, in your browser, nothing saved.
+- [Remove Duplicate Lines](https://ajbsystems.co/remove-duplicate-lines.html): Remove repeated lines from a list and keep the first copy of each, in the original order. Free, in your browser, nothing saved.
+- [Return on Ad Spend](https://ajbsystems.co/return-on-ad-spend.html): Find return on ad spend from revenue from ads and ad spend. Free, in your browser, nothing saved.
+- [Return on Equity](https://ajbsystems.co/return-on-equity.html): Find return on equity from net income and shareholder equity. Free, in your browser, nothing saved.
+- [Revenue per Employee](https://ajbsystems.co/revenue-per-employee.html): Find revenue per employee from yearly revenue and headcount. Free, in your browser, nothing saved.
+- [Ring Flip 4x4](https://ajbsystems.co/ring-flip-4x4.html): Puzzle game: A press flips all eight tiles around it. Free, in your browser, nothing saved.
+- [RL Filter Cutoff](https://ajbsystems.co/rl-filter-cutoff.html): Find the cutoff frequency of an RL filter from the resistance in ohms and the inductance in millihenries. Free, in your browser, nothing saved.
+- [Rocket Delta V](https://ajbsystems.co/rocket-delta-v.html): Find the speed change a rocket can make from its exhaust speed, full mass and empty mass. Free, in your browser, nothing saved.
+- [Rolling Resistance Power](https://ajbsystems.co/rolling-resistance-power.html): Find the power spent on rolling resistance from the coefficient, total mass and speed. Free, in your browser, nothing saved.
+- [Root Mean Square of Three Values](https://ajbsystems.co/root-mean-square-of-three.html): Find the root mean square of three values. Free, in your browser, nothing saved.
+- [Rule of 72](https://ajbsystems.co/rule72.html): Years to double at a given yearly growth rate. Free, in your browser, nothing saved.
+- [Sample Size for a Mean](https://ajbsystems.co/sample-size-for-mean.html): Find the sample size needed to estimate a mean from the z score, the standard deviation and the margin of error. Free, in your browser, nothing saved.
+- [Sample Variance from Sums](https://ajbsystems.co/sample-variance-from-sums.html): Find the sample variance from the count, the sum of values and the sum of squared values. Free, in your browser, nothing saved.
+- [Schwarzschild Radius](https://ajbsystems.co/schwarzschild-radius.html): Find the radius a mass would need to shrink to become a black hole, from the mass in kilograms. Free, in your browser, nothing saved.
+- [Screen Diagonal from Width and Height](https://ajbsystems.co/screen-size-diagonal.html): Find the diagonal of a screen from its width and height. Free, in your browser, nothing saved.
+- [Seasons - What Is Good Right Now](https://ajbsystems.co/seasons.html): The produce worth buying this month, and what to skip. Free, no account, nothing saved.
+- [Series RLC Impedance](https://ajbsystems.co/series-rlc-impedance.html): Find the impedance of a series RLC circuit from the resistance and the two reactances in ohms. Free, in your browser, nothing saved.
+- [Shaft Shear Stress](https://ajbsystems.co/shaft-shear-stress.html): Find the shear stress at the surface of a solid round shaft from the torque in newton metres and the diameter in millimetres. Free, in your browser, nothing saved.
+- [Shape Match 12 Pairs](https://ajbsystems.co/shape-match-12-pairs.html): Memory game: Twenty-four tiles. Free, in your browser, nothing saved.
+- [Shape Match 18 Pairs](https://ajbsystems.co/shape-match-18-pairs.html): Memory game: Thirty-six tiles, full memory test. Free, in your browser, nothing saved.
+- [Shape Match 4 Pairs](https://ajbsystems.co/shape-match-4-pairs.html): Memory game: Flip two tiles, find the matching shapes. Free, in your browser, nothing saved.
+- [Shape Match 8 Pairs](https://ajbsystems.co/shape-match-8-pairs.html): Memory game: Sixteen tiles, eight shapes. Free, in your browser, nothing saved.
+- [Shrinking Dot Aim](https://ajbsystems.co/shrinking-dot-aim.html): Aim game: Every hit makes the dot smaller. Free, in your browser, nothing saved.
+- [Shutter Speed Rule](https://ajbsystems.co/shutter-speed-rule.html): Find the slowest handheld shutter speed from focal length and crop factor using the reciprocal rule. Free, in your browser, nothing saved.
+- [Sigh - One Long Exhale](https://ajbsystems.co/sigh.html): A guided sixty-second sigh: one slow breath cycle that drops your shoulders. Free, no account, nothing saved.
+- [Slide Tiles 2x3](https://ajbsystems.co/slide-tiles-2x3.html): Puzzle game: Five tiles, one gap. Free, in your browser, nothing saved.
+- [Slide Tiles 2x4](https://ajbsystems.co/slide-tiles-2x4.html): Puzzle game: Seven tiles on a long board. Free, in your browser, nothing saved.
+- [Slide Tiles 2x5](https://ajbsystems.co/slide-tiles-2x5.html): Puzzle game: Nine tiles in two rows. Free, in your browser, nothing saved.
+- [Slide Tiles 3x3](https://ajbsystems.co/slide-tiles-3x3.html): Puzzle game: Eight tiles in order. Free, in your browser, nothing saved.
+- [Slide Tiles 3x4](https://ajbsystems.co/slide-tiles-3x4.html): Puzzle game: Eleven tiles. Free, in your browser, nothing saved.
+- [Slide Tiles 3x5](https://ajbsystems.co/slide-tiles-3x5.html): Puzzle game: Fourteen tiles, wide board. Free, in your browser, nothing saved.
+- [Slide Tiles 4x4](https://ajbsystems.co/slide-tiles-4x4.html): Puzzle game: Fifteen tiles, the classic size. Free, in your browser, nothing saved.
+- [Slope and Distance](https://ajbsystems.co/slopepoints.html): Slope, distance and midpoint between two points. Free, in your browser, nothing saved.
+- [Slow Burn Reflex](https://ajbsystems.co/slow-burn-reflex.html): Reaction game: Long waits that test your patience. Free, in your browser, nothing saved.
+- [Small Maze 6x6](https://ajbsystems.co/small-maze-6x6.html): Maze game: Find the way out. Arrow keys or buttons. Free, in your browser, nothing saved.
+- [Solar Noon Altitude](https://ajbsystems.co/solar-noon-altitude.html): Estimate the height of the sun at solar noon from the latitude and the day of the year. Free, in your browser, nothing saved.
+- [Solve Two Equations](https://ajbsystems.co/solve-two-equations.html): Solve ax + by = c and dx + ey = f for x using Cramer rule. The y value is in the note. Free, in your browser, nothing saved.
+- [Songs for the Drive](https://ajbsystems.co/songs.html): How many songs fit into the length of a drive. Free, in your browser, nothing saved.
+- [Sound Intensity Level](https://ajbsystems.co/sound-intensity-level.html): Find the sound level in decibels from an intensity in watts per square metre. Free, in your browser, nothing saved.
+- [Sound Level Drop with Distance](https://ajbsystems.co/distance-sound-drop.html): Find how many decibels a point source drops when you move from a first distance to a second distance. Free, in your browser, nothing saved.
+- [Speed of Sound in Air](https://ajbsystems.co/speed-of-sound-temperature.html): Find the speed of sound in dry air from the air temperature in degrees C. Free, in your browser, nothing saved.
+- [Spring Force](https://ajbsystems.co/hookes-law-force.html): Find the force of a spring from its spring constant and how far it is stretched. Free, in your browser, nothing saved.
+- [Spring Oscillation Period](https://ajbsystems.co/spring-oscillation-period.html): Find the period of a mass bouncing on a spring from the mass and the spring constant. Free, in your browser, nothing saved.
+- [Standard Error of the Mean](https://ajbsystems.co/standard-error.html): Find the standard error of the mean from a standard deviation and a sample size. Free, in your browser, nothing saved.
+- [Stick Together Collision Speed](https://ajbsystems.co/inelastic-collision-speed.html): Find the common speed after two objects collide and stick together from both masses and start speeds. Free, in your browser, nothing saved.
+- [Stirling Approximation](https://ajbsystems.co/stirling-factorial.html): Estimate n factorial with Stirling formula and see the error. Free, in your browser, nothing saved.
+- [Stokes Settling Speed](https://ajbsystems.co/stokes-settling-velocity.html): Find how fast a small sphere sinks in a fluid from its diameter, the two densities and the viscosity. Free, in your browser, nothing saved.
+- [Straight-Line Depreciation](https://ajbsystems.co/depreciation.html): Straight-line depreciation per year and per month. Free, in your browser, nothing saved.
+- [Subnet Host Count](https://ajbsystems.co/subnet-hosts.html): Find the usable host addresses in an IPv4 subnet from its prefix length. Free, in your browser, nothing saved.
+- [Surface Gravity of a Planet](https://ajbsystems.co/planet-surface-gravity.html): Find the surface gravity of a planet or moon from its mass in kilograms and radius in metres. Free, in your browser, nothing saved.
+- [Survey Response Rate](https://ajbsystems.co/survey-response-rate.html): Find the response rate of a survey from the responses received and the people invited. Free, in your browser, nothing saved.
+- [Survey Sample Size](https://ajbsystems.co/sample-size-for-proportion.html): Find the sample size for a survey from the z-score, the margin of error and the expected proportion. Free, in your browser, nothing saved.
+- [Synodic Period](https://ajbsystems.co/synodic-period.html): Find how often two bodies line up again from their orbital periods in days. Free, in your browser, nothing saved.
+- [Take Away 15](https://ajbsystems.co/take-away-15.html): Strategy game: Take 1 to 3. Take the last one to win. Free, in your browser, nothing saved.
+- [Take Away 21 Hard](https://ajbsystems.co/take-away-21-hard.html): Strategy game: Perfect computer. Win by playing perfectly. Free, in your browser, nothing saved.
+- [Tank Range](https://ajbsystems.co/tankrange.html): Driving range from tank size and consumption. Free, in your browser, nothing saved.
+- [Tap Speed 1 Seconds](https://ajbsystems.co/tap-speed-1s.html): Tap speed game: how fast can you tap in 1 seconds Free, in your browser, nothing saved.
+- [Tap Speed 10 Seconds](https://ajbsystems.co/tap-speed-10s.html): Tap speed game: how fast can you tap in 10 seconds Free, in your browser, nothing saved.
+- [Tap Speed 15 Seconds](https://ajbsystems.co/tap-speed-15s.html): Tap speed game: how fast can you tap in 15 seconds Free, in your browser, nothing saved.
+- [Tap Speed 30 Seconds](https://ajbsystems.co/tap-speed-30s.html): Tap speed game: how fast can you tap in 30 seconds Free, in your browser, nothing saved.
+- [Tap Speed 5 Seconds](https://ajbsystems.co/tap-speed-5s.html): Tap speed game: how fast can you tap in 5 seconds Free, in your browser, nothing saved.
+- [Tap Speed 60 Seconds](https://ajbsystems.co/tap-speed-60s.html): Tap speed game: how fast can you tap in 60 seconds Free, in your browser, nothing saved.
+- [Target Tap 20](https://ajbsystems.co/target-tap-20.html): Aim game: Hit the dot as fast as it appears. Free, in your browser, nothing saved.
+- [Team Splitter](https://ajbsystems.co/teams.html): Shuffle names into evenly sized teams. Free, in your browser, nothing saved.
+- [Telescope Magnification](https://ajbsystems.co/telescope-magnification.html): Find the magnification from the telescope focal length, eyepiece focal length and aperture, all in millimetres. Free, in your browser, nothing saved.
+- [Telescope Resolution](https://ajbsystems.co/telescope-resolution.html): Find the smallest double star split a telescope can show from its aperture in millimetres. Free, in your browser, nothing saved.
+- [Tempo to Milliseconds](https://ajbsystems.co/bpm-to-milliseconds.html): Find the length of a beat in milliseconds from a tempo in beats per minute. Free, in your browser, nothing saved.
+- [Ten Round Stop](https://ajbsystems.co/ten-round-stop.html): Timing game: Ten rounds, steady speed. Free, in your browser, nothing saved.
+- [Test Result Odds](https://ajbsystems.co/bayes.html): Chance a positive result is real from base rate, sensitivity and specificity. Free, in your browser, nothing saved.
+- [Thermal Expansion Calculator](https://ajbsystems.co/thermal-expansion.html): Find how much a length changes with temperature from the length in metres, the expansion coefficient in millionths per kelvin (steel is about 12) and the temperature change. Free, in your browser, nothing saved.
+- [Three Row Take Away](https://ajbsystems.co/three-row-take-away.html): Strategy game: Three rows, a real thinking game. Free, in your browser, nothing saved.
+- [Tiny Dot Precision](https://ajbsystems.co/tiny-dot-precision.html): Aim game: Small dots, no mercy. Free, in your browser, nothing saved.
+- [Top of Descent Distance](https://ajbsystems.co/top-of-descent.html): Find how far out to start a 3 degree descent from cruise altitude to a target altitude. Free, in your browser, nothing saved.
+- [Trailing Zeros of a Factorial](https://ajbsystems.co/trailing-zeros-factorial.html): Find how many zeros n factorial ends with. Free, in your browser, nothing saved.
+- [Turns - Whose Turn Is It](https://ajbsystems.co/turns.html): Chores, restaurants, the good chair. Turn-keeping that remembers. Free, no account, stays on this device.
+- [Twin Drifters Aim](https://ajbsystems.co/twin-drifters-aim.html): Aim game: Two moving dots. Free, in your browser, nothing saved.
+- [Two Proportion z Score](https://ajbsystems.co/two-proportion-z.html): Find the z score that compares two sample proportions from each success count and sample size. Free, in your browser, nothing saved.
+- [Typing Test 15 Seconds](https://ajbsystems.co/typing-test-15.html): Typing game: Short typing speed test. Free, in your browser, nothing saved.
+- [Typing Test 60 Seconds](https://ajbsystems.co/typing-test-60.html): Typing game: One minute typing speed test. Free, in your browser, nothing saved.
+- [Unclench - 30 Second Body Scan](https://ajbsystems.co/unclench.html): A slow 30-second scan: jaw, shoulders, breath. Free, no account, nothing saved.
+- [Wall Stud Count Calculator](https://ajbsystems.co/wall-stud-count.html): Find how many studs a wall needs from its length and stud spacing. Free, in your browser, nothing saved.
+- [Wallpaper Rolls](https://ajbsystems.co/wallpaper.html): Wallpaper rolls from room size, openings and waste. Free, in your browser, nothing saved.
+- [Warranty - Days Left on Everything](https://ajbsystems.co/warranty.html): Log what you own, see the days left on every warranty. Stays on your device. Free, no account.
+- [Wave Speed on a String](https://ajbsystems.co/string-wave-speed.html): Find the speed of a wave on a string from the tension and the mass per metre. Free, in your browser, nothing saved.
+- [Wavelength from Frequency](https://ajbsystems.co/wavelength-from-frequency.html): Find the wavelength of a wave from its frequency and speed. The default speed is the speed of light. Free, in your browser, nothing saved.
+- [Welch t Statistic](https://ajbsystems.co/welch-t-statistic.html): Find the Welch t statistic for two sample means from the means, standard deviations and sizes. Free, in your browser, nothing saved.
+- [Wheatstone Bridge Unknown](https://ajbsystems.co/wheatstone-bridge-unknown.html): Find the unknown resistor in a balanced Wheatstone bridge from the other three. Free, in your browser, nothing saved.
+- [Wheel - Your Options, Spun](https://ajbsystems.co/wheel.html): Type the options, spin the wheel, take the answer. Free, no account, nothing saved.
+- [WHIP](https://ajbsystems.co/whip.html): Find walks plus hits per inning pitched from the walks, hits and innings. Free, in your browser, nothing saved.
+- [Wien Peak Wavelength](https://ajbsystems.co/wien-peak-wavelength.html): Find the wavelength where a hot body glows most from its temperature in kelvin. Prefilled for the Sun. Free, in your browser, nothing saved.
+- [Wind Chill](https://ajbsystems.co/wind-chill-c.html): Find the wind chill in degrees C from the air temperature and the wind speed in km per hour. Free, in your browser, nothing saved.
+- [Wind Turbine Power](https://ajbsystems.co/wind-turbine-power.html): Estimate the power from a wind turbine from the rotor radius, wind speed and power coefficient. Free, in your browser, nothing saved.
+- [Young Modulus](https://ajbsystems.co/youngs-modulus.html): Find Young modulus from a stress in megapascals and the strain. Free, in your browser, nothing saved.
+- [Z-Score](https://ajbsystems.co/zscore.html): Z-score of a value from the mean and standard deviation. Free, in your browser, nothing saved.
+
+---
+Last updated 2026-12-03. Website: https://ajbsystems.co/ . Machine-readable list: [data/tools.json](data/tools.json).
