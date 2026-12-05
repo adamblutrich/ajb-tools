@@ -1,6 +1,6 @@
 # AJB Systems tools
 
-![Free tools](https://img.shields.io/badge/free%20tools-1693-111827) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb) ![Updated](https://img.shields.io/badge/updated-2026--12--04-6b7280)
+![Free tools](https://img.shields.io/badge/free%20tools-1693-111827) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb) ![Updated](https://img.shields.io/badge/updated-2026--12--05-6b7280)
 
 A catalog of the free apps, tools and calculators published by [AJB Systems](https://ajbsystems.co/), founded by Adam Blutrich.
 Everything is free to use. This page is rebuilt automatically from the public [sitemap](https://ajbsystems.co/sitemap.xml) every night, so new products appear here without manual edits.
@@ -1784,4 +1784,4 @@ Categories are grouped automatically by keyword.
 </details>
 
 ---
-Last updated 2026-12-04. Website: https://ajbsystems.co/ . Machine-readable list: [data/tools.json](data/tools.json).
+Last updated 2026-12-05. Website: https://ajbsystems.co/ . Machine-readable list: [data/tools.json](data/tools.json).
