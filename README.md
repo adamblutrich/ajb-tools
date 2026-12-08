@@ -1,6 +1,6 @@
 # AJB Systems tools
 
-![Free tools](https://img.shields.io/badge/free%20tools-1693-111827) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb) ![Updated](https://img.shields.io/badge/updated-2026--12--07-6b7280)
+![Free tools](https://img.shields.io/badge/free%20tools-1926-111827) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb) ![Updated](https://img.shields.io/badge/updated-2026--12--08-6b7280)
 
 A catalog of the free apps, tools and calculators published by [AJB Systems](https://ajbsystems.co/), founded by Adam Blutrich.
 Everything is free to use. This page is rebuilt automatically from the public [sitemap](https://ajbsystems.co/sitemap.xml) every night, so new products appear here without manual edits.
@@ -11,25 +11,38 @@ Everything is free to use. This page is rebuilt automatically from the public [s
 - **[PreSubmitter](https://presubmitter.com/)**: a separate free tool that turns an application's rules into a checklist with live word counts, file checks and a deadline countdown. Runs in the browser, no account
 - **[WildWatch](https://wildwatch.ca/)**: an urban wildlife app, in development
 
-## All tools (1693)
+## All tools (1926)
 
 | Category | Tools |
 |---|---|
-| [Math and units](#math-and-units) | 877 |
-| [Money and business](#money-and-business) | 240 |
-| [Health and fitness](#health-and-fitness) | 115 |
-| [Time and dates](#time-and-dates) | 69 |
-| [Writing and text](#writing-and-text) | 69 |
-| [Home and travel](#home-and-travel) | 26 |
-| [Study and learning](#study-and-learning) | 10 |
-| [Developer tools](#developer-tools) | 7 |
-| [Other](#other) | 280 |
+| [Math and units](#math-and-units) | 905 |
+| [Money and business](#money-and-business) | 256 |
+| [Health and fitness](#health-and-fitness) | 121 |
+| [Time and dates](#time-and-dates) | 94 |
+| [Writing and text](#writing-and-text) | 88 |
+| [Home and travel](#home-and-travel) | 29 |
+| [Study and learning](#study-and-learning) | 20 |
+| [Developer tools](#developer-tools) | 16 |
+| [Other](#other) | 397 |
 
 Categories are grouped automatically by keyword.
 
+## Recently added
+
+- [Meta Tag Generator](https://ajbsystems.co/meta-tag-generator.html) (2026-12-08)
+- [Moving Checklist](https://ajbsystems.co/moving-checklist.html) (2026-12-08)
+- [ISBN Validator](https://ajbsystems.co/isbn-validator.html) (2026-12-08)
+- [Card Number Checker](https://ajbsystems.co/luhn-check.html) (2026-12-08)
+- [Hash Generator](https://ajbsystems.co/hash-generator.html) (2026-12-08)
+- [Rent Affordability](https://ajbsystems.co/rent-afford.html) (2026-12-08)
+- [Zodiac Sign](https://ajbsystems.co/zodiac-sign.html) (2026-12-08)
+- [Half Birthday](https://ajbsystems.co/half-birthday.html) (2026-12-08)
+- [Business Days Counter](https://ajbsystems.co/business-days.html) (2026-12-08)
+- [Week Number](https://ajbsystems.co/week-number.html) (2026-12-08)
+
 ## Math and units
 
-<details><summary>Show all 877 tools</summary>
+<details><summary>Show all 905 tools</summary>
 
 - [3D Cross Product Length](https://ajbsystems.co/cross-product-magnitude-3d.html): Find the length of the cross product of two three dimensional vectors, which is the area of the parallelogram they span. Free, in your browser, nothing saved.
 - [Acceleration from Speeds](https://ajbsystems.co/acceleration-from-speeds.html): Find acceleration from a start speed, an end speed and the time. Free, in your browser, nothing saved.
@@ -50,6 +63,7 @@ Categories are grouped automatically by keyword.
 - [Alcohol from Gravity](https://ajbsystems.co/abv-from-gravity.html): Estimate alcohol by volume from the original and final gravity. Free, in your browser, nothing saved.
 - [Angle Between 3D Vectors](https://ajbsystems.co/angle-between-3d-vectors.html): Find the angle in degrees between two three dimensional vectors. Free, in your browser, nothing saved.
 - [Angle Between Two Vectors](https://ajbsystems.co/angle-between-vectors-2d.html): Find the angle between two flat vectors in degrees. Free, in your browser, nothing saved.
+- [Angle Guess](https://ajbsystems.co/angle-guess.html): Read the angle by eye. Free, in your browser, nothing saved.
 - [Angle Units](https://ajbsystems.co/angleunits.html): Convert an angle between degrees, radians and gradians. Free, in your browser, nothing saved.
 - [Angular Size](https://ajbsystems.co/angular-size.html): Find the angle an object covers in the sky in arcseconds from its size and distance, in the same unit. Free, in your browser, nothing saved.
 - [Arc Length](https://ajbsystems.co/arc-length.html): Find the length of a circle arc from its radius and angle in degrees. Free, in your browser, nothing saved.
@@ -65,6 +79,7 @@ Categories are grouped automatically by keyword.
 - [Area of a Trapezoid](https://ajbsystems.co/area-of-a-trapezoid.html): Find the area of a trapezoid from its two parallel sides and height. Free, in your browser, nothing saved.
 - [Area of a Triangle](https://ajbsystems.co/area-of-a-triangle.html): Find the area of a triangle from its base and height. Free, in your browser, nothing saved.
 - [Area of an Ellipse](https://ajbsystems.co/area-of-an-ellipse.html): Find the area of an ellipse from its two semi-axes. Free, in your browser, nothing saved.
+- [Artillery Angle](https://ajbsystems.co/artillery-angle.html): Angle, power, wind. Three hits wins the duel. Free, in your browser, nothing saved.
 - [Aspect Ratio Scaler](https://ajbsystems.co/aspect-ratio-scaler.html): Find the new height when you resize an image or video to a new width while keeping its aspect ratio. Free, in your browser, nothing saved.
 - [Asset Turnover Ratio](https://ajbsystems.co/asset-turnover.html): Find asset turnover from net sales and average total assets. Free, in your browser, nothing saved.
 - [Atmospheres to Bar](https://ajbsystems.co/atmospheres-to-bar.html): Convert atmospheres to bar. Free, in your browser, nothing saved.
@@ -75,6 +90,7 @@ Categories are grouped automatically by keyword.
 - [Average Memory Access Time](https://ajbsystems.co/average-memory-access-time.html): Find the average memory access time from the hit time, the miss rate and the miss penalty. Free, in your browser, nothing saved.
 - [Average Speed](https://ajbsystems.co/avgspeed.html): Average speed from a distance and a time. Free, in your browser, nothing saved.
 - [Average Word Length](https://ajbsystems.co/average-word-length.html): Find the average word length and the longest word in a text. Free, in your browser, nothing saved.
+- [BAC Estimator](https://ajbsystems.co/bac-estimator.html): Rough blood alcohol, honest math. Free, in your browser, nothing saved.
 - [Backward Digit Span](https://ajbsystems.co/backward-digit-span.html): Memory game: Type the number in reverse. Free, in your browser, nothing saved.
 - [Bacteria Growth](https://ajbsystems.co/bacteria-growth.html): Find the population after a time from the starting count, the doubling time and the elapsed time (same unit). Free, in your browser, nothing saved.
 - [Banked Curve Speed](https://ajbsystems.co/banked-curve-speed.html): Find the speed that a banked curve suits from the curve radius and the bank angle. Free, in your browser, nothing saved.
@@ -92,11 +108,14 @@ Categories are grouped automatically by keyword.
 - [Big Addition Sprint](https://ajbsystems.co/big-addition-sprint.html): Maths game: Two digit sums, 45 seconds. Free, in your browser, nothing saved.
 - [Big Times Table Sprint](https://ajbsystems.co/big-times-table-sprint.html): Maths game: Tables up to 12. Free, in your browser, nothing saved.
 - [Bike Gear Ratio](https://ajbsystems.co/gearratio.html): Gear ratio and speed from chainring, cog and cadence. Free, in your browser, nothing saved.
+- [Binary Bit Tap](https://ajbsystems.co/binary-bit-tap.html): Make the decimal number with 8 bits. Free, in your browser, nothing saved.
 - [Binomial Mean and Spread](https://ajbsystems.co/binomial-mean-and-spread.html): Find the expected number of successes and the standard deviation for n trials with a chance of success on each trial. Free, in your browser, nothing saved.
 - [Bits Needed](https://ajbsystems.co/bits-needed-for-values.html): Find how many bits are needed to give each of a number of values its own code. Free, in your browser, nothing saved.
+- [Boggle Mini](https://ajbsystems.co/boggle-mini.html): Sixteen dice, ninety seconds, find words. Free, in your browser, nothing saved.
 - [Bowling Average](https://ajbsystems.co/bowling-average.html): Find your bowling average from the total pins and the games played. Free, in your browser, nothing saved.
 - [Box Volume](https://ajbsystems.co/boxvolume.html): Volume and surface area of a rectangular box. Free, in your browser, nothing saved.
 - [Boyle Law](https://ajbsystems.co/boyles-law.html): Find the new pressure of a gas when its volume changes at the same temperature. Free, in your browser, nothing saved.
+- [Bread Hydration](https://ajbsystems.co/bread-hydration.html): Baker's percentages, done for you. Free, in your browser, nothing saved.
 - [Brix to Specific Gravity](https://ajbsystems.co/brix-to-specific-gravity.html): Convert a Brix reading to specific gravity. Free, in your browser, nothing saved.
 - [BTU to Joules](https://ajbsystems.co/btu-to-joules.html): Convert BTU to joules. Free, in your browser, nothing saved.
 - [BTU to Kilojoules](https://ajbsystems.co/btu-to-kilojoules.html): Convert BTU to kilojoules. Free, in your browser, nothing saved.
@@ -107,6 +126,7 @@ Categories are grouped automatically by keyword.
 - [Camera Field of View](https://ajbsystems.co/field-of-view.html): Find the angle of view from the sensor width and the focal length in millimetres. Free, in your browser, nothing saved.
 - [Cartesian to Polar](https://ajbsystems.co/cartesian-to-polar.html): Convert x and y coordinates to a radius and an angle in degrees. Free, in your browser, nothing saved.
 - [Catalan Number](https://ajbsystems.co/catalan-number.html): Find the nth Catalan number, which counts balanced bracket strings and many other structures. Free, in your browser, nothing saved.
+- [Catch Falling](https://ajbsystems.co/catch-falling.html): Catch the coins. Dodge the anvils. Free, in your browser, nothing saved.
 - [Celsius to Fahrenheit](https://ajbsystems.co/celsius-to-fahrenheit.html): Convert Celsius to Fahrenheit. Free, in your browser, nothing saved.
 - [Celsius to Kelvin](https://ajbsystems.co/celsius-to-kelvin.html): Convert Celsius to Kelvin. Free, in your browser, nothing saved.
 - [Centimetres to Inches](https://ajbsystems.co/centimetres-to-inches.html): Convert centimetres to inches. Free, in your browser, nothing saved.
@@ -119,6 +139,7 @@ Categories are grouped automatically by keyword.
 - [Centripetal Force Calculator](https://ajbsystems.co/centripetal-force.html): Find the centripetal force and acceleration for an object moving in a circle. Free, in your browser, nothing saved.
 - [Character Code Lookup](https://ajbsystems.co/character-code-lookup.html): Find the Unicode code number of each character in a short text, up to 20 characters. Free, in your browser, nothing saved.
 - [Charles Law](https://ajbsystems.co/charles-law.html): Find the new volume of a gas when its temperature changes at the same pressure. Use kelvin. Free, in your browser, nothing saved.
+- [Chimp Test](https://ajbsystems.co/chimp-test.html): Numbers flash, then hide. Tap them in order. Free, in your browser, nothing saved.
 - [Chord Length of a Circle](https://ajbsystems.co/chord-length.html): Find the length of a chord from the circle radius and the angle at the centre in degrees. Free, in your browser, nothing saved.
 - [CIDR Host Count Calculator](https://ajbsystems.co/cidr-host-count.html): Find the number of addresses and usable hosts in an IPv4 network from its CIDR prefix length. Free, in your browser, nothing saved.
 - [Circle Measures](https://ajbsystems.co/circle.html): Radius, diameter, circumference and area from any one. Free, in your browser, nothing saved.
@@ -126,8 +147,10 @@ Categories are grouped automatically by keyword.
 - [Circle Segment Area](https://ajbsystems.co/circle-segment-area.html): Find the area of a circle segment from the radius and the central angle in degrees. Free, in your browser, nothing saved.
 - [Circle Through Three Points](https://ajbsystems.co/circle-through-three-points.html): Find the radius of the circle through three points from their coordinates. Free, in your browser, nothing saved.
 - [Circumference of a Circle](https://ajbsystems.co/circumference-of-a-circle.html): Find the circumference of a circle from its radius. Free, in your browser, nothing saved.
+- [Climbing Grade Converter](https://ajbsystems.co/climbing-grades.html): YDS, French, UIAA and boulder, one table. Free, in your browser, nothing saved.
 - [Climbing Rate VAM](https://ajbsystems.co/climbing-rate-vam.html): Find the average climbing rate in metres per hour from the height gained and the time in minutes. Free, in your browser, nothing saved.
 - [Clock Hand Angle](https://ajbsystems.co/clockangle.html): The smaller angle between the hour and minute hands. Free, in your browser, nothing saved.
+- [CMYK Converter](https://ajbsystems.co/cmyk-converter.html): Screen colour to print ink. Free, in your browser, nothing saved.
 - [Code Case Converter](https://ajbsystems.co/code-case-converter.html): Turn a phrase or an identifier into snake_case, kebab-case, camelCase, PascalCase and CONSTANT_CASE. Free, in your browser, nothing saved.
 - [Coin Streak Odds](https://ajbsystems.co/coinstreak.html): Odds and expected flips for a streak of heads. Free, in your browser, nothing saved.
 - [Coinflip - Settle It Beautifully](https://ajbsystems.co/coinflip.html): A gold coin for the decisions that do not deserve a meeting. Free, no account, nothing saved.
@@ -243,6 +266,7 @@ Categories are grouped automatically by keyword.
 - [Descent Rate for a Glide Angle](https://ajbsystems.co/descent-rate-for-angle.html): Find the descent rate needed to hold a descent angle at a given ground speed. Free, in your browser, nothing saved.
 - [Diagonal of a Rectangle](https://ajbsystems.co/diagonal-of-a-rectangle.html): Find the diagonal of a rectangle from its length and width. Free, in your browser, nothing saved.
 - [Dice - Any Sides, No Arguments](https://ajbsystems.co/dice.html): Dice for board games, any number of sides, up to four at once. Free, no account.
+- [Dice Duel](https://ajbsystems.co/dice-duel.html): Five rolls, highest totals win. Free, in your browser, nothing saved.
 - [Dice Sum Odds](https://ajbsystems.co/diceodds.html): Probability of rolling a target total with several dice. Free, in your browser, nothing saved.
 - [Diffraction Grating Angle](https://ajbsystems.co/diffraction-grating-angle.html): Find the angle of a bright line from the order, wavelength in nanometres and line spacing in micrometres. Free, in your browser, nothing saved.
 - [Digit Span Test](https://ajbsystems.co/digit-span-test.html): Memory game: Memorise the number, then type it. Free, in your browser, nothing saved.
@@ -251,6 +275,7 @@ Categories are grouped automatically by keyword.
 - [DNA Concentration](https://ajbsystems.co/dna-concentration.html): Find double stranded DNA concentration from the absorbance at 260 nm and the dilution factor. Free, in your browser, nothing saved.
 - [Dodecahedron Volume](https://ajbsystems.co/volume-of-a-regular-dodecahedron.html): Find the volume of a regular dodecahedron from its edge length. Free, in your browser, nothing saved.
 - [Downtime from Availability](https://ajbsystems.co/downtime-from-availability.html): Find the yearly downtime allowed by an availability percentage such as 99.9. Free, in your browser, nothing saved.
+- [Draft Order Maker](https://ajbsystems.co/draft-order.html): Random snake-draft order, fair for all. Free, in your browser, nothing saved.
 - [Drag Force](https://ajbsystems.co/drag-force.html): Find the drag force from the air density, speed, drag coefficient and frontal area. Free, in your browser, nothing saved.
 - [Drawdown Recovery Gain](https://ajbsystems.co/drawdown-recovery-gain.html): Find the gain needed to get back to even after a percent loss. Free, in your browser, nothing saved.
 - [Drywall Sheets](https://ajbsystems.co/drywall-sheets.html): Find how many drywall sheets you need from the area, a waste allowance and the sheet size. Free, in your browser, nothing saved.
@@ -260,6 +285,7 @@ Categories are grouped automatically by keyword.
 - [Efficiency](https://ajbsystems.co/efficiency-percent.html): Find efficiency from the useful output and the energy put in. Free, in your browser, nothing saved.
 - [Employee Turnover Rate](https://ajbsystems.co/employee-turnover-rate.html): Find the employee turnover rate from employees who left and average headcount. Free, in your browser, nothing saved.
 - [Engine Displacement](https://ajbsystems.co/engine-displacement.html): Find engine displacement in litres from the bore and stroke in millimetres and the number of cylinders. Free, in your browser, nothing saved.
+- [Epoch Converter](https://ajbsystems.co/epoch-converter.html): Unix seconds to dates and back. Free, in your browser, nothing saved.
 - [Even Number Hunt](https://ajbsystems.co/even-number-hunt.html): Speed puzzle: Tap the even numbers 2 to 32 in order. Free, in your browser, nothing saved.
 - [Exponential Waiting Probability](https://ajbsystems.co/exponential-probability.html): Find the chance an event with a given average rate has happened by time t. Free, in your browser, nothing saved.
 - [Exposure Value Calculator](https://ajbsystems.co/exposure-value.html): Find the exposure value (EV) from the f-number and shutter time in seconds. Free, in your browser, nothing saved.
@@ -270,6 +296,7 @@ Categories are grouped automatically by keyword.
 - [Fence Posts](https://ajbsystems.co/fenceposts.html): Number of posts and exact spacing for a fence. Free, in your browser, nothing saved.
 - [Fewest Coins](https://ajbsystems.co/changecoins.html): The fewest US coins that make an amount. Free, in your browser, nothing saved.
 - [Fibonacci Number](https://ajbsystems.co/fibonacci.html): The nth Fibonacci number and the golden ratio check. Free, in your browser, nothing saved.
+- [Field Goal Kicks](https://ajbsystems.co/field-goal.html): Wind, angle, uprights. Ten kicks. Free, in your browser, nothing saved.
 - [File Size Units](https://ajbsystems.co/bytesize.html): Convert bytes to KB, MB, GB with binary and decimal units. Free, in your browser, nothing saved.
 - [Five Slot Number Code](https://ajbsystems.co/five-slot-number-code.html): Logic game: Five slots, numbers 1 to 8. Free, in your browser, nothing saved.
 - [Flash Range](https://ajbsystems.co/flash-distance.html): Find the flash range in metres from the guide number and the aperture f number. Free, in your browser, nothing saved.
@@ -484,8 +511,11 @@ Categories are grouped automatically by keyword.
 - [Litres to US teaspoons](https://ajbsystems.co/litres-to-us-teaspoons.html): Convert litres to US teaspoons. Free, in your browser, nothing saved.
 - [Littles Law](https://ajbsystems.co/littles-law.html): Find the average number of items in a system from the arrival rate and the average time each spends in it. Free, in your browser, nothing saved.
 - [Logarithm Calculator](https://ajbsystems.co/logarithm-calculator.html): Find the logarithm of a number to any base, plus the natural and base 10 logs. Free, in your browser, nothing saved.
+- [Lottery Number Picker](https://ajbsystems.co/lottery-number-picker.html): Six random numbers, no repeats. Free, in your browser, nothing saved.
 - [Lottery Odds](https://ajbsystems.co/lotteryodds.html): Odds of matching all numbers in a lottery draw. Free, in your browser, nothing saved.
+- [Love Calculator](https://ajbsystems.co/love-calculator.html): Two names, one silly percentage. Free, in your browser, nothing saved.
 - [Magic Square Maker](https://ajbsystems.co/magic-square-maker.html): Build a magic square of any odd size, where every row, column and diagonal adds to the same number. Free, in your browser, nothing saved.
+- [Make 24](https://ajbsystems.co/make-24.html): Four numbers, + - x /, hit exactly 24. Free, in your browser, nothing saved.
 - [Markup to Margin](https://ajbsystems.co/gross-margin-from-markup.html): Convert a markup percent to the gross margin percent it gives. Free, in your browser, nothing saved.
 - [Mass for a Molar Solution](https://ajbsystems.co/mass-for-molar-solution.html): Find the grams of solute for a solution from the molarity, volume in millilitres and molar mass. Free, in your browser, nothing saved.
 - [Mass Percent of a Solution](https://ajbsystems.co/solution-mass-percent.html): Find the mass percent of a solute from the solute mass and the solvent mass. Free, in your browser, nothing saved.
@@ -570,6 +600,7 @@ Categories are grouped automatically by keyword.
 - [MPG (US) to L/100 km](https://ajbsystems.co/mpg-us-to-l-100km.html): Convert US miles per gallon to litres per 100 km. Free, in your browser, nothing saved.
 - [MPG (US) to MPG (UK)](https://ajbsystems.co/mpg-us-to-mpg-uk.html): Convert US miles per gallon to imperial miles per gallon. Free, in your browser, nothing saved.
 - [MRR to ARR](https://ajbsystems.co/mrr-to-arr.html): Convert monthly recurring revenue to annual recurring revenue. Free, in your browser, nothing saved.
+- [Name Picker](https://ajbsystems.co/name-picker.html): One random name from your list. Free, in your browser, nothing saved.
 - [Nautical Miles to Centimetres](https://ajbsystems.co/nautical-miles-to-centimetres.html): Convert nautical miles to centimetres. Free, in your browser, nothing saved.
 - [Nautical Miles to Inches](https://ajbsystems.co/nautical-miles-to-inches.html): Convert nautical miles to inches. Free, in your browser, nothing saved.
 - [Nautical Miles to Kilometres](https://ajbsystems.co/nautical-miles-to-kilometres.html): Convert nautical miles to kilometres. Free, in your browser, nothing saved.
@@ -594,6 +625,7 @@ Categories are grouped automatically by keyword.
 - [Number of Diagonals in a Polygon](https://ajbsystems.co/diagonals-of-a-polygon.html): Find how many diagonals a polygon has from its number of sides. Free, in your browser, nothing saved.
 - [Number to Ordinal](https://ajbsystems.co/number-to-ordinal.html): Add the right ending to a whole number: 1st, 2nd, 3rd, 4th, 11th, 112th. Free, in your browser, nothing saved.
 - [Number to Words](https://ajbsystems.co/numword.html): Spell out a whole number in English words. Free, in your browser, nothing saved.
+- [Numbered List Maker](https://ajbsystems.co/numbered-list-maker.html): Lines in, 1. 2. 3. out. Free, in your browser, nothing saved.
 - [Octahedron Volume](https://ajbsystems.co/volume-of-a-regular-octahedron.html): Find the volume of a regular octahedron from its edge length. Free, in your browser, nothing saved.
 - [Odd Angle Out 5x5](https://ajbsystems.co/odd-angle-out-5x5.html): Visual game: Small tilt differences on a big grid. Free, in your browser, nothing saved.
 - [Odd Number Hunt](https://ajbsystems.co/odd-number-hunt.html): Speed puzzle: Tap the odd numbers 1 to 31 in order. Free, in your browser, nothing saved.
@@ -617,10 +649,12 @@ Categories are grouped automatically by keyword.
 - [Pascals to Kilopascals](https://ajbsystems.co/pascals-to-kilopascals.html): Convert pascals to kilopascals. Free, in your browser, nothing saved.
 - [Pascals to Millimetres Of Mercury](https://ajbsystems.co/pascals-to-millimetres-of-mercury.html): Convert pascals to millimetres of mercury. Free, in your browser, nothing saved.
 - [Pascals to Pounds Per Square Inch](https://ajbsystems.co/pascals-to-pounds-per-square-inch.html): Convert pascals to pounds per square inch. Free, in your browser, nothing saved.
+- [Passphrase Generator](https://ajbsystems.co/passphrase-generator.html): Four random words. Strong and sayable. Free, in your browser, nothing saved.
 - [Password - Strong Passwords, Made Locally](https://ajbsystems.co/password.html): Random passwords from your device's own crypto. Nothing leaves the page. Free, no account.
 - [Password Entropy](https://ajbsystems.co/password-entropy.html): Find the entropy of a random password from its length and the size of the character set. Free, in your browser, nothing saved.
 - [PCR Copies](https://ajbsystems.co/pcr-copies.html): Find the copies after a number of PCR cycles from the starting copies, assuming perfect doubling. Free, in your browser, nothing saved.
 - [Percent Error](https://ajbsystems.co/percenterror.html): Percent error between a measured and an accepted value. Free, in your browser, nothing saved.
+- [Percent Guess](https://ajbsystems.co/percent-guess.html): What share of the bar is bright? Free, in your browser, nothing saved.
 - [Percent Yield](https://ajbsystems.co/percent-yield.html): Find the percent yield of a reaction from the actual and the theoretical yield. Free, in your browser, nothing saved.
 - [Percent — Every percentage, answered plainly — Adam Blutrich](https://ajbsystems.co/percent.html): Three percentage questions in one place: X% of Y, X as a percent of Y, and percent change between two numbers. Free, in your browser. By Adam Blutrich.
 - [Percentage Difference](https://ajbsystems.co/percentage-difference.html): Find the percentage difference between two values, using their average as the base. Free, in your browser, nothing saved.
@@ -657,6 +691,7 @@ Categories are grouped automatically by keyword.
 - [Priming Sugar](https://ajbsystems.co/priming-sugar.html): Estimate the table sugar needed to carbonate a batch from the volume in litres and the volumes of CO2 wanted. Free, in your browser, nothing saved.
 - [Projectile Flight Time](https://ajbsystems.co/projectile-flight-time.html): Find how long a projectile stays in the air from its launch speed and angle on level ground. Free, in your browser, nothing saved.
 - [Projectile Maximum Height](https://ajbsystems.co/projectile-max-height.html): Find the highest point of a projectile from its launch speed and launch angle. Free, in your browser, nothing saved.
+- [PX to REM](https://ajbsystems.co/px-to-rem.html): Pixels to rem units and back. Free, in your browser, nothing saved.
 - [Quick Digit Span](https://ajbsystems.co/quick-digit-span.html): Memory game: Numbers vanish fast. Free, in your browser, nothing saved.
 - [Quick Guess 20](https://ajbsystems.co/quick-guess-20.html): Number game: A small range, a few guesses. Free, in your browser, nothing saved.
 - [R-Value to U-Factor](https://ajbsystems.co/r-value-to-u-factor.html): Convert an insulation R-value to a U-factor, and back, in US units. Free, in your browser, nothing saved.
@@ -691,6 +726,7 @@ Categories are grouped automatically by keyword.
 - [Shadow Length](https://ajbsystems.co/shadow-length.html): Find the length of a shadow from the object height and the sun altitude angle. Free, in your browser, nothing saved.
 - [Sharpe Ratio](https://ajbsystems.co/sharpe-ratio.html): Find the Sharpe ratio from portfolio return, risk free rate and the standard deviation of returns. Free, in your browser, nothing saved.
 - [Shelf Spacing Calculator](https://ajbsystems.co/shelf-spacing.html): Find the equal gap between shelves from the total height, shelf thickness and number of shelves. Free, in your browser, nothing saved.
+- [Shoe Size Converter](https://ajbsystems.co/shoe-size.html): US, UK, EU and centimetres. Free, in your browser, nothing saved.
 - [Shooting Percentage](https://ajbsystems.co/field-goal-percentage.html): Find a shooting percentage from shots made and shots attempted. Free, in your browser, nothing saved.
 - [Significant Figures](https://ajbsystems.co/sigfigs.html): Round a number to a chosen count of significant figures. Free, in your browser, nothing saved.
 - [Skin Depth](https://ajbsystems.co/skin-depth.html): Find the skin depth of a conductor from the frequency in hertz and the resistivity in units of 1e-8 ohm metres (copper is 1.68). Free, in your browser, nothing saved.
@@ -796,6 +832,7 @@ Categories are grouped automatically by keyword.
 - [Triangle Type](https://ajbsystems.co/triangletype.html): Classify a triangle by sides and angles. Free, in your browser, nothing saved.
 - [Triangular Number Index](https://ajbsystems.co/triangular-number-index.html): Find the position of a number in the triangular numbers. A whole result means it is one. Free, in your browser, nothing saved.
 - [Triangular Prism Volume](https://ajbsystems.co/volume-of-a-triangular-prism.html): Find the volume of a triangular prism from the triangle base and height and the prism length. Free, in your browser, nothing saved.
+- [True or False Maths](https://ajbsystems.co/true-false-maths.html): Equations fly at you. Call them right or wrong. Free, in your browser, nothing saved.
 - [True Shooting Percentage](https://ajbsystems.co/true-shooting-percentage.html): Find true shooting percentage from points, field goal attempts and free throw attempts. Free, in your browser, nothing saved.
 - [URLEncode - URL Encoder, Decoder and Parser](https://ajbsystems.co/urlencode.html): Encode text for URLs, decode percent-escapes, and split a URL into its parts and query params. Free, no account.
 - [US cups to Imperial Gallons](https://ajbsystems.co/us-cups-to-imperial-gallons.html): Convert US cups to imperial gallons. Free, in your browser, nothing saved.
@@ -868,6 +905,7 @@ Categories are grouped automatically by keyword.
 - [US tons to Ounces](https://ajbsystems.co/us-tons-to-ounces.html): Convert US tons to ounces. Free, in your browser, nothing saved.
 - [US tons to Pounds](https://ajbsystems.co/us-tons-to-pounds.html): Convert US tons to pounds. Free, in your browser, nothing saved.
 - [US tons to Stone](https://ajbsystems.co/us-tons-to-stone.html): Convert US tons to stone. Free, in your browser, nothing saved.
+- [UUID Generator](https://ajbsystems.co/uuid-generator.html): Random v4 IDs, one tap each. Free, in your browser, nothing saved.
 - [Viral Coefficient](https://ajbsystems.co/viral-coefficient.html): Find the viral coefficient from the invites each user sends and the percent of invites that convert. Free, in your browser, nothing saved.
 - [Volume of a Capsule](https://ajbsystems.co/volume-of-a-capsule.html): Find the volume of a capsule from its radius and cylinder length. Free, in your browser, nothing saved.
 - [Volume of a Cone](https://ajbsystems.co/volume-of-a-cone.html): Find the volume and slant height of a cone from its radius and height. Free, in your browser, nothing saved.
@@ -890,6 +928,7 @@ Categories are grouped automatically by keyword.
 - [Watt Hours to Kilowatt Hours](https://ajbsystems.co/watt-hours-to-kilowatt-hours.html): Convert watt hours to kilowatt hours. Free, in your browser, nothing saved.
 - [Watts to Kilowatts](https://ajbsystems.co/watts-to-kilowatts.html): Convert watts to kilowatts. Free, in your browser, nothing saved.
 - [Watts to Mechanical Horsepower](https://ajbsystems.co/watts-to-mechanical-horsepower.html): Convert watts to mechanical horsepower. Free, in your browser, nothing saved.
+- [Week Number](https://ajbsystems.co/week-number.html): ISO week and day of the year. Free, in your browser, nothing saved.
 - [Weeks to Days](https://ajbsystems.co/weeks-to-days.html): Convert weeks to days. Free, in your browser, nothing saved.
 - [Weeks to Hours](https://ajbsystems.co/weeks-to-hours.html): Convert weeks to hours. Free, in your browser, nothing saved.
 - [Weeks to Milliseconds](https://ajbsystems.co/weeks-to-milliseconds.html): Convert weeks to milliseconds. Free, in your browser, nothing saved.
@@ -900,6 +939,7 @@ Categories are grouped automatically by keyword.
 - [Wire Resistance](https://ajbsystems.co/wire-resistance.html): Find the resistance of a wire from its length in metres, cross section in square millimetres and resistivity (copper is 1.68 in units of 1e-8 ohm metres). Free, in your browser, nothing saved.
 - [Word Wrap Text](https://ajbsystems.co/word-wrap-text.html): Wrap a long line of text at a set number of characters without cutting words in half. Free, in your browser, nothing saved.
 - [Work Done by a Force](https://ajbsystems.co/work-done.html): Find the work done by a force from the force, the distance and the angle between them in degrees. Free, in your browser, nothing saved.
+- [Yahtzee Mini](https://ajbsystems.co/yahtzee-mini.html): Five dice, three rolls, six boxes. Free, in your browser, nothing saved.
 - [Yards to Centimetres](https://ajbsystems.co/yards-to-centimetres.html): Convert yards to centimetres. Free, in your browser, nothing saved.
 - [Yards to Inches](https://ajbsystems.co/yards-to-inches.html): Convert yards to inches. Free, in your browser, nothing saved.
 - [Yards to Kilometres](https://ajbsystems.co/yards-to-kilometres.html): Convert yards to kilometres. Free, in your browser, nothing saved.
@@ -908,12 +948,13 @@ Categories are grouped automatically by keyword.
 - [Yards to Millimetres](https://ajbsystems.co/yards-to-millimetres.html): Convert yards to millimetres. Free, in your browser, nothing saved.
 - [Yards to Nautical Miles](https://ajbsystems.co/yards-to-nautical-miles.html): Convert yards to nautical miles. Free, in your browser, nothing saved.
 - [Year Progress](https://ajbsystems.co/yearprogress.html): The day of the year and percent of the year gone. Free, in your browser, nothing saved.
+- [Yes No Maybe](https://ajbsystems.co/yes-no-maybe.html): The three-way coin for real decisions. Free, in your browser, nothing saved.
 
 </details>
 
 ## Money and business
 
-<details><summary>Show all 240 tools</summary>
+<details><summary>Show all 256 tools</summary>
 
 - [Absolute Magnitude](https://ajbsystems.co/absolute-magnitude.html): Find absolute magnitude from the apparent magnitude and the distance in parsecs. Free, in your browser, nothing saved.
 - [Acres to Square Feet](https://ajbsystems.co/acres-to-square-feet.html): Convert acres to square feet. Free, in your browser, nothing saved.
@@ -945,11 +986,13 @@ Categories are grouped automatically by keyword.
 - [CAPM Expected Return](https://ajbsystems.co/capm-expected-return.html): Find the expected return of an investment from the risk free rate, beta and the market return. Free, in your browser, nothing saved.
 - [Car Cost Per Month](https://ajbsystems.co/carowner.html): True monthly cost of a car with depreciation and running costs. Free, in your browser, nothing saved.
 - [Card - What to Write, When Words Are Hard](https://ajbsystems.co/card.html): Pick the occasion and the tone. Get a message you can make your own. Free, no account.
+- [Card Number Checker](https://ajbsystems.co/luhn-check.html): Luhn-valid or not, instantly. Free, in your browser, nothing saved.
 - [Card Payoff Time](https://ajbsystems.co/cardpayoff.html): Months and interest to clear a card at a fixed payment. Free, in your browser, nothing saved.
 - [Carpet Square Yards](https://ajbsystems.co/carpet-square-yards.html): Find the carpet you need in square yards from the room length and width in feet and a waste allowance. Free, in your browser, nothing saved.
 - [Cash Conversion Cycle](https://ajbsystems.co/cash-conversion-cycle.html): Find the cash conversion cycle from days inventory, days sales outstanding and days payables outstanding. Free, in your browser, nothing saved.
 - [Cashback Card Check](https://ajbsystems.co/cashback.html): Net yearly value of a cashback card after its fee. Free, in your browser, nothing saved.
 - [Centimetres to Feet](https://ajbsystems.co/centimetres-to-feet.html): Convert centimetres to feet. Free, in your browser, nothing saved.
+- [Centipede](https://ajbsystems.co/centipede.html): Shrooms, segments, one ship. Free, in your browser, nothing saved.
 - [Coffee - The Right Ratio](https://ajbsystems.co/coffee.html): Beans to water by method, dialed to your strength. Free, no account, nothing saved.
 - [Coffee Extraction Yield](https://ajbsystems.co/coffee-extraction-yield.html): Find the extraction yield of a brew from the TDS percent, the beverage weight and the coffee dose. Free, in your browser, nothing saved.
 - [Commission Pay](https://ajbsystems.co/commission.html): Total pay from a base amount and a commission rate. Free, in your browser, nothing saved.
@@ -968,6 +1011,7 @@ Categories are grouped automatically by keyword.
 - [Daily Interest](https://ajbsystems.co/dailyinterest.html): Interest per day, month and year on a balance. Free, in your browser, nothing saved.
 - [Days Inventory Outstanding](https://ajbsystems.co/days-inventory-outstanding.html): Find days inventory outstanding from average inventory and the cost of goods sold for the year. Free, in your browser, nothing saved.
 - [Debt Service Coverage Ratio](https://ajbsystems.co/debt-service-coverage.html): Find the debt service coverage ratio from yearly net operating income and yearly debt payments. Free, in your browser, nothing saved.
+- [Debt Snowball](https://ajbsystems.co/debt-snowball.html): Smallest first. Watch them fall. Free, in your browser, nothing saved.
 - [Debt to Equity Ratio](https://ajbsystems.co/debt-to-equity.html): Find the debt to equity ratio from total debt and total shareholder equity. Free, in your browser, nothing saved.
 - [Debt to Income Ratio](https://ajbsystems.co/back-end-dti.html): Find the debt to income ratio from total monthly debt payments and gross monthly income. Free, in your browser, nothing saved.
 - [Debt-to-Income](https://ajbsystems.co/debtratio.html): Debt-to-income ratio with a plain range label. Free, in your browser, nothing saved.
@@ -982,6 +1026,7 @@ Categories are grouped automatically by keyword.
 - [Effective Tax Rate](https://ajbsystems.co/effective-tax-rate.html): Find your effective tax rate from the tax paid and your income. Free, in your browser, nothing saved.
 - [Enterprise Value](https://ajbsystems.co/enterprise-value.html): Find enterprise value from market capitalisation, total debt and cash. Free, in your browser, nothing saved.
 - [Equity Multiplier](https://ajbsystems.co/equity-multiplier.html): Find the equity multiplier from total assets and shareholder equity. Free, in your browser, nothing saved.
+- [EV Charge Cost](https://ajbsystems.co/ev-charge-cost.html): What a charge really costs. Free, in your browser, nothing saved.
 - [EV Cost per 100 km](https://ajbsystems.co/ev-cost-per-100km.html): Find the electricity cost of 100 kilometres from the consumption in kWh per 100 km and the price per kWh. Free, in your browser, nothing saved.
 - [Exchange Fee](https://ajbsystems.co/exchangefee.html): Money received after a currency exchange fee. Free, in your browser, nothing saved.
 - [Extension Cord Voltage Drop](https://ajbsystems.co/extension-cord-voltage-drop.html): Find the voltage drop on a copper cord from the length, current, supply voltage and wire gauge (AWG 14, 12, 10 or 8). Free, in your browser, nothing saved.
@@ -1003,6 +1048,7 @@ Categories are grouped automatically by keyword.
 - [Fence Pickets](https://ajbsystems.co/fence-pickets.html): Find how many pickets a fence needs from its length in feet, the picket width in inches and the gap in inches. Free, in your browser, nothing saved.
 - [Final - Exam Grade Calculator](https://ajbsystems.co/final.html): Enter your current mark, the exam weight and the grade you want. final shows the exact exam mark you need. Free, no account, nothing saved.
 - [Financial Independence Number](https://ajbsystems.co/fire-number.html): Find the savings target for a yearly spending level and a withdrawal rate. A rule of thumb, not advice. Free, in your browser, nothing saved.
+- [Fish Catch](https://ajbsystems.co/fish-catch.html): Drop the hook. Deep fish pay more. Free, in your browser, nothing saved.
 - [Flash - Flashcards That Stay Yours](https://ajbsystems.co/flash.html): Type your cards, tap to flip, no account. Saved only on your device.
 - [Freelance Rate](https://ajbsystems.co/freelance.html): Hourly rate needed to reach a yearly income goal. Free, in your browser, nothing saved.
 - [GCD and LCM](https://ajbsystems.co/gcdlcm.html): Greatest common divisor and least common multiple of two numbers. Free, in your browser, nothing saved.
@@ -1011,6 +1057,7 @@ Categories are grouped automatically by keyword.
 - [Gross Profit Margin](https://ajbsystems.co/gross-profit-margin.html): Find the gross profit margin from revenue and the cost of goods sold. Free, in your browser, nothing saved.
 - [Gross Rent Multiplier](https://ajbsystems.co/gross-rent-multiplier.html): Find the gross rent multiplier from a property price and its yearly rent. Free, in your browser, nothing saved.
 - [Hectares to Square Feet](https://ajbsystems.co/hectares-to-square-feet.html): Convert hectares to square feet. Free, in your browser, nothing saved.
+- [Higher or Lower](https://ajbsystems.co/higher-lower-cards.html): Call the next card. Ride the streak. Free, in your browser, nothing saved.
 - [Holding Period Return](https://ajbsystems.co/holding-period-return.html): Find the total return of an investment from the buy price, the sell price and the income received. General information, not advice. Free, in your browser, nothing saved.
 - [Horsepower from Torque](https://ajbsystems.co/horsepower-from-torque.html): Find horsepower from torque in pound feet and engine speed in rpm. Free, in your browser, nothing saved.
 - [Hourly - What Your Time Earns](https://ajbsystems.co/hourly.html): Salary to hourly in one field, with your earnings ticking live. Free, no account, nothing saved.
@@ -1026,12 +1073,15 @@ Categories are grouped automatically by keyword.
 - [Inventory Turnover](https://ajbsystems.co/inventory-turnover.html): Find inventory turnover and days of stock from cost of goods sold and average inventory. Free, in your browser, nothing saved.
 - [Inverting Op Amp Gain](https://ajbsystems.co/inverting-op-amp-gain.html): Find the gain of an inverting op amp from the feedback and input resistors. Free, in your browser, nothing saved.
 - [Invoice — Bill it properly, in minutes — Adam Blutrich](https://ajbsystems.co/invoice.html): Clean invoices with line items, quantities, rates and tax, ready to print or save as PDF. Free, no account. By Adam Blutrich.
+- [JWT Decoder](https://ajbsystems.co/jwt-decoder.html): Read a token's header and payload. Free, in your browser, nothing saved.
 - [Kelly Fraction](https://ajbsystems.co/kelly-fraction.html): Find the Kelly fraction from the win chance and the payoff ratio. General information, not advice. Free, in your browser, nothing saved.
 - [Kilometres Per Hour to Feet Per Second](https://ajbsystems.co/kilometres-per-hour-to-feet-per-second.html): Convert kilometres per hour to feet per second. Free, in your browser, nothing saved.
 - [Kilometres to Feet](https://ajbsystems.co/kilometres-to-feet.html): Convert kilometres to feet. Free, in your browser, nothing saved.
 - [Knots to Feet Per Second](https://ajbsystems.co/knots-to-feet-per-second.html): Convert knots to feet per second. Free, in your browser, nothing saved.
+- [Lease Cost](https://ajbsystems.co/lease-cost.html): The whole lease, added up. Free, in your browser, nothing saved.
 - [LED Resistor Calculator](https://ajbsystems.co/led-resistor.html): Find the series resistor for an LED from the supply voltage, LED forward voltage and LED current. Free, in your browser, nothing saved.
 - [LED Strip Power](https://ajbsystems.co/led-strip-power.html): Find the power of an LED strip from its length in metres and its watts per metre, plus the current at the supply voltage. Free, in your browser, nothing saved.
+- [Lemonade Stand](https://ajbsystems.co/lemonade-stand.html): Fourteen days of supply, price and weather. Free, in your browser, nothing saved.
 - [Loan Balance After N Payments](https://ajbsystems.co/loan-balance-after-payments.html): Find the balance left on a fixed loan after a number of monthly payments, from the loan, yearly rate, term in months and payments made. Free, in your browser, nothing saved.
 - [Loan Payoff Time](https://ajbsystems.co/loan-payoff-time.html): Find how many months it takes to pay off a balance from the balance, yearly rate and monthly payment. Free, in your browser, nothing saved.
 - [Loan to Value Ratio](https://ajbsystems.co/loan-to-value.html): Find the loan to value ratio from a loan amount and the property value. Free, in your browser, nothing saved.
@@ -1059,6 +1109,7 @@ Categories are grouped automatically by keyword.
 - [Net Profit Margin](https://ajbsystems.co/net-profit-margin.html): Find net profit margin from net profit and revenue. Free, in your browser, nothing saved.
 - [Non Inverting Op Amp Gain](https://ajbsystems.co/noninverting-op-amp-gain.html): Find the gain of a non inverting op amp from the feedback resistor and the resistor to ground. Free, in your browser, nothing saved.
 - [Odd Angle Out 3x3](https://ajbsystems.co/odd-angle-out-3x3.html): Visual game: Find the bar tilted differently. Free, in your browser, nothing saved.
+- [Odd Letter Search](https://ajbsystems.co/odd-letter-search.html): One letter is different. Find it fast. Free, in your browser, nothing saved.
 - [Odd Shade Out 3x3](https://ajbsystems.co/odd-shade-out-3x3.html): Visual game: Pick the tile with a different shade. Free, in your browser, nothing saved.
 - [Odd Size Out 3x3](https://ajbsystems.co/odd-size-out-3x3.html): Visual game: Find the dot that is a different size. Free, in your browser, nothing saved.
 - [Original Price](https://ajbsystems.co/origprice.html): Find the price before a discount from the sale price. Free, in your browser, nothing saved.
@@ -1089,6 +1140,7 @@ Categories are grouped automatically by keyword.
 - [Raise Calculator](https://ajbsystems.co/raise.html): See your new salary and pay per period after a raise. Free, in your browser, nothing saved.
 - [Real Interest Rate](https://ajbsystems.co/real-interest-rate.html): Find the real interest rate from a nominal rate and an inflation rate using the Fisher equation. Free, in your browser, nothing saved.
 - [Regular Savings Future Value](https://ajbsystems.co/annuity-future-value.html): Find the future value of equal deposits made at the end of each period, at a fixed rate per period. Free, in your browser, nothing saved.
+- [Rent Affordability](https://ajbsystems.co/rent-afford.html): The 30 percent rule, applied. Free, in your browser, nothing saved.
 - [Rent Budget](https://ajbsystems.co/rent-affordability.html): Find a rent budget from monthly income and the share of income you want to spend on rent. Free, in your browser, nothing saved.
 - [Rent Split](https://ajbsystems.co/rentsplit.html): Split the rent by how big each room is. Free, in your browser, nothing saved.
 - [Rental Yield](https://ajbsystems.co/rentalyield.html): Gross and net rental yield from price, rent and costs. Free, in your browser, nothing saved.
@@ -1096,6 +1148,7 @@ Categories are grouped automatically by keyword.
 - [Resistor Power](https://ajbsystems.co/resistor-power-dissipation.html): Find the power a resistor dissipates from the current in milliamps and the resistance in ohms. Free, in your browser, nothing saved.
 - [Resting Calories from Lean Mass](https://ajbsystems.co/katch-mcardle-bmr.html): Estimate resting calories from lean body mass in kilograms. An estimate, not medical advice. Free, in your browser, nothing saved.
 - [Retirement Number](https://ajbsystems.co/retire.html): Savings needed to draw a monthly income at a set rate. Free, in your browser, nothing saved.
+- [Riddle Me](https://ajbsystems.co/riddle-me.html): Eight riddles. Hints cost a point. Free, in your browser, nothing saved.
 - [Risk Reward Ratio](https://ajbsystems.co/risk-reward-ratio.html): Find the risk reward ratio from the entry, the stop and the target price. Free, in your browser, nothing saved.
 - [ROI and Growth Rate](https://ajbsystems.co/roi.html): Return on investment and the yearly growth rate behind it. Free, in your browser, nothing saved.
 - [Room Volume Calculator](https://ajbsystems.co/room-volume.html): Find the volume of a room in cubic feet, cubic metres and litres from its length, width and height in feet. Free, in your browser, nothing saved.
@@ -1105,6 +1158,7 @@ Categories are grouped automatically by keyword.
 - [Sales Tax](https://ajbsystems.co/salestax.html): Add sales tax to a price or find the price before tax. Free, in your browser, nothing saved.
 - [Savings - Watch the Jar Fill](https://ajbsystems.co/savings.html): Pick a goal, log what you put away, watch it fill. Stays on your device. Free, no account.
 - [Savings Rate](https://ajbsystems.co/savingsrate.html): Savings rate from income and spending. Free, in your browser, nothing saved.
+- [Screen Time Cost](https://ajbsystems.co/screen-time-cost.html): Your apps, in days per year. Free, in your browser, nothing saved.
 - [Secret Santa Draw](https://ajbsystems.co/santa.html): Draw gift-giving pairs with nobody drawing themselves. Free, in your browser, nothing saved.
 - [Shingle Bundles](https://ajbsystems.co/roofing-shingle-bundles.html): Find how many shingle bundles a roof needs from the roof area in square feet and a waste allowance, at 3 bundles per 100 square feet. Free, in your browser, nothing saved.
 - [Shipping Weight](https://ajbsystems.co/dimweight.html): Dimensional weight and billable weight of a parcel. Free, in your browser, nothing saved.
@@ -1112,6 +1166,7 @@ Categories are grouped automatically by keyword.
 - [Simple Interest](https://ajbsystems.co/simpleinterest.html): Simple interest and total owed on an amount over time. Free, in your browser, nothing saved.
 - [Sinking Fund Payment](https://ajbsystems.co/sinking-fund-payment.html): Find the yearly payment needed to reach a target amount, from the target, the yearly rate and the number of years. Free, in your browser, nothing saved.
 - [Sleep Debt](https://ajbsystems.co/sleepdebt.html): Sleep debt or surplus over a run of nights. Free, in your browser, nothing saved.
+- [Smoking Cost](https://ajbsystems.co/smoking-cost.html): What the habit really costs. Free, in your browser, nothing saved.
 - [Solenoid Magnetic Field](https://ajbsystems.co/solenoid-field.html): Find the magnetic field inside a long solenoid from the turns, length and current. Free, in your browser, nothing saved.
 - [Sourdough Feed Amounts](https://ajbsystems.co/sourdough-feed.html): Find the flour and water to feed a starter at a 1 to a to b ratio from the starter weight. Free, in your browser, nothing saved.
 - [Split — The bill, settled fairly — Adam Blutrich](https://ajbsystems.co/split.html): Split a bill equally or itemized, with tax and tip handled fairly, rounding that adds up, and a summary you can paste. By Adam Blutrich.
@@ -1148,8 +1203,10 @@ Categories are grouped automatically by keyword.
 - [Units for a Profit Target](https://ajbsystems.co/target-profit-units.html): Find how many units you must sell to reach a profit target from fixed costs, price, variable cost and the target. Free, in your browser, nothing saved.
 - [Utilisation Rate](https://ajbsystems.co/utilisation-rate.html): Find the utilisation rate from the billable hours and the available hours. Free, in your browser, nothing saved.
 - [Utility Share](https://ajbsystems.co/utilityshare.html): Split a shared bill by the days each person was there. Free, in your browser, nothing saved.
+- [War](https://ajbsystems.co/war-card.html): High card takes the pile. Free, in your browser, nothing saved.
 - [Water Bill](https://ajbsystems.co/waterbill.html): Water bill from usage, a rate and a fixed charge. Free, in your browser, nothing saved.
 - [Watts to Amps Calculator](https://ajbsystems.co/watts-to-amps.html): Convert watts to amps from the power and the voltage (direct current or a power factor of 1). Free, in your browser, nothing saved.
+- [Wedding Budget](https://ajbsystems.co/wedding-budget.html): One number, every category. Free, in your browser, nothing saved.
 - [Weighted Average Cost of Capital](https://ajbsystems.co/wacc.html): Find the weighted average cost of capital from equity value, debt value, cost of equity, cost of debt and tax rate. Free, in your browser, nothing saved.
 - [Wire Voltage Drop](https://ajbsystems.co/wire-voltage-drop.html): Find the voltage drop of a copper wire from the current, one way length in metres and the cross section in square millimetres. Free, in your browser, nothing saved.
 - [Word Game Score](https://ajbsystems.co/word-game-score.html): Add up the standard tile values of a word in the classic English letter-tile word game, with an optional double or triple word multiplier. Free, in your browser, nothing saved.
@@ -1160,7 +1217,7 @@ Categories are grouped automatically by keyword.
 
 ## Health and fitness
 
-<details><summary>Show all 115 tools</summary>
+<details><summary>Show all 121 tools</summary>
 
 - [3D Print Filament Length](https://ajbsystems.co/filament-length-3d-print.html): Find the length of filament from its weight, diameter and density. Free, in your browser, nothing saved.
 - [Amdahl Speedup](https://ajbsystems.co/amdahl-speedup.html): Find the speedup from adding processors from the share of the work that runs in parallel. Free, in your browser, nothing saved.
@@ -1185,6 +1242,8 @@ Categories are grouped automatically by keyword.
 - [Calories to Kilowatt Hours](https://ajbsystems.co/calories-to-kilowatt-hours.html): Convert calories to kilowatt hours. Free, in your browser, nothing saved.
 - [Calories to Watt Hours](https://ajbsystems.co/calories-to-watt-hours.html): Convert calories to watt hours. Free, in your browser, nothing saved.
 - [Cash Runway](https://ajbsystems.co/cash-runway.html): Find how many months your cash lasts from the cash balance and the monthly burn. Free, in your browser, nothing saved.
+- [Category Sprint](https://ajbsystems.co/category-sprint.html): Name things in the category before time runs out. Free, in your browser, nothing saved.
+- [Chess Clock Duo](https://ajbsystems.co/slow-chess-clock.html): Two clocks. Pass the turn before yours runs out. Free, in your browser, nothing saved.
 - [Collatz Steps](https://ajbsystems.co/collatz.html): Steps for a number to reach 1 by halving evens and tripling odds plus 1. Free, in your browser, nothing saved.
 - [Collatz Steps](https://ajbsystems.co/collatz-steps.html): Count the steps for a number to reach 1 under the Collatz rule, and the highest value on the way. Free, in your browser, nothing saved.
 - [Cooper Test VO2 Max](https://ajbsystems.co/cooper-test-vo2max.html): Estimate VO2 max from the distance covered in a 12 minute run, in metres, using the Cooper formula. Free, in your browser, nothing saved.
@@ -1206,8 +1265,10 @@ Categories are grouped automatically by keyword.
 - [Heart Rate Training Zone](https://ajbsystems.co/karvonen-zone.html): Find a target heart rate with the Karvonen method from max, resting rate and the intensity percent. Free, in your browser, nothing saved.
 - [Heart Rate Zones](https://ajbsystems.co/heartzones.html): Five heart rate zones from an age-based maximum. Free, in your browser, nothing saved.
 - [Heat Energy Calculator](https://ajbsystems.co/specific-heat-energy.html): Find the heat energy needed to change the temperature of a mass, from the mass in kilograms, the specific heat in J/kg/K (water is 4186) and the temperature change. Free, in your browser, nothing saved.
+- [Ideal Weight](https://ajbsystems.co/ideal-weight.html): The classic medical formulas, side by side. Free, in your browser, nothing saved.
 - [Indent Lines](https://ajbsystems.co/indent-lines.html): Add the same number of spaces to the start of every line, or take them away. Free, in your browser, nothing saved.
 - [Jetlag - Land Ahead of It](https://ajbsystems.co/jetlag.html): A day-by-day sleep shift plan for your flight. Free, no account.
+- [Jetpack Run](https://ajbsystems.co/jetpack-run.html): Burst over the zappers. Free, in your browser, nothing saved.
 - [Joules to Calories](https://ajbsystems.co/joules-to-calories.html): Convert joules to calories. Free, in your browser, nothing saved.
 - [Joules to Kilocalories](https://ajbsystems.co/joules-to-kilocalories.html): Convert joules to kilocalories. Free, in your browser, nothing saved.
 - [JSON Formatter](https://ajbsystems.co/json-formatter.html): Check that JSON is valid and print it with clean two space indents. Free, in your browser, nothing saved.
@@ -1251,6 +1312,7 @@ Categories are grouped automatically by keyword.
 - [Serial Dilution](https://ajbsystems.co/serial-dilution-final.html): Find the concentration after a series of equal dilutions from the start concentration, the dilution factor and the steps. Free, in your browser, nothing saved.
 - [Sleep Cycles](https://ajbsystems.co/sleepcycle.html): Bedtimes for a wake time using 90-minute sleep cycles. Free, in your browser, nothing saved.
 - [Slow Echo 4x4](https://ajbsystems.co/slow-echo-4x4.html): Memory game: Slow flashes, long runs. Free, in your browser, nothing saved.
+- [Space Defender](https://ajbsystems.co/space-defender.html): Hold the line against the descending wave. Free, in your browser, nothing saved.
 - [Spaced Repetition Planner](https://ajbsystems.co/spaced-repetition-planner.html): Pick the day you learned something and get six review dates at days 1, 3, 7, 14, 30 and 60. Free, in your browser, nothing saved.
 - [Stair Angle](https://ajbsystems.co/stair-rise-run-angle.html): Find the stair angle from the rise and the run of one step in inches. Free, in your browser, nothing saved.
 - [Stair Steps](https://ajbsystems.co/stairs.html): Number of steps and riser height for a total rise. Free, in your browser, nothing saved.
@@ -1277,21 +1339,28 @@ Categories are grouped automatically by keyword.
 - [Weighted Average](https://ajbsystems.co/weightedavg.html): Weighted average of values with their weights. Free, in your browser, nothing saved.
 - [Weighted Mean of Three](https://ajbsystems.co/weighted-mean-three.html): Find the weighted mean of three values from the values and their weights. Free, in your browser, nothing saved.
 - [Whitespace Cleaner](https://ajbsystems.co/whitespace-cleaner.html): Remove extra spaces, tabs and blank lines from pasted text. Free, in your browser, nothing saved.
+- [Workout Generator](https://ajbsystems.co/workout-generator.html): A fresh circuit every tap. Free, in your browser, nothing saved.
 
 </details>
 
 ## Time and dates
 
-<details><summary>Show all 69 tools</summary>
+<details><summary>Show all 94 tools</summary>
 
+- [20-20-20 Timer](https://ajbsystems.co/eye-rest-timer.html): Every 20 minutes, look far for 20. Free, in your browser, nothing saved.
 - [555 Timer Frequency](https://ajbsystems.co/timer-555-astable.html): Find the output frequency of a 555 timer in astable mode from R1 and R2 in kilohms and C in microfarads. Free, in your browser, nothing saved.
 - [555 Timer Pulse Length](https://ajbsystems.co/timer-555-monostable.html): Find the pulse length of a 555 timer in monostable mode from R in kilohms and C in microfarads. Free, in your browser, nothing saved.
 - [Age on Mars](https://ajbsystems.co/age-on-mars.html): Find how old someone would be in Mars years from their age in Earth years. Free, in your browser, nothing saved.
 - [Age — Exact age calculator — Adam Blutrich](https://ajbsystems.co/age.html): Your exact age in years, months and days, plus weeks, days, your weekday of birth and next birthday. Free, private, instant. By Adam Blutrich.
 - [AJB Cookie and Storage Notice](https://ajbsystems.co/storage.html): AJB Cookie and Storage Notice for AJB websites and digital products.
 - [Bandwidth Delay Product](https://ajbsystems.co/bandwidth-delay-product.html): Find how much data is in flight on a link from its bandwidth in megabits per second and round trip time in milliseconds. Free, in your browser, nothing saved.
+- [Barbell Plates](https://ajbsystems.co/barbell-plates.html): Load the bar right, every time. Free, in your browser, nothing saved.
+- [Basketball Shots](https://ajbsystems.co/basketball-shots.html): Swipe the arc, beat the clock. Free, in your browser, nothing saved.
 - [Birthday Countdown](https://ajbsystems.co/birthdaycountdown.html): Days from a chosen date to the next birthday. Free, in your browser, nothing saved.
+- [Breathing Timer](https://ajbsystems.co/breathing-timer.html): In 4, hold 4, out 4. Box breathing. Free, in your browser, nothing saved.
+- [Business Days Counter](https://ajbsystems.co/business-days.html): Workdays between two dates. Free, in your browser, nothing saved.
 - [Capacitor Energy Calculator](https://ajbsystems.co/capacitor-energy.html): Find the energy stored in a capacitor from its capacitance in microfarads and the voltage. Free, in your browser, nothing saved.
+- [Cat Age](https://ajbsystems.co/cat-age.html): Your cat in human years. Free, in your browser, nothing saved.
 - [Cleanup - The 15-Minute Room Reset](https://ajbsystems.co/cleanup.html): Four timed zones, one reset room. The clock does the motivating. Free, no account.
 - [Clock Time Plus](https://ajbsystems.co/timeadd.html): The clock time after adding or subtracting minutes. Free, in your browser, nothing saved.
 - [Combinations](https://ajbsystems.co/combinatorics.html): Combinations and permutations of n items taken k at a time. Free, in your browser, nothing saved.
@@ -1301,6 +1370,7 @@ Categories are grouped automatically by keyword.
 - [Dog Age in Human Years](https://ajbsystems.co/dog-age-human-years.html): Estimate a dog age in human years from its age, using the formula 16 ln(age) + 31. An estimate for fun. Free, in your browser, nothing saved.
 - [Easy Digit Span](https://ajbsystems.co/easy-digit-span.html): Memory game: Two digits to start, plenty of time. Free, in your browser, nothing saved.
 - [Echo Delay Time](https://ajbsystems.co/delay-time-ms.html): Find the delay time in milliseconds for a quarter note at a given tempo. Free, in your browser, nothing saved.
+- [Egg Timer](https://ajbsystems.co/egg-timer.html): Soft, jammy or hard. Perfect eggs. Free, in your browser, nothing saved.
 - [EV Charge Time](https://ajbsystems.co/ev-charge-time.html): Find the hours to add energy to an electric car battery from the energy needed, charger power and charging efficiency. Free, in your browser, nothing saved.
 - [Exam Pacing](https://ajbsystems.co/examtime.html): Minutes per question with time kept for review. Free, in your browser, nothing saved.
 - [Fair - One Controller, Two Kids](https://ajbsystems.co/fair.html): Timed turns for one shared thing. Big clock, fair swap. Free, no account, nothing saved.
@@ -1310,13 +1380,19 @@ Categories are grouped automatically by keyword.
 - [Free Fall](https://ajbsystems.co/freefall.html): Fall time and final speed for a drop height, ignoring air. Free, in your browser, nothing saved.
 - [Golden Hour - Sunrise and Sunset Times](https://ajbsystems.co/goldenhour.html): Today's golden hour, sunrise and sunset times for your city, computed in your browser. Free, no account, nothing saved.
 - [Growth Rate Constant](https://ajbsystems.co/growth-rate-constant.html): Find the exponential growth rate constant from a start count, an end count and the elapsed time. Free, in your browser, nothing saved.
+- [Gym Rest Timer](https://ajbsystems.co/rest-timer.html): Between sets, on the clock. Free, in your browser, nothing saved.
 - [Half-Life Decay Calculator](https://ajbsystems.co/radioactive-decay.html): Find how much of a substance remains after some time, from its half-life. Free, in your browser, nothing saved.
+- [Hiking Time](https://ajbsystems.co/hiking-time.html): Naismith's rule for the trail. Free, in your browser, nothing saved.
 - [Hours Worked](https://ajbsystems.co/hoursbetween.html): Hours worked between a start and end time, with a break. Free, in your browser, nothing saved.
+- [Journal Prompt](https://ajbsystems.co/journal-prompt.html): One honest question at a time. Free, in your browser, nothing saved.
+- [KenKen Mini](https://ajbsystems.co/kenken-mini.html): Four cages, one target each. Free, in your browser, nothing saved.
 - [Leave-By Time](https://ajbsystems.co/airport.html): The time to leave home for a flight. Free, in your browser, nothing saved.
 - [Light Travel Time](https://ajbsystems.co/light-travel-time.html): Find how long light takes to cover a distance in kilometres. Prefilled for the Sun to Earth. Free, in your browser, nothing saved.
 - [Logistic Growth](https://ajbsystems.co/logistic-growth.html): Find a population after time t from the start, the carrying capacity and the growth rate. Free, in your browser, nothing saved.
 - [Map Scale Distance](https://ajbsystems.co/map-scale-distance.html): Find the real distance in kilometres from a distance on the map in centimetres and the map scale. Free, in your browser, nothing saved.
+- [Meeting Time Planner](https://ajbsystems.co/meeting-time-planner.html): Find the overlap across time zones. Free, in your browser, nothing saved.
 - [Mileage Claim](https://ajbsystems.co/mileage.html): Mileage reimbursement from distance and a rate per kilometre. Free, in your browser, nothing saved.
+- [Moon Phase](https://ajbsystems.co/moon-phase.html): Tonight's moon, from any date. Free, in your browser, nothing saved.
 - [Moonphase - Tonight's Moon](https://ajbsystems.co/moonphase.html): Tonight's moon, huge on a dark page, with the phase named and the next full moon counted down. Free, no account, nothing saved.
 - [Narrowing Zone](https://ajbsystems.co/narrowing-zone.html): Timing game: The zone gets thinner every round. Free, in your browser, nothing saved.
 - [Network Latency from Distance](https://ajbsystems.co/network-latency-distance.html): Find the best possible round trip time in milliseconds over fibre from the one way distance in kilometres. Free, in your browser, nothing saved.
@@ -1336,29 +1412,41 @@ Categories are grouped automatically by keyword.
 - [RL Time Constant](https://ajbsystems.co/rl-time-constant.html): Find the time constant of an RL circuit from the inductance in millihenries and the resistance in ohms. Free, in your browser, nothing saved.
 - [Rowing Watts from Split](https://ajbsystems.co/rowing-watts-from-split.html): Find the power from a 500 metre split time in seconds, using the Concept2 formula. Free, in your browser, nothing saved.
 - [Safety Stock](https://ajbsystems.co/safety-stock.html): Find the safety stock from the z score for your service level, the daily demand standard deviation and the lead time in days. Free, in your browser, nothing saved.
+- [Score Keeper](https://ajbsystems.co/score-keeper.html): Points for every player, one page. Free, in your browser, nothing saved.
 - [Shift Hours Calculator](https://ajbsystems.co/shift-hours-calculator.html): Add up hours worked from start and end times, one shift per line, with a break taken off each shift. Overnight shifts work. Free, in your browser, nothing saved.
+- [Ski Jump](https://ajbsystems.co/ski-jump.html): Time the takeoff, hold the landing. Free, in your browser, nothing saved.
 - [Slow Digit Span](https://ajbsystems.co/slow-digit-span.html): Memory game: Lots of time to look, harder to recall. Free, in your browser, nothing saved.
 - [Slow Drift Stop](https://ajbsystems.co/slow-drift-stop.html): Timing game: A slow marker and a thin zone. Free, in your browser, nothing saved.
+- [Speech Time](https://ajbsystems.co/speech-time.html): How long will that talk take? Free, in your browser, nothing saved.
 - [Speeding Marker Stop](https://ajbsystems.co/speeding-marker-stop.html): Timing game: Wide zone, very fast marker. Free, in your browser, nothing saved.
+- [Steak Time](https://ajbsystems.co/steak-time.html): Thickness plus doneness, pan times. Free, in your browser, nothing saved.
 - [Stop in the Zone](https://ajbsystems.co/stop-in-the-zone.html): Timing game: Stop the marker inside the bright zone. Free, in your browser, nothing saved.
 - [Stopwatch - Precise Stopwatch with Laps](https://ajbsystems.co/stopwatch.html): A clean stopwatch with lap times and keyboard control. Free, no account, nothing stored.
 - [Study - Focus Timer](https://ajbsystems.co/study.html): Focus blocks with breaks between. Pick your lengths and rounds, press start. Free, no account, settings saved on your device.
+- [Symmetry Judge](https://ajbsystems.co/symmetry-judge.html): Mirrored or not? Call it in time. Free, in your browser, nothing saved.
+- [Tabata Timer](https://ajbsystems.co/tabata-timer.html): Work, rest, repeat. Loud beeps. Free, in your browser, nothing saved.
 - [Tea - Steep It Right](https://ajbsystems.co/tea.html): Pick a tea, get the right time and temperature, and a quiet timer. Free, no account, nothing saved.
+- [Tea Timer](https://ajbsystems.co/tea-timer.html): Right heat, right steep, every cup. Free, in your browser, nothing saved.
 - [Thin Lens Image Distance](https://ajbsystems.co/thin-lens-image-distance.html): Find the image distance and magnification of a thin lens from its focal length and the object distance. Free, in your browser, nothing saved.
+- [Time Sheet](https://ajbsystems.co/time-sheet.html): Start, end, lunch. Hours owed. Free, in your browser, nothing saved.
+- [Turkey Time](https://ajbsystems.co/turkey-time.html): How long in the oven, unstuffed or stuffed. Free, in your browser, nothing saved.
 - [TV Viewing Distance](https://ajbsystems.co/tv-viewing-distance.html): Find a comfortable viewing distance range for a TV from its diagonal size, using 1.2 to 1.6 times the diagonal as a rule of thumb. Free, in your browser, nothing saved.
 - [Two Row Take Away](https://ajbsystems.co/two-row-take-away.html): Strategy game: Two rows, take from one at a time. Free, in your browser, nothing saved.
+- [User Agent Reader](https://ajbsystems.co/user-agent.html): What your browser says it is. Free, in your browser, nothing saved.
 - [Voltage - Plugs and Power, by Country](https://ajbsystems.co/voltage.html): Will your charger work there? Plug type, voltage, and whether you need an adapter. Free, no account.
 - [Voltage Divider Output](https://ajbsystems.co/voltage-divider-output.html): Find the output voltage of a divider from the input voltage and the two resistors. Free, in your browser, nothing saved.
 - [Weekday Finder](https://ajbsystems.co/weekday.html): Find which weekday any date falls on. Free, in your browser, nothing saved.
+- [Weekday Finder](https://ajbsystems.co/weekday-finder.html): What day was that date? Free, in your browser, nothing saved.
 - [Window - A Quiet Sky for Right Now](https://ajbsystems.co/window.html): A calm sky that matches your real time of day. Free, no account, nothing saved.
 - [Workday Counter](https://ajbsystems.co/workdays.html): Add workdays to a date or count weekdays between two dates. Free, in your browser, nothing saved.
+- [World Clock](https://ajbsystems.co/world-clock.html): Now, in ten cities at once. Free, in your browser, nothing saved.
 - [Zones - What Time Is It There](https://ajbsystems.co/zones.html): Clean live clocks for the places you care about. Free, no account, nothing saved.
 
 </details>
 
 ## Writing and text
 
-<details><summary>Show all 69 tools</summary>
+<details><summary>Show all 88 tools</summary>
 
 - [Acronym Maker](https://ajbsystems.co/acronym.html): Build an acronym from the first letter of every word. Free, in your browser, nothing saved.
 - [Acronym Maker](https://ajbsystems.co/acronym-maker.html): Turn a phrase into an acronym from the first letter of each word. Free, in your browser, nothing saved.
@@ -1367,11 +1455,15 @@ Categories are grouped automatically by keyword.
 - [Anagram Check](https://ajbsystems.co/anagram.html): Check whether two words or phrases are anagrams. Free, in your browser, nothing saved.
 - [Arrow Clash Hard](https://ajbsystems.co/arrow-clash-hard.html): Focus game: The word almost always lies. Free, in your browser, nothing saved.
 - [Backward Digit Sprint](https://ajbsystems.co/backward-digit-sprint.html): Memory game: Reverse recall under a short clock. Free, in your browser, nothing saved.
+- [Braille Translator](https://ajbsystems.co/braille-translator.html): Type words, read them in braille dots. Free, in your browser, nothing saved.
 - [Caesar Shift](https://ajbsystems.co/caesar.html): Encode or decode text with a Caesar letter shift. Free, in your browser, nothing saved.
 - [Cents Between Two Pitches](https://ajbsystems.co/cents-between-notes.html): Find the difference in cents between two frequencies. Free, in your browser, nothing saved.
 - [Cite - MLA and APA Citations](https://ajbsystems.co/cite.html): Paste a source, answer three fields, get a clean MLA or APA citation to copy. Free, no account, nothing saved.
+- [Code 39 Barcode](https://ajbsystems.co/barcode-generator.html): Type text, get a scannable barcode. Free, in your browser, nothing saved.
 - [Common Letter](https://ajbsystems.co/charfreq.html): Find the most frequent letter in a text. Free, in your browser, nothing saved.
+- [Connections Mini](https://ajbsystems.co/connections-mini.html): Sixteen words, four hidden groups. Free, in your browser, nothing saved.
 - [Count Occurrences](https://ajbsystems.co/count-occurrences.html): Count how many times a word or phrase appears in a text, with or without matching case. Free, in your browser, nothing saved.
+- [Crossword Mini](https://ajbsystems.co/crossword-mini.html): Five answers, one tiny grid. Free, in your browser, nothing saved.
 - [CSV - Paste a CSV, Get a Real Table](https://ajbsystems.co/csv.html): Turn comma-separated text into a sortable table with row counts. Free, no account, nothing uploaded.
 - [DateDiff - Days Between Two Dates](https://ajbsystems.co/datediff.html): Pick two dates, get the exact gap in days, weeks and months. Add or subtract days from any date. Free, no account.
 - [Diff - Compare Two Texts Line by Line](https://ajbsystems.co/diff.html): See exactly what changed between two versions. Added, removed, unchanged. Free, no account.
@@ -1382,9 +1474,11 @@ Categories are grouped automatically by keyword.
 - [Follow the Word](https://ajbsystems.co/follow-the-word.html): Focus game: Tap what the word says, ignore the arrow. Free, in your browser, nothing saved.
 - [Format - JSON Formatter and Validator](https://ajbsystems.co/format.html): Paste JSON, get it pretty-printed, minified or told exactly where it breaks. Free, no account.
 - [Free Cash Flow Yield](https://ajbsystems.co/free-cash-flow-yield.html): Find the free cash flow yield from the free cash flow and the market value. General information, not advice. Free, in your browser, nothing saved.
+- [Guess the Word](https://ajbsystems.co/guess-the-word.html): Six wrong letters and it is over. Free, in your browser, nothing saved.
 - [Hashtag and Mention Extractor](https://ajbsystems.co/hashtag-and-mention-extractor.html): List every hashtag and @mention in a block of text, each one once. Free, in your browser, nothing saved.
 - [Historyline - Build a Timeline You Can Print](https://ajbsystems.co/historyline.html): Add dated events and watch them line up. For essays, study and projects. Free, no account.
 - [HTML Escape Text](https://ajbsystems.co/html-escape-text.html): Replace the characters & < > " and ' with their HTML codes so they show as text on a web page. Free, in your browser, nothing saved.
+- [HTTP Status Codes](https://ajbsystems.co/http-status-codes.html): Every code, in plain words. Free, in your browser, nothing saved.
 - [Isogram Checker](https://ajbsystems.co/isogram-checker.html): Check whether a word has no repeating letters. Free, in your browser, nothing saved.
 - [Letter Frequency Counter](https://ajbsystems.co/letter-frequency-counter.html): Count how often each letter appears in a text and see the five most common. Free, in your browser, nothing saved.
 - [Lines to Comma List](https://ajbsystems.co/lines-to-comma-list.html): Join lines of text into a single comma separated list, or the other way round. Free, in your browser, nothing saved.
@@ -1414,27 +1508,40 @@ Categories are grouped automatically by keyword.
 - [Reverse Line Order](https://ajbsystems.co/reverse-line-order.html): Flip a list so the last line comes first. Free, in your browser, nothing saved.
 - [Reverse Text](https://ajbsystems.co/reversetext.html): Reverse the letters or the word order of a text. Free, in your browser, nothing saved.
 - [Reverse Word Order](https://ajbsystems.co/reverse-word-order.html): Flip the order of the words in a sentence, or the order of the lines in a list. Free, in your browser, nothing saved.
+- [Shade Sort](https://ajbsystems.co/colour-shade-sort.html): Arrange eight greys from dark to light. Free, in your browser, nothing saved.
 - [Short Word Typing Test](https://ajbsystems.co/short-word-typing-test.html): Typing game: Words of 3 to 4 letters, 30 seconds. Free, in your browser, nothing saved.
 - [SMS Segment Counter](https://ajbsystems.co/sms-segment-counter.html): Count how many SMS segments a message needs: 160 characters for one, 153 each for longer ones. Emoji and symbols outside the basic set switch to 70 and 67. Free, in your browser, nothing saved.
 - [Sort Letters in a Word](https://ajbsystems.co/sort-letters-in-word.html): Sort the letters of a word or phrase from A to Z. Useful for anagram checks. Free, in your browser, nothing saved.
 - [Sort Lines](https://ajbsystems.co/sortlines.html): Sort lines alphabetically, numerically or remove duplicates. Free, in your browser, nothing saved.
 - [Sort Words Alphabetically](https://ajbsystems.co/sort-words-alphabetically.html): Sort the words in a sentence from A to Z or Z to A, ignoring case. Free, in your browser, nothing saved.
+- [Spot the Difference](https://ajbsystems.co/spot-the-difference.html): Two emoji grids. One cell changed. Free, in your browser, nothing saved.
+- [Stroop Colour Test](https://ajbsystems.co/stroop-colour-test.html): Name the INK, not the word. Free, in your browser, nothing saved.
 - [Text Box Maker](https://ajbsystems.co/text-box-maker.html): Put lines of text inside a plain text box, handy for README files and code comments. Free, in your browser, nothing saved.
 - [Text Counter](https://ajbsystems.co/wordcount.html): Count words, characters and sentences in any text. Free, in your browser, nothing saved.
+- [Text Reverser](https://ajbsystems.co/text-reverser.html): Flip text backwards three ways. Free, in your browser, nothing saved.
 - [Text Size in Bytes](https://ajbsystems.co/text-size-in-bytes.html): Find the size of a text in bytes (UTF-8), characters and lines. Free, in your browser, nothing saved.
 - [Typing - How Fast Are Your Hands](https://ajbsystems.co/typing.html): A clean sixty-second typing test. Words per minute and accuracy, nothing else. Free, no account, nothing saved.
 - [Typing Test 30 Seconds](https://ajbsystems.co/typing-test-30.html): Typing game: Thirty seconds of words. Free, in your browser, nothing saved.
+- [Upside Down Text](https://ajbsystems.co/upside-down-text.html): Flip your words on their head. Free, in your browser, nothing saved.
 - [URL Slug](https://ajbsystems.co/slug.html): Turn any title into a clean lowercase URL slug. Free, in your browser, nothing saved.
 - [Vowel Counter](https://ajbsystems.co/vowelcount.html): Count vowels and consonants in any text. Free, in your browser, nothing saved.
+- [Word Chain](https://ajbsystems.co/word-chain.html): Last letter starts the next word. Beat the machine. Free, in your browser, nothing saved.
 - [Word Clash Hard](https://ajbsystems.co/word-clash-hard.html): Focus game: The arrow almost always lies. Free, in your browser, nothing saved.
 - [Word Clash Minute](https://ajbsystems.co/word-clash-minute.html): Focus game: One full minute of reading against the arrow. Free, in your browser, nothing saved.
+- [Word Connect](https://ajbsystems.co/word-connect.html): Six letters, every word you can find. Free, in your browser, nothing saved.
+- [Word Counter](https://ajbsystems.co/word-counter.html): Words, characters, sentences, reading time. Free, in your browser, nothing saved.
 - [Word Frequency Counter](https://ajbsystems.co/word-frequency-counter.html): Count how often each word appears and see the five most used. Free, in your browser, nothing saved.
+- [Word Ladder](https://ajbsystems.co/word-ladder.html): Change one letter at a time to reach the target. Free, in your browser, nothing saved.
+- [Word Scramble Race](https://ajbsystems.co/word-scramble-race.html): Ten scrambled words, one minute. Free, in your browser, nothing saved.
+- [Word Search Mini](https://ajbsystems.co/word-search-mini.html): Five words hide in the grid. Free, in your browser, nothing saved.
+- [Word Wrap](https://ajbsystems.co/word-wrap.html): Hard-wrap text at any width. Free, in your browser, nothing saved.
+- [Wordle Lite](https://ajbsystems.co/wordle-lite.html): Guess the five-letter word in six tries. Free, in your browser, nothing saved.
 
 </details>
 
 ## Home and travel
 
-<details><summary>Show all 26 tools</summary>
+<details><summary>Show all 29 tools</summary>
 
 - [Arrhenius Rate Constant](https://ajbsystems.co/arrhenius-rate.html): Find a reaction rate constant from the pre-exponential factor, the activation energy in kJ per mole and the temperature in kelvin. Free, in your browser, nothing saved.
 - [Baking Pan Scaling](https://ajbsystems.co/baking-pan-scaling.html): Find the factor to scale a recipe from a round pan to another round pan using their diameters. Free, in your browser, nothing saved.
@@ -1443,6 +1550,7 @@ Categories are grouped automatically by keyword.
 - [Coulomb Law Force](https://ajbsystems.co/coulomb-force.html): Find the electric force between two point charges in microcoulombs at a distance in metres. Free, in your browser, nothing saved.
 - [Electric Field Strength](https://ajbsystems.co/electric-field-strength.html): Find the electric field at a distance from a point charge, from the charge in microcoulombs and the distance in metres. Free, in your browser, nothing saved.
 - [Electricity CO2](https://ajbsystems.co/electricity-co2.html): Estimate the CO2 of electricity use in kilograms from the kWh and the grid grams of CO2 per kWh. Free, in your browser, nothing saved.
+- [Fortune Cookie](https://ajbsystems.co/fortune-cookie.html): Crack one open. Free, in your browser, nothing saved.
 - [Frozen - Can You Freeze It](https://ajbsystems.co/frozen.html): Search any food, find out if it freezes and how. Free, no account, nothing saved.
 - [Gas Density](https://ajbsystems.co/gas-density.html): Find the density of a gas from the pressure in kilopascals, the molar mass and the temperature in kelvin. Free, in your browser, nothing saved.
 - [Gas Molecule Speed](https://ajbsystems.co/gas-rms-speed.html): Find the typical speed of gas molecules from the temperature in kelvin and the molar mass in grams per mole. Free, in your browser, nothing saved.
@@ -1452,6 +1560,8 @@ Categories are grouped automatically by keyword.
 - [Leftovers - Still Good?](https://ajbsystems.co/leftovers.html): How long cooked food actually keeps in the fridge, searchable. Free, no account, nothing saved.
 - [Mass Energy Equivalence](https://ajbsystems.co/mass-energy-equivalence.html): Find the energy in joules locked in a mass in kilograms. Free, in your browser, nothing saved.
 - [Momentum Calculator](https://ajbsystems.co/momentum-calculator.html): Find the momentum and kinetic energy of a moving object. Free, in your browser, nothing saved.
+- [Moon Lander](https://ajbsystems.co/moon-lander.html): Touch down softly on the pad. Mind the fuel. Free, in your browser, nothing saved.
+- [Nonogram 5x5](https://ajbsystems.co/nonogram-5x5.html): The clues paint the picture. Free, in your browser, nothing saved.
 - [Pack - The List That Builds Itself](https://ajbsystems.co/pack.html): Pick the trip, get the list. Check things off as they go in the bag. Stays on your device. Free, no account.
 - [Paint Needed](https://ajbsystems.co/paint.html): Litres of paint for the walls of a room. Free, in your browser, nothing saved.
 - [Photon Energy](https://ajbsystems.co/photon-energy.html): Find the energy of a photon in electronvolts from its wavelength in nanometres. Free, in your browser, nothing saved.
@@ -1467,30 +1577,49 @@ Categories are grouped automatically by keyword.
 
 ## Study and learning
 
-<details><summary>Show all 10 tools</summary>
+<details><summary>Show all 20 tools</summary>
 
 - [Book Value per Share](https://ajbsystems.co/book-value-per-share.html): Find book value per share from shareholder equity and shares outstanding. Free, in your browser, nothing saved.
+- [Chinese Zodiac](https://ajbsystems.co/chinese-zodiac.html): Your animal, element and polarity. Free, in your browser, nothing saved.
+- [Dot Estimation](https://ajbsystems.co/dot-estimation.html): A flash of dots. How many? Free, in your browser, nothing saved.
 - [Element - The Whole Table, Pocket Size](https://ajbsystems.co/element.html): All 118 elements in a real periodic table. Tap any tile for the details. Free, no account.
 - [Euler Buckling Load](https://ajbsystems.co/euler-buckling-load.html): Find the critical load of a slender column from the modulus in GPa, second moment in cm4, end factor K and length in metres. Free, in your browser, nothing saved.
 - [False Signal Reflex](https://ajbsystems.co/false-signal-reflex.html): Reaction game: Tap on white only. Ignore the grey flash. Free, in your browser, nothing saved.
+- [Flag Quiz](https://ajbsystems.co/flag-quiz.html): Name the country from its flag. Free, in your browser, nothing saved.
 - [GPA - Know Where You Stand](https://ajbsystems.co/gpa.html): Courses, credits, letter grades. Your GPA on the 4.0 scale, saved on your device. Free, no account.
+- [Helicopter](https://ajbsystems.co/helicopter.html): Hold to rise, thread the cave. Free, in your browser, nothing saved.
 - [Lightning Distance](https://ajbsystems.co/lightning-distance.html): Find how far away lightning struck from the seconds between the flash and the thunder. Free, in your browser, nothing saved.
 - [Mean Arterial Pressure](https://ajbsystems.co/mean-arterial-pressure.html): Find mean arterial pressure and pulse pressure from systolic and diastolic readings in mmHg. Free, in your browser, nothing saved.
+- [Meta Tag Maker](https://ajbsystems.co/meta-tag-maker.html): Perfect head tags, copy ready. Free, in your browser, nothing saved.
 - [ND Filter Stops](https://ajbsystems.co/nd-filter-stops.html): Find the stops of light an ND filter blocks from its density factor (for example 64 or 1000). Free, in your browser, nothing saved.
+- [Old Wives Gender Quiz](https://ajbsystems.co/baby-gender-old-wives.html): Five questions, one playful guess. Free, in your browser, nothing saved.
 - [Revision Split](https://ajbsystems.co/revision.html): Topics per day to cover everything before the exam. Free, in your browser, nothing saved.
+- [Slalom Ski](https://ajbsystems.co/slalom-ski.html): Thread every gate down the hill. Free, in your browser, nothing saved.
+- [State Capitals Quiz](https://ajbsystems.co/state-capitals.html): Ten states, four choices each. Free, in your browser, nothing saved.
+- [Tap Tempo](https://ajbsystems.co/tap-tempo.html): Tap the beat, learn the BPM. Free, in your browser, nothing saved.
+- [Tap to Fly](https://ajbsystems.co/tap-to-fly.html): Tap to flap. Thread the gates. Free, in your browser, nothing saved.
 - [Thermal Stress](https://ajbsystems.co/thermal-stress.html): Find the stress in a bar that cannot expand from the modulus in GPa, expansion coefficient in 1e-6 per K and the temperature change. Free, in your browser, nothing saved.
 
 </details>
 
 ## Developer tools
 
-<details><summary>Show all 7 tools</summary>
+<details><summary>Show all 16 tools</summary>
 
 - [Audio File Size](https://ajbsystems.co/audio-file-size.html): Find the size of an uncompressed audio file in megabytes from the sample rate, bit depth, channels and length. Free, in your browser, nothing saved.
+- [Color Namer](https://ajbsystems.co/color-namer.html): The closest name for any hex. Free, in your browser, nothing saved.
+- [Colour Flood](https://ajbsystems.co/color-flood.html): Flood the board in 21 moves. Free, in your browser, nothing saved.
 - [Colour Harmony Finder](https://ajbsystems.co/colour-harmony-finder.html): Enter a hex colour and get its complement, triad and analogous colours by rotating the hue. Free, in your browser, nothing saved.
+- [Colour Picker](https://ajbsystems.co/colour-picker.html): Slide the hue. Get hex, RGB, HSL. Free, in your browser, nothing saved.
 - [Colour Shades Generator](https://ajbsystems.co/colour-shades-generator.html): Enter a hex colour and get four lighter and four darker shades, as hex codes. Free, in your browser, nothing saved.
+- [CSV to JSON](https://ajbsystems.co/csv-to-json.html): Paste rows, get clean JSON. Free, in your browser, nothing saved.
 - [CSV to Markdown Table](https://ajbsystems.co/csv-to-markdown-table.html): Turn comma separated rows into a Markdown table. The first row becomes the header. Free, in your browser, nothing saved.
+- [Curling Mini](https://ajbsystems.co/curling-mini.html): One stone, button is worth fifty. Free, in your browser, nothing saved.
 - [Download Time Calculator](https://ajbsystems.co/download-time.html): Find how long a download takes from the file size in megabytes and the connection speed in megabits per second. Free, in your browser, nothing saved.
+- [Gradient Maker](https://ajbsystems.co/gradient-maker.html): Two colours, one smooth CSS gradient. Free, in your browser, nothing saved.
+- [Hash Generator](https://ajbsystems.co/hash-generator.html): SHA-1, SHA-256 and SHA-512 of anything. Free, in your browser, nothing saved.
+- [Hex Swatch Match](https://ajbsystems.co/hex-swatch-match.html): Read the hex code. Pick the matching swatch. Free, in your browser, nothing saved.
+- [HTML Entities](https://ajbsystems.co/html-entities.html): Escape and unescape markup safely. Free, in your browser, nothing saved.
 - [Raw Image Size](https://ajbsystems.co/image-file-size.html): Find the uncompressed size of an image in megabytes from its width, height and bits per pixel. Free, in your browser, nothing saved.
 - [Video File Size](https://ajbsystems.co/video-file-size.html): Find the size of a video in gigabytes from the bitrate in megabits per second and the length in minutes. Free, in your browser, nothing saved.
 
@@ -1498,13 +1627,14 @@ Categories are grouped automatically by keyword.
 
 ## Other
 
-<details><summary>Show all 280 tools</summary>
+<details><summary>Show all 397 tools</summary>
 
 - [2 by 2 Eigenvalues](https://ajbsystems.co/eigenvalue-2x2.html): Find the larger eigenvalue of a 2 by 2 matrix. The smaller is in the note. Free, in your browser, nothing saved.
 - [3 by 3 Determinant](https://ajbsystems.co/determinant-3x3.html): Find the determinant of a 3 by 3 matrix. Enter the rows left to right. Free, in your browser, nothing saved.
 - [3D Dot Product](https://ajbsystems.co/dot-product-3d.html): Find the dot product of two three dimensional vectors. Free, in your browser, nothing saved.
 - [3D Vector Length](https://ajbsystems.co/vector-magnitude-3d.html): Find the length of a three dimensional vector from its x, y and z parts. Free, in your browser, nothing saved.
 - [500 Rule](https://ajbsystems.co/star-trail-rule.html): Find the longest exposure before stars trail from the focal length in millimetres and the crop factor. Free, in your browser, nothing saved.
+- [Air Hockey](https://ajbsystems.co/air-hockey.html): First to five against the machine. Free, in your browser, nothing saved.
 - [Air Pressure at Altitude](https://ajbsystems.co/altitude-air-pressure.html): Estimate air pressure from the altitude in metres, up to 11,000 m. Free, in your browser, nothing saved.
 - [AJB Acceptable Use Policy](https://ajbsystems.co/acceptable-use.html): AJB Acceptable Use Policy for AJB websites and digital products.
 - [AJB Accessibility Statement](https://ajbsystems.co/accessibility.html): AJB Accessibility Statement for AJB websites and digital products.
@@ -1512,29 +1642,50 @@ Categories are grouped automatically by keyword.
 - [AJB Disclaimer](https://ajbsystems.co/disclaimer.html): AJB Disclaimer for AJB websites and digital products.
 - [Anchor - 5 4 3 2 1 Grounding](https://ajbsystems.co/anchor.html): A slow walk through the 5-4-3-2-1 grounding practice. Free, no account, nothing saved.
 - [Annualised Volatility](https://ajbsystems.co/annualised-volatility.html): Find yearly volatility from the daily standard deviation of returns, using 252 trading days. Free, in your browser, nothing saved.
+- [Aquarium Stocking](https://ajbsystems.co/aquarium-stocking.html): How much fish fits the tank. Free, in your browser, nothing saved.
+- [Archery](https://ajbsystems.co/archery.html): Wind, aim, release. Ten arrows. Free, in your browser, nothing saved.
 - [Arithmetic Series](https://ajbsystems.co/arithseries.html): The nth term and the sum of an arithmetic series. Free, in your browser, nothing saved.
 - [Arrow Clash Minute](https://ajbsystems.co/arrow-clash-minute.html): Focus game: One full minute. Free, in your browser, nothing saved.
 - [Arrow Clash Sprint](https://ajbsystems.co/arrow-clash-sprint.html): Focus game: Fifteen seconds of pure focus. Free, in your browser, nothing saved.
+- [Asteroid Drift](https://ajbsystems.co/asteroid-drift.html): Thrust, spin, shoot. Inertia is real. Free, in your browser, nothing saved.
+- [Balloon Pop](https://ajbsystems.co/balloon-pop.html): Pop fifty before they float away. Free, in your browser, nothing saved.
+- [Band Name Generator](https://ajbsystems.co/band-name-generator.html): Your next album needs a name. Free, in your browser, nothing saved.
 - [Baseboard Length Calculator](https://ajbsystems.co/baseboard-length.html): Find the length of baseboard for a room from its length and width, less the width of doorways. Free, in your browser, nothing saved.
+- [Battleship Solo](https://ajbsystems.co/battleship-solo.html): Find 3 hidden ships in 15 shots. Free, in your browser, nothing saved.
 - [Beat Frequency](https://ajbsystems.co/beat-frequency.html): Find the beat frequency heard when two close tones sound together. Free, in your browser, nothing saved.
+- [Beat Machine](https://ajbsystems.co/beat-machine.html): A 16-step drum sequencer. Free, in your browser, nothing saved.
 - [Belt Length](https://ajbsystems.co/belt-length.html): Find the length of an open belt around two pulleys from the centre distance and the two diameters. Free, in your browser, nothing saved.
 - [Bernoulli Pressure Change](https://ajbsystems.co/bernoulli-pressure-change.html): Find the pressure change when a fluid speeds up or slows down at the same height. Free, in your browser, nothing saved.
 - [Beta](https://ajbsystems.co/beta-from-covariance.html): Find a beta from the covariance of the asset with the market and the variance of the market. Free, in your browser, nothing saved.
+- [Bike Gear Inches](https://ajbsystems.co/bike-gear-inches.html): How hard is that gear, really? Free, in your browser, nothing saved.
 - [Bike Speed from Cadence](https://ajbsystems.co/bike-speed-from-cadence.html): Find your speed from the pedalling cadence, the front and rear teeth and the wheel circumference in millimetres. Free, in your browser, nothing saved.
 - [Binomial Probability](https://ajbsystems.co/binomial-probability.html): Find the chance of exactly k successes in n trials from the chance of success on each trial. Free, in your browser, nothing saved.
+- [Biorhythm](https://ajbsystems.co/biorhythm.html): Your three cycles, charted today. Free, in your browser, nothing saved.
 - [Birthday Paradox](https://ajbsystems.co/birthdayodds.html): Chance two people in a group share a birthday. Free, in your browser, nothing saved.
+- [Birthstone Finder](https://ajbsystems.co/birthstone-finder.html): The stone for every birth month. Free, in your browser, nothing saved.
+- [Blackjack 21](https://ajbsystems.co/blackjack-21.html): Beat the dealer. No money, just nerve. Free, in your browser, nothing saved.
+- [Body Fat Navy](https://ajbsystems.co/body-fat-navy.html): The tape-measure estimate. Free, in your browser, nothing saved.
 - [Boiling Point Elevation](https://ajbsystems.co/boiling-point-elevation.html): Find how much a solute raises the boiling point from the van t Hoff factor, the ebullioscopic constant and the molality. Free, in your browser, nothing saved.
+- [Border Radius Maker](https://ajbsystems.co/border-radius-maker.html): Squircle it, copy it. Free, in your browser, nothing saved.
+- [Bowling Mini](https://ajbsystems.co/bowling-mini.html): Aim, curve, ten frames in one. Free, in your browser, nothing saved.
+- [Box Shadow Maker](https://ajbsystems.co/box-shadow-maker.html): Slide until it floats. Free, in your browser, nothing saved.
 - [Braking Distance](https://ajbsystems.co/stopping-distance-friction.html): Find the braking distance from the speed in km per hour and the friction coefficient of the road. Free, in your browser, nothing saved.
+- [Brick Breaker](https://ajbsystems.co/brick-breaker.html): One paddle, one ball, 24 bricks. Free, in your browser, nothing saved.
 - [Brick Count](https://ajbsystems.co/bricks.html): Bricks needed for a wall with a waste allowance. Free, in your browser, nothing saved.
+- [Bubble Shooter](https://ajbsystems.co/bubble-shooter.html): Match three to drop the cluster. Free, in your browser, nothing saved.
 - [Caffeine Left](https://ajbsystems.co/caffeine.html): Caffeine remaining after hours using a half-life. Free, in your browser, nothing saved.
 - [Capacitive Reactance](https://ajbsystems.co/capacitive-reactance.html): Find the reactance of a capacitor from the frequency in hertz and the capacitance in microfarads. Free, in your browser, nothing saved.
 - [Capacitors in Series](https://ajbsystems.co/series-capacitors.html): Find the total capacitance of two capacitors in series. Free, in your browser, nothing saved.
 - [Capitalisation Rate](https://ajbsystems.co/cap-rate.html): Find the capitalisation rate from yearly net operating income and the property value. Free, in your browser, nothing saved.
+- [Capo Transposer](https://ajbsystems.co/capo-transposer.html): Shapes here, sounding key there. Free, in your browser, nothing saved.
 - [Carnot Efficiency](https://ajbsystems.co/carnot-efficiency.html): Find the maximum efficiency of a heat engine from the hot and cold temperatures in kelvin. Free, in your browser, nothing saved.
 - [Cash on Cash Return](https://ajbsystems.co/cash-on-cash-return.html): Find cash on cash return from the cash you put in and the yearly net cash flow. Free, in your browser, nothing saved.
 - [Centre of Mass of Two Bodies](https://ajbsystems.co/centre-of-mass-two-bodies.html): Find the balance point of two masses on a line from their masses and positions. Free, in your browser, nothing saved.
 - [Chebyshev Bound](https://ajbsystems.co/chebyshev-bound.html): Find the least share of any data set that lies within k standard deviations of the mean. Free, in your browser, nothing saved.
+- [Checkers Mini](https://ajbsystems.co/checkers-mini.html): You are dark. Jump or be jumped. Free, in your browser, nothing saved.
 - [Chi Square, Two Categories](https://ajbsystems.co/chi-square-two-categories.html): Find the chi square statistic for two categories from the observed and expected counts. Free, in your browser, nothing saved.
+- [Chmod Calculator](https://ajbsystems.co/chmod-calculator.html): Tick the boxes, get the octal. Free, in your browser, nothing saved.
+- [Chord Progression](https://ajbsystems.co/chord-progression.html): Classic progressions in any key. Free, in your browser, nothing saved.
 - [Chore Rota Maker](https://ajbsystems.co/chore-rota-maker.html): List the people and the chores and get a rota that rotates the jobs each week. Free, in your browser, nothing saved.
 - [Click Through Rate](https://ajbsystems.co/click-through-rate.html): Find click through rate from clicks and impressions. Free, in your browser, nothing saved.
 - [Cloud Base Height](https://ajbsystems.co/cloud-base-height.html): Estimate the height of the cloud base from the ground temperature and the dew point in degrees C. Free, in your browser, nothing saved.
@@ -1543,56 +1694,81 @@ Categories are grouped automatically by keyword.
 - [Coil Q Factor](https://ajbsystems.co/coil-q-factor.html): Find the Q factor of a coil from the frequency in hertz, inductance in millihenries and series resistance in ohms. Free, in your browser, nothing saved.
 - [Combinations with Repetition](https://ajbsystems.co/combinations-with-repetition.html): Find how many ways to pick k items from n types when you can pick the same type again. Free, in your browser, nothing saved.
 - [Compare Two Lists](https://ajbsystems.co/compare-two-lists.html): Paste two lists and see which items are only in the first, only in the second, and in both. Free, in your browser, nothing saved.
+- [Compliment Generator](https://ajbsystems.co/compliment-generator.html): A genuine one, every tap. Free, in your browser, nothing saved.
 - [Confidence Interval for a Mean](https://ajbsystems.co/confidence-interval-width.html): Find the plus or minus of a confidence interval for a mean from the standard deviation, sample size and z-score. Free, in your browser, nothing saved.
+- [Connect Four vs AI](https://ajbsystems.co/connect-four-ai.html): Four in a row before the machine. Free, in your browser, nothing saved.
 - [Conversion Rate](https://ajbsystems.co/conversion-rate.html): Find a conversion rate from conversions and visitors. Free, in your browser, nothing saved.
 - [Cross Flip 3x3](https://ajbsystems.co/cross-flip-3x3.html): Puzzle game: A press flips its whole row and column. Free, in your browser, nothing saved.
 - [Cross Flip 4x4](https://ajbsystems.co/cross-flip-4x4.html): Puzzle game: Row and column flip on sixteen tiles. Free, in your browser, nothing saved.
+- [Cryptogram](https://ajbsystems.co/cryptogram.html): Crack the one-liner, letter by letter. Free, in your browser, nothing saved.
 - [Customer Churn Rate](https://ajbsystems.co/churn-rate.html): Find the churn rate from customers lost in a period and customers at the start. Free, in your browser, nothing saved.
 - [Cyclotron Radius](https://ajbsystems.co/cyclotron-radius.html): Find the radius of a charged particle path in a magnetic field from the mass, speed, charge and field. Free, in your browser, nothing saved.
+- [Darts 501](https://ajbsystems.co/darts-cricket.html): Three darts a turn, down to zero. Free, in your browser, nothing saved.
 - [De Broglie Wavelength](https://ajbsystems.co/de-broglie-wavelength.html): Find the wavelength of a moving particle from its mass in kilograms and speed in metres per second. Prefilled for an electron. Free, in your browser, nothing saved.
 - [Decibel Addition](https://ajbsystems.co/decibel-sum.html): Find the combined sound level of two sources from their levels in decibels. Free, in your browser, nothing saved.
 - [Decoy Storm Reflex](https://ajbsystems.co/decoy-storm-reflex.html): Reaction game: Half the signals are fakes. Free, in your browser, nothing saved.
 - [Deja - What That Money Bought](https://ajbsystems.co/deja.html): What $20 bought in 1980 versus today. An inflation mirror. Free, no account, nothing saved.
 - [Derangements](https://ajbsystems.co/derangements.html): Find how many ways to rearrange n items so that none stays in its original place. Free, in your browser, nothing saved.
+- [Desk Stretch Routine](https://ajbsystems.co/stretch-routine.html): Eight moves, four minutes, at your desk. Free, in your browser, nothing saved.
 - [Dew Point](https://ajbsystems.co/dew-point.html): Find the dew point from the air temperature in degrees C and the relative humidity. Free, in your browser, nothing saved.
 - [Diagonal Flip 4x4](https://ajbsystems.co/diagonal-flip-4x4.html): Puzzle game: A press flips the diagonals. Free, in your browser, nothing saved.
 - [Diagonal Flip 5x5](https://ajbsystems.co/diagonal-flip-5x5.html): Puzzle game: Diagonals on a bigger board. Free, in your browser, nothing saved.
 - [Digits in a Factorial](https://ajbsystems.co/digits-in-factorial.html): Find how many digits n factorial has. Free, in your browser, nothing saved.
 - [Digits in a Power](https://ajbsystems.co/digits-in-power.html): Find how many digits a to the power b has. Free, in your browser, nothing saved.
+- [Dino Jump](https://ajbsystems.co/dino-jump.html): One button. Jump the cacti. Forever faster. Free, in your browser, nothing saved.
 - [Distance Between 3D Points](https://ajbsystems.co/distance-between-3d-points.html): Find the distance between two points in three dimensions. Free, in your browser, nothing saved.
 - [Distance Between Parallel Lines](https://ajbsystems.co/distance-between-parallel-lines.html): Find the distance between the parallel lines Ax + By + C1 = 0 and Ax + By + C2 = 0. Free, in your browser, nothing saved.
 - [Distance Between Two Points](https://ajbsystems.co/distance-between-two-points.html): Find the distance and midpoint between two points from their x and y coordinates. Free, in your browser, nothing saved.
 - [Distance from a Point to a Line](https://ajbsystems.co/point-to-line-distance.html): Find the distance from a point to the line Ax + By + C = 0. Free, in your browser, nothing saved.
 - [Distance from a Point to a Plane](https://ajbsystems.co/point-to-plane-distance.html): Find the distance from a point to the plane Ax + By + Cz + D = 0. Free, in your browser, nothing saved.
 - [Dividend Growth Value](https://ajbsystems.co/gordon-growth-value.html): Find the value of a share from next year dividend, the return you require and the dividend growth rate. Free, in your browser, nothing saved.
+- [DJ Pads](https://ajbsystems.co/dj-pads.html): Sixteen pads, sixteen sounds. Free, in your browser, nothing saved.
+- [Dodge the Blocks](https://ajbsystems.co/dodge-the-blocks.html): Slide the dot. Survive the fall. Free, in your browser, nothing saved.
+- [Doodle Hop](https://ajbsystems.co/doodle-hop.html): Bounce platform to platform. Do not fall. Free, in your browser, nothing saved.
 - [Doppler Effect for Sound](https://ajbsystems.co/doppler-effect-sound.html): Find the frequency you hear from a moving sound source or observer in air at 343 metres per second. Free, in your browser, nothing saved.
+- [Dots and Boxes](https://ajbsystems.co/dots-and-boxes.html): Claim more boxes than the machine. Free, in your browser, nothing saved.
+- [Drag Racing](https://ajbsystems.co/drag-racing.html): Shift at the redline, not past it. Free, in your browser, nothing saved.
 - [Drifting Dot Aim](https://ajbsystems.co/drifting-dot-aim.html): Aim game: The dot slides around the box. Free, in your browser, nothing saved.
+- [Duck Hunt](https://ajbsystems.co/duck-hunt.html): Forty-five seconds of flying targets. Free, in your browser, nothing saved.
 - [Easy Take Away 12](https://ajbsystems.co/easy-take-away-12.html): Strategy game: A small row and a forgetful computer. Free, in your browser, nothing saved.
 - [EBITDA Margin](https://ajbsystems.co/ebitda-margin.html): Find the EBITDA margin from EBITDA and revenue. Free, in your browser, nothing saved.
+- [Eight Queens](https://ajbsystems.co/eight-queens.html): Eight queens, zero attacks. Free, in your browser, nothing saved.
 - [Elastic Collision Speed](https://ajbsystems.co/elastic-collision-speed.html): Find the speed of object 1 after a head on elastic collision from both masses and both start speeds. Free, in your browser, nothing saved.
 - [Ellipse Circumference](https://ajbsystems.co/ellipse-circumference.html): Estimate the circumference of an ellipse from its two semi-axes. Free, in your browser, nothing saved.
 - [Ellipse Eccentricity](https://ajbsystems.co/ellipse-eccentricity.html): Find the eccentricity of an ellipse from its semi major and semi minor axes. Free, in your browser, nothing saved.
+- [Elo Calculator](https://ajbsystems.co/elo-calculator.html): New ratings after a match. Free, in your browser, nothing saved.
 - [Emergency Fund](https://ajbsystems.co/emergencyfund.html): Target emergency fund and how long it takes to save. Free, in your browser, nothing saved.
 - [Endurance Target Tap](https://ajbsystems.co/endurance-target-tap.html): Aim game: A full minute of steady aim. Free, in your browser, nothing saved.
 - [Entropy Change](https://ajbsystems.co/entropy-change-heat.html): Find the entropy change when heat flows at a steady temperature, from the heat in joules and the temperature in kelvin. Free, in your browser, nothing saved.
 - [Equivalent Focal Length](https://ajbsystems.co/equivalent-focal-length.html): Find the 35 mm equivalent focal length from a lens focal length and a sensor crop factor. Free, in your browser, nothing saved.
 - [Escape Velocity Calculator](https://ajbsystems.co/escape-velocity.html): Find the escape velocity from the mass of a planet in kilograms and the distance from its centre in metres. Prefilled for Earth. Free, in your browser, nothing saved.
+- [Excuse Generator](https://ajbsystems.co/excuse-generator.html): Plausible deniability, generated. Free, in your browser, nothing saved.
 - [Exponential Smoothing Forecast](https://ajbsystems.co/exponential-smoothing-forecast.html): Find the next forecast from the smoothing factor, the last actual value and the last forecast. Free, in your browser, nothing saved.
+- [Falling Blocks](https://ajbsystems.co/falling-blocks.html): Stack them, clear the rows. Free, in your browser, nothing saved.
+- [Fifteen Puzzle](https://ajbsystems.co/fifteen-puzzle.html): Slide the tiles back into order. Free, in your browser, nothing saved.
+- [Find and Replace](https://ajbsystems.co/find-and-replace.html): Swap every instance in one tap. Free, in your browser, nothing saved.
 - [Find Repeats](https://ajbsystems.co/finddupes.html): List the lines that appear more than once. Free, in your browser, nothing saved.
 - [First Success on Trial k](https://ajbsystems.co/geometric-distribution.html): Find the chance the first success comes on a given trial from the chance of success on each trial. Free, in your browser, nothing saved.
 - [Five Dot Burst](https://ajbsystems.co/five-dot-burst.html): Aim game: Five dots on screen, ten seconds. Free, in your browser, nothing saved.
 - [Floor Joist Count Calculator](https://ajbsystems.co/joist-count.html): Find how many joists a floor or deck needs from its length and joist spacing. Free, in your browser, nothing saved.
+- [Flow Connect](https://ajbsystems.co/flow-connect.html): Join every pair, no crossing. Free, in your browser, nothing saved.
 - [Foggy Maze 10x10](https://ajbsystems.co/foggy-maze-10x10.html): Maze game: Fog on a bigger maze. Free, in your browser, nothing saved.
 - [Freezing Point Depression](https://ajbsystems.co/freezing-point-depression.html): Find how much a solute lowers the freezing point from the van t Hoff factor, the cryoscopic constant and the molality. Free, in your browser, nothing saved.
 - [Frequency to Period](https://ajbsystems.co/frequency-to-period.html): Find the period of a wave in milliseconds from its frequency in hertz. Free, in your browser, nothing saved.
 - [Friction Force](https://ajbsystems.co/friction-force.html): Find the friction force on a flat surface from the mass and the friction coefficient. Free, in your browser, nothing saved.
+- [Frog Cross](https://ajbsystems.co/frog-cross.html): Six lanes of traffic. Get the frog home. Free, in your browser, nothing saved.
+- [Fruit Slice](https://ajbsystems.co/fruit-slice.html): Slice the fruit, skip the bombs. Free, in your browser, nothing saved.
 - [Future Purchasing Power](https://ajbsystems.co/purchasing-power-future.html): Find what an amount will be worth in todays money after years of inflation. Free, in your browser, nothing saved.
 - [Geometric Series](https://ajbsystems.co/geomseries.html): The nth term and the sum of a geometric series. Free, in your browser, nothing saved.
+- [Gomoku Lite](https://ajbsystems.co/gomoku-lite.html): Five in a row on a small board. Free, in your browser, nothing saved.
 - [Grateful - One Line a Day](https://ajbsystems.co/grateful.html): One line a day you are thankful for. No streaks, no guilt. Saved only on this device.
 - [Gravitational Force](https://ajbsystems.co/gravitational-force.html): Find the gravitational force between two masses from the masses in kilograms and the distance in metres. Prefilled for Earth and the Moon. Free, in your browser, nothing saved.
+- [Gravity Flip](https://ajbsystems.co/gravity-flip.html): Ceiling, floor, ceiling, floor. Dodge both sides. Free, in your browser, nothing saved.
 - [Grow - A Focus Tree](https://ajbsystems.co/grow.html): Put the phone down. A tree grows on screen while you don't touch it. Free, no account, nothing leaves your device.
+- [Guitar Tuner Tones](https://ajbsystems.co/guitar-tuner.html): Reference tones for all six strings. Free, in your browser, nothing saved.
 - [Habits — Small days, kept — Adam Blutrich](https://ajbsystems.co/habits.html): A quiet streak tracker: add habits, tap the days you kept them, watch streaks grow. Saved in your browser. By Adam Blutrich.
 - [Haiku Syllable Counter](https://ajbsystems.co/haiku-syllable-counter.html): Estimate the syllables on each line of a poem and check for the 5-7-5 haiku shape. Syllable counts are estimates. Free, in your browser, nothing saved.
+- [Half Birthday](https://ajbsystems.co/half-birthday.html): The excuse to celebrate twice. Free, in your browser, nothing saved.
 - [Half Life from Rate Constant](https://ajbsystems.co/half-life-from-rate.html): Find the half life of a first order process from its rate constant. Free, in your browser, nothing saved.
 - [Half Wave Dipole Length](https://ajbsystems.co/half-wave-dipole-length.html): Find the length of a half wave dipole antenna from the frequency in megahertz. Free, in your browser, nothing saved.
 - [Handshake Count](https://ajbsystems.co/handshakes.html): Handshakes when every person shakes hands once with everyone. Free, in your browser, nothing saved.
@@ -1608,39 +1784,65 @@ Categories are grouped automatically by keyword.
 - [Inductive Reactance](https://ajbsystems.co/inductive-reactance.html): Find the reactance of an inductor from the frequency in hertz and the inductance in millihenries. Free, in your browser, nothing saved.
 - [Initial Bearing](https://ajbsystems.co/initial-bearing.html): Find the compass bearing to start on from one point toward another, from latitudes and longitudes in degrees. Free, in your browser, nothing saved.
 - [Initials Maker](https://ajbsystems.co/initials-maker.html): Turn full names into initials, one name per line. Free, in your browser, nothing saved.
+- [Initiative Tracker](https://ajbsystems.co/dnd-initiative.html): Roll order, kept for the table. Free, in your browser, nothing saved.
+- [Instrument Transposer](https://ajbsystems.co/instrument-transpose.html): Written note to concert pitch. Free, in your browser, nothing saved.
 - [Inverse Square Law](https://ajbsystems.co/inverse-square-law.html): Find the intensity at a new distance from the intensity at a first distance. Free, in your browser, nothing saved.
+- [ISBN Validator](https://ajbsystems.co/isbn-validator.html): ISBN-10 and ISBN-13, checked. Free, in your browser, nothing saved.
 - [Jensen Alpha](https://ajbsystems.co/jensen-alpha.html): Find Jensens alpha from the portfolio return, the risk free rate, beta and the market return. Free, in your browser, nothing saved.
+- [Kakuro Mini](https://ajbsystems.co/kakuro-mini.html): Digits 1 to 9 that add to the clue. Free, in your browser, nothing saved.
+- [Knife Throw](https://ajbsystems.co/knife-throw.html): Stick every knife. Never hit another handle. Free, in your browser, nothing saved.
+- [Knight's Tour](https://ajbsystems.co/knight-tour.html): Visit every square, L-moves only. Free, in your browser, nothing saved.
 - [Knitting Cast On Count](https://ajbsystems.co/knitting-cast-on.html): Find the stitches to cast on from your gauge over 10 cm and the width you want. Free, in your browser, nothing saved.
+- [Lane Switch](https://ajbsystems.co/lane-switch.html): Three lanes. Swap, dodge, collect. Free, in your browser, nothing saved.
 - [Last One Loses 21](https://ajbsystems.co/last-one-loses-21.html): Strategy game: Avoid taking the last one. Free, in your browser, nothing saved.
 - [Last One Loses 31](https://ajbsystems.co/last-one-loses-31.html): Strategy game: A longer misere row. Free, in your browser, nothing saved.
 - [LC Resonant Frequency](https://ajbsystems.co/lc-resonant-frequency.html): Find the resonant frequency of an LC circuit from the inductance in millihenries and the capacitance in microfarads. Free, in your browser, nothing saved.
 - [Leap Year Check](https://ajbsystems.co/leapyear.html): Whether a year is a leap year and the next one. Free, in your browser, nothing saved.
+- [Length Guess](https://ajbsystems.co/length-guess.html): How long is the line? Call it. Free, in your browser, nothing saved.
 - [Lens Power in Diopters](https://ajbsystems.co/lens-power-diopters.html): Find the optical power of a lens in diopters from its focal length in millimetres. Free, in your browser, nothing saved.
 - [Letter Code Breaker](https://ajbsystems.co/letter-code-breaker.html): Logic game: Crack a 4 letter code from A to F. Free, in your browser, nothing saved.
 - [Letter Match 12 Pairs](https://ajbsystems.co/letter-match-12-pairs.html): Memory game: A bigger board of letters. Free, in your browser, nothing saved.
 - [Letter Match 8 Pairs](https://ajbsystems.co/letter-match-8-pairs.html): Memory game: Match pairs of letters. Free, in your browser, nothing saved.
 - [Lever Effort Force](https://ajbsystems.co/lever-effort-force.html): Find the force needed to balance a load on a lever from the load, the load arm and the effort arm. Free, in your browser, nothing saved.
+- [Life Counter](https://ajbsystems.co/mtg-life-counter.html): Two players, twenty life each. Free, in your browser, nothing saved.
+- [Life in Weeks](https://ajbsystems.co/life-in-weeks.html): Four thousand weeks. How many left? Free, in your browser, nothing saved.
 - [Light Grid 3x3](https://ajbsystems.co/light-grid-3x3.html): Puzzle game: Press a tile to flip it and its neighbours. Free, in your browser, nothing saved.
 - [Light Grid 4x4](https://ajbsystems.co/light-grid-4x4.html): Puzzle game: Same rule, sixteen tiles. Free, in your browser, nothing saved.
 - [Light Grid 5x5](https://ajbsystems.co/light-grid-5x5.html): Puzzle game: The big one. Free, in your browser, nothing saved.
+- [Lights Out](https://ajbsystems.co/lights-out.html): Tap a light, flip its neighbours too. Free, in your browser, nothing saved.
 - [Line of Best Fit](https://ajbsystems.co/linefit.html): Least-squares line through paired x and y values. Free, in your browser, nothing saved.
 - [Line Through Two Points](https://ajbsystems.co/line-y-intercept.html): Find the y intercept of the line through two points. Free, in your browser, nothing saved.
 - [Long Corridor Maze](https://ajbsystems.co/long-corridor-maze.html): Maze game: A wide 12 by 6 maze. Free, in your browser, nothing saved.
 - [Long Start Digit Span](https://ajbsystems.co/long-start-digit-span.html): Memory game: Begin with seven digits. Free, in your browser, nothing saved.
 - [Loop Maze 8x8](https://ajbsystems.co/loop-maze-8x8.html): Maze game: Extra openings give more than one route. Free, in your browser, nothing saved.
+- [Magic 8 Ball](https://ajbsystems.co/magic-8-ball.html): Ask anything. Shake the ball. Free, in your browser, nothing saved.
+- [Mancala](https://ajbsystems.co/mancala.html): Sow the stones, empty your side first. Free, in your browser, nothing saved.
 - [Marathon Reflex](https://ajbsystems.co/marathon-reflex.html): Reaction game: Twenty rounds. Stay sharp to the end. Free, in your browser, nothing saved.
 - [Margin of Safety](https://ajbsystems.co/margin-of-safety.html): Find the margin of safety from actual sales and break even sales. Free, in your browser, nothing saved.
 - [Master Code 12](https://ajbsystems.co/master-code-12.html): Logic game: Five slots from twelve letters. Free, in your browser, nothing saved.
+- [Match Three](https://ajbsystems.co/match-three.html): Swap neighbours, line up three. Free, in your browser, nothing saved.
 - [Maze 10x10](https://ajbsystems.co/maze-10x10.html): Maze game: A hundred cells. Free, in your browser, nothing saved.
 - [Maze 12x12](https://ajbsystems.co/maze-12x12.html): Maze game: A long walk. Free, in your browser, nothing saved.
 - [Maze 8x8](https://ajbsystems.co/maze-8x8.html): Maze game: A mid-size maze. Free, in your browser, nothing saved.
 - [Measure - Cups to Grams, Honestly](https://ajbsystems.co/measure.html): Cups to grams by ingredient, because a cup of flour is not a cup of sugar. Free, no account, nothing saved.
 - [Meat for a Barbecue](https://ajbsystems.co/bbq-meat-quantity.html): Find the pounds of meat to buy from the guests and the pounds per person (0.5 is a common guide). Free, in your browser, nothing saved.
 - [Megapixels](https://ajbsystems.co/megapixels.html): Find megapixels from the width and height in pixels. Free, in your browser, nothing saved.
+- [Merge 2048](https://ajbsystems.co/merge-2048.html): Slide tiles, merge twins, reach 2048. Free, in your browser, nothing saved.
+- [Meta Tag Generator](https://ajbsystems.co/meta-tag-generator.html): Title and description in, tags out. Free, in your browser, nothing saved.
+- [Metronome](https://ajbsystems.co/metronome.html): Steady clicks, 40 to 208 BPM. Free, in your browser, nothing saved.
+- [Minefield 8x8](https://ajbsystems.co/minefield-8x8.html): Clear 54 safe squares. Avoid 10 mines. Free, in your browser, nothing saved.
+- [Mini Golf](https://ajbsystems.co/mini-golf.html): Drag to aim, sink it in six. Free, in your browser, nothing saved.
+- [Mini Reversi](https://ajbsystems.co/mini-reversi.html): Flip the machine's discs on a 6x6 board. Free, in your browser, nothing saved.
+- [Mini Sudoku 4x4](https://ajbsystems.co/mini-sudoku-4x4.html): Fill the grid: 1-4 in every row, column and box. Free, in your browser, nothing saved.
+- [Missile Defense](https://ajbsystems.co/missile-defense.html): Tap the sky to intercept. Save the cities. Free, in your browser, nothing saved.
 - [Moles from Mass](https://ajbsystems.co/moles-from-mass.html): Find the amount of a substance in moles from its mass in grams and its molar mass. Free, in your browser, nothing saved.
 - [Moment of Inertia of a Rod](https://ajbsystems.co/moment-of-inertia-rod.html): Find the moment of inertia of a thin rod spinning about its centre from its mass and length. Free, in your browser, nothing saved.
 - [Moment of Inertia of a Solid Sphere](https://ajbsystems.co/moment-of-inertia-sphere.html): Find the moment of inertia of a solid sphere from its mass and radius. Free, in your browser, nothing saved.
+- [Mood Tracker](https://ajbsystems.co/mood-tracker.html): One tap a day, watch the pattern. Free, in your browser, nothing saved.
+- [Moving Checklist](https://ajbsystems.co/moving-checklist.html): The whole move, box by box. Free, in your browser, nothing saved.
 - [Nernst Equation](https://ajbsystems.co/nernst-potential.html): Find the cell potential at 25 C from the standard potential, the electrons transferred and the reaction quotient. Free, in your browser, nothing saved.
+- [Net Worth](https://ajbsystems.co/net-worth.html): Everything you own, minus everything you owe. Free, in your browser, nothing saved.
+- [Nim](https://ajbsystems.co/nim-game.html): Take the last stone and lose. Free, in your browser, nothing saved.
 - [No Repeat Letter Code](https://ajbsystems.co/no-repeat-letter-code.html): Logic game: Four letters, none used twice. Free, in your browser, nothing saved.
 - [Normal Distribution Height](https://ajbsystems.co/normal-density.html): Find the height of the normal bell curve at a point from the mean and the standard deviation. Free, in your browser, nothing saved.
 - [Normal Probability Between Two Values](https://ajbsystems.co/normal-probability-between.html): Find the chance a normal variable falls between two values from the mean and the standard deviation. Free, in your browser, nothing saved.
@@ -1650,26 +1852,37 @@ Categories are grouped automatically by keyword.
 - [Open Channel Velocity](https://ajbsystems.co/manning-velocity.html): Find flow speed in an open channel from the roughness n, the hydraulic radius in metres and the slope as a decimal. Free, in your browser, nothing saved.
 - [Open Pipe Harmonic](https://ajbsystems.co/open-pipe-frequency.html): Find a harmonic frequency of a pipe open at both ends from the harmonic, length and speed of sound. Free, in your browser, nothing saved.
 - [Operating Margin](https://ajbsystems.co/operating-margin.html): Find the operating margin from operating income and revenue. Free, in your browser, nothing saved.
+- [Orbit Dodge](https://ajbsystems.co/orbit-dodge.html): Ride the ring, dodge the debris. Free, in your browser, nothing saved.
 - [Orbital Period Calculator](https://ajbsystems.co/orbital-period.html): Find the orbital period of a small body from the central mass in kilograms and the orbit radius in metres. Prefilled for the Moon around Earth. Free, in your browser, nothing saved.
 - [Orbital Speed](https://ajbsystems.co/orbital-speed.html): Find the speed of a circular orbit from the central mass in kilograms and the orbit radius in metres. Prefilled for a low Earth orbit. Free, in your browser, nothing saved.
 - [Osmotic Pressure](https://ajbsystems.co/osmotic-pressure.html): Find the osmotic pressure from the van t Hoff factor, molarity and temperature in kelvin. Free, in your browser, nothing saved.
+- [Paddle Pong](https://ajbsystems.co/paddle-pong.html): First to 5 against the machine. Free, in your browser, nothing saved.
 - [Pangram Checker](https://ajbsystems.co/pangram-checker.html): Check whether a sentence uses every letter of the alphabet, and see which letters are missing. Free, in your browser, nothing saved.
 - [Pantry - Meals From What You Have](https://ajbsystems.co/pantry.html): Type three ingredients you have and get meals you can actually make tonight. Free, no account, nothing saved.
+- [Paper Sizes](https://ajbsystems.co/paper-sizes.html): A4, Letter, Legal and friends, exactly. Free, in your browser, nothing saved.
 - [Parabola Focal Length](https://ajbsystems.co/parabola-focal-length.html): Find the focal length of a parabola y = a x squared from the coefficient a. Free, in your browser, nothing saved.
 - [Parabola Vertex](https://ajbsystems.co/parabola-vertex.html): Find the x value of the vertex of a parabola from a, b and c in y = ax2 + bx + c. Free, in your browser, nothing saved.
 - [Parallel Resistors Calculator](https://ajbsystems.co/parallel-resistors.html): Find the combined resistance of three resistors connected in parallel. Free, in your browser, nothing saved.
+- [Parking Puzzle](https://ajbsystems.co/parking-puzzle.html): Slide the cars, free the red one. Free, in your browser, nothing saved.
 - [Party Drinks](https://ajbsystems.co/partydrinks.html): How many drinks to buy for a party of any length. Free, in your browser, nothing saved.
 - [Pattern Echo 2x2](https://ajbsystems.co/pattern-echo-2x2.html): Memory game: The gentle version on four tiles. Free, in your browser, nothing saved.
 - [Pattern Echo 3x3](https://ajbsystems.co/pattern-echo-3x3.html): Memory game: Watch the tiles light up, then repeat them. Free, in your browser, nothing saved.
 - [Pattern Echo 4x4](https://ajbsystems.co/pattern-echo-4x4.html): Memory game: Sixteen tiles to keep track of. Free, in your browser, nothing saved.
 - [Pattern Echo 5x5](https://ajbsystems.co/pattern-echo-5x5.html): Memory game: Twenty-five tiles. Big memory test. Free, in your browser, nothing saved.
+- [Peg Solitaire](https://ajbsystems.co/peg-solitaire.html): Jump pegs over each other. Leave one. Free, in your browser, nothing saved.
+- [Penalty Kicks](https://ajbsystems.co/soccer-penalty.html): Pick a corner. Beat the keeper. Free, in your browser, nothing saved.
 - [Pendulum Period Calculator](https://ajbsystems.co/pendulum-period.html): Find the period of a simple pendulum from its length for small swings. Free, in your browser, nothing saved.
 - [Pet Food Days](https://ajbsystems.co/petfood.html): Days a bag of pet food lasts at a daily amount. Free, in your browser, nothing saved.
+- [Piano Mini](https://ajbsystems.co/piano-mini.html): Two octaves under your fingers. Free, in your browser, nothing saved.
+- [Piano Tiles](https://ajbsystems.co/piano-tiles.html): Tap only the dark tiles as they fall. Free, in your browser, nothing saved.
 - [Picture Hanging Height](https://ajbsystems.co/picture-hanging-height.html): Find the nail height for a picture from the centre height, frame height and the drop of the wire. Free, in your browser, nothing saved.
+- [Pinball Mini](https://ajbsystems.co/pinball-mini.html): Flippers up. Ball alive. Free, in your browser, nothing saved.
 - [Pipe Pressure Drop](https://ajbsystems.co/pipe-pressure-drop.html): Find the pressure drop in a pipe from the friction factor, length, diameter, fluid density and speed. Free, in your browser, nothing saved.
+- [Pipes](https://ajbsystems.co/pipes-puzzle.html): Rotate the pipes, connect source to tap. Free, in your browser, nothing saved.
 - [Pixel Density (PPI) Calculator](https://ajbsystems.co/pixel-density.html): Find the pixels per inch of a screen from its resolution and diagonal size. Free, in your browser, nothing saved.
 - [Pizza Count](https://ajbsystems.co/pizzaparty.html): How many pizzas to order for a group. Free, in your browser, nothing saved.
 - [pKa from Ka](https://ajbsystems.co/pka-from-ka.html): Find the pKa of an acid from its Ka. Free, in your browser, nothing saved.
+- [Plinko Drop](https://ajbsystems.co/plinko-drop.html): Drop the puck, ride the pegs. Free, in your browser, nothing saved.
 - [Points Per Game](https://ajbsystems.co/points-per-game.html): Find points per game from the total points and games played. Free, in your browser, nothing saved.
 - [Poiseuille Flow Rate](https://ajbsystems.co/poiseuille-flow-rate.html): Find the flow through a narrow pipe from its radius, length, the pressure drop and the fluid viscosity. Free, in your browser, nothing saved.
 - [Pooled Standard Deviation](https://ajbsystems.co/pooled-standard-deviation.html): Find the pooled standard deviation of two samples. Free, in your browser, nothing saved.
@@ -1681,8 +1894,11 @@ Categories are grouped automatically by keyword.
 - [Pump Power](https://ajbsystems.co/pump-power.html): Find the shaft power for a pump from the flow in litres per second, the head in metres and the pump efficiency. Free, in your browser, nothing saved.
 - [Quadratic Roots](https://ajbsystems.co/quadratic.html): Real or complex roots of a quadratic equation. Free, in your browser, nothing saved.
 - [Quick Code Breaker](https://ajbsystems.co/quick-code-breaker.html): Logic game: Two slots, four letters, a short game. Free, in your browser, nothing saved.
+- [Quick Count](https://ajbsystems.co/quick-count.html): How many dots? Two seconds, one guess. Free, in your browser, nothing saved.
 - [Quick Reflex Sprint](https://ajbsystems.co/quick-reflex-sprint.html): Reaction game: Short waits, ten rounds, fast taps. Free, in your browser, nothing saved.
 - [R Squared from Errors](https://ajbsystems.co/r-squared-from-errors.html): Find R squared from the residual sum of squares and the total sum of squares. Free, in your browser, nothing saved.
+- [Racing Mini](https://ajbsystems.co/racing-mini.html): Top-down laps. Hit the apex. Free, in your browser, nothing saved.
+- [Raffle Picker](https://ajbsystems.co/raffle-picker.html): One winner from your list. Free, in your browser, nothing saved.
 - [RC Filter Cutoff](https://ajbsystems.co/rc-filter-cutoff.html): Find the cutoff frequency of an RC filter from the resistance in ohms and the capacitance in microfarads. Free, in your browser, nothing saved.
 - [Real Return](https://ajbsystems.co/real-return.html): Find the real rate of return from a nominal return and the inflation rate. Free, in your browser, nothing saved.
 - [Redshift to Speed](https://ajbsystems.co/redshift-speed.html): Find the recession speed from a redshift z using the relativistic formula. Free, in your browser, nothing saved.
@@ -1692,25 +1908,35 @@ Categories are grouped automatically by keyword.
 - [Return on Equity](https://ajbsystems.co/return-on-equity.html): Find return on equity from net income and shareholder equity. Free, in your browser, nothing saved.
 - [Revenue per Employee](https://ajbsystems.co/revenue-per-employee.html): Find revenue per employee from yearly revenue and headcount. Free, in your browser, nothing saved.
 - [Ring Flip 4x4](https://ajbsystems.co/ring-flip-4x4.html): Puzzle game: A press flips all eight tiles around it. Free, in your browser, nothing saved.
+- [Ring Size](https://ajbsystems.co/ring-size.html): Circumference to any sizing system. Free, in your browser, nothing saved.
 - [RL Filter Cutoff](https://ajbsystems.co/rl-filter-cutoff.html): Find the cutoff frequency of an RL filter from the resistance in ohms and the inductance in millihenries. Free, in your browser, nothing saved.
+- [Robots.txt Maker](https://ajbsystems.co/robots-txt-maker.html): Rules for the crawlers. Free, in your browser, nothing saved.
+- [Rock Paper Scissors](https://ajbsystems.co/rock-paper-scissors.html): Best of seven against the machine. Free, in your browser, nothing saved.
 - [Rocket Delta V](https://ajbsystems.co/rocket-delta-v.html): Find the speed change a rocket can make from its exhaust speed, full mass and empty mass. Free, in your browser, nothing saved.
 - [Rolling Resistance Power](https://ajbsystems.co/rolling-resistance-power.html): Find the power spent on rolling resistance from the coefficient, total mass and speed. Free, in your browser, nothing saved.
 - [Root Mean Square of Three Values](https://ajbsystems.co/root-mean-square-of-three.html): Find the root mean square of three values. Free, in your browser, nothing saved.
 - [Rule of 72](https://ajbsystems.co/rule72.html): Years to double at a given yearly growth rate. Free, in your browser, nothing saved.
 - [Sample Size for a Mean](https://ajbsystems.co/sample-size-for-mean.html): Find the sample size needed to estimate a mean from the z score, the standard deviation and the margin of error. Free, in your browser, nothing saved.
 - [Sample Variance from Sums](https://ajbsystems.co/sample-variance-from-sums.html): Find the sample variance from the count, the sum of values and the sum of squared values. Free, in your browser, nothing saved.
+- [Scale Finder](https://ajbsystems.co/scale-finder.html): Every note in any key. Free, in your browser, nothing saved.
+- [Schulte Table](https://ajbsystems.co/schulte-table.html): Find 1 to 25 in order, fast. Free, in your browser, nothing saved.
 - [Schwarzschild Radius](https://ajbsystems.co/schwarzschild-radius.html): Find the radius a mass would need to shrink to become a black hole, from the mass in kilograms. Free, in your browser, nothing saved.
 - [Screen Diagonal from Width and Height](https://ajbsystems.co/screen-size-diagonal.html): Find the diagonal of a screen from its width and height. Free, in your browser, nothing saved.
+- [Screen Size Compare](https://ajbsystems.co/screen-size-compare.html): Two screens, side by side. Free, in your browser, nothing saved.
 - [Seasons - What Is Good Right Now](https://ajbsystems.co/seasons.html): The produce worth buying this month, and what to skip. Free, no account, nothing saved.
+- [Semver Bump](https://ajbsystems.co/semver-bump.html): Major, minor or patch, one tap. Free, in your browser, nothing saved.
 - [Series RLC Impedance](https://ajbsystems.co/series-rlc-impedance.html): Find the impedance of a series RLC circuit from the resistance and the two reactances in ohms. Free, in your browser, nothing saved.
 - [Shaft Shear Stress](https://ajbsystems.co/shaft-shear-stress.html): Find the shear stress at the surface of a solid round shaft from the torque in newton metres and the diameter in millimetres. Free, in your browser, nothing saved.
 - [Shape Match 12 Pairs](https://ajbsystems.co/shape-match-12-pairs.html): Memory game: Twenty-four tiles. Free, in your browser, nothing saved.
 - [Shape Match 18 Pairs](https://ajbsystems.co/shape-match-18-pairs.html): Memory game: Thirty-six tiles, full memory test. Free, in your browser, nothing saved.
 - [Shape Match 4 Pairs](https://ajbsystems.co/shape-match-4-pairs.html): Memory game: Flip two tiles, find the matching shapes. Free, in your browser, nothing saved.
 - [Shape Match 8 Pairs](https://ajbsystems.co/shape-match-8-pairs.html): Memory game: Sixteen tiles, eight shapes. Free, in your browser, nothing saved.
+- [Shopping List](https://ajbsystems.co/shopping-list.html): Tap to tick off as you shop. Free, in your browser, nothing saved.
 - [Shrinking Dot Aim](https://ajbsystems.co/shrinking-dot-aim.html): Aim game: Every hit makes the dot smaller. Free, in your browser, nothing saved.
 - [Shutter Speed Rule](https://ajbsystems.co/shutter-speed-rule.html): Find the slowest handheld shutter speed from focal length and crop factor using the reciprocal rule. Free, in your browser, nothing saved.
 - [Sigh - One Long Exhale](https://ajbsystems.co/sigh.html): A guided sixty-second sigh: one slow breath cycle that drops your shoulders. Free, no account, nothing saved.
+- [Skee-Ball](https://ajbsystems.co/skee-ball.html): Nine balls, rings of points. Free, in your browser, nothing saved.
+- [Skeet Shoot](https://ajbsystems.co/skeet-shoot.html): Lead the clay, not the past. Free, in your browser, nothing saved.
 - [Slide Tiles 2x3](https://ajbsystems.co/slide-tiles-2x3.html): Puzzle game: Five tiles, one gap. Free, in your browser, nothing saved.
 - [Slide Tiles 2x4](https://ajbsystems.co/slide-tiles-2x4.html): Puzzle game: Seven tiles on a long board. Free, in your browser, nothing saved.
 - [Slide Tiles 2x5](https://ajbsystems.co/slide-tiles-2x5.html): Puzzle game: Nine tiles in two rows. Free, in your browser, nothing saved.
@@ -1719,14 +1945,18 @@ Categories are grouped automatically by keyword.
 - [Slide Tiles 3x5](https://ajbsystems.co/slide-tiles-3x5.html): Puzzle game: Fourteen tiles, wide board. Free, in your browser, nothing saved.
 - [Slide Tiles 4x4](https://ajbsystems.co/slide-tiles-4x4.html): Puzzle game: Fifteen tiles, the classic size. Free, in your browser, nothing saved.
 - [Slope and Distance](https://ajbsystems.co/slopepoints.html): Slope, distance and midpoint between two points. Free, in your browser, nothing saved.
+- [Slot Machine](https://ajbsystems.co/slot-machine.html): Three reels, twenty credits a spin. Free, in your browser, nothing saved.
 - [Slow Burn Reflex](https://ajbsystems.co/slow-burn-reflex.html): Reaction game: Long waits that test your patience. Free, in your browser, nothing saved.
 - [Small Maze 6x6](https://ajbsystems.co/small-maze-6x6.html): Maze game: Find the way out. Arrow keys or buttons. Free, in your browser, nothing saved.
+- [Snake Classic](https://ajbsystems.co/snake-classic.html): Eat, grow, don't bite yourself. Free, in your browser, nothing saved.
+- [Sokoban Mini](https://ajbsystems.co/sokoban-mini.html): Push every crate onto a dot. Free, in your browser, nothing saved.
 - [Solar Noon Altitude](https://ajbsystems.co/solar-noon-altitude.html): Estimate the height of the sun at solar noon from the latitude and the day of the year. Free, in your browser, nothing saved.
 - [Solve Two Equations](https://ajbsystems.co/solve-two-equations.html): Solve ax + by = c and dx + ey = f for x using Cramer rule. The y value is in the note. Free, in your browser, nothing saved.
 - [Songs for the Drive](https://ajbsystems.co/songs.html): How many songs fit into the length of a drive. Free, in your browser, nothing saved.
 - [Sound Intensity Level](https://ajbsystems.co/sound-intensity-level.html): Find the sound level in decibels from an intensity in watts per square metre. Free, in your browser, nothing saved.
 - [Sound Level Drop with Distance](https://ajbsystems.co/distance-sound-drop.html): Find how many decibels a point source drops when you move from a first distance to a second distance. Free, in your browser, nothing saved.
 - [Speed of Sound in Air](https://ajbsystems.co/speed-of-sound-temperature.html): Find the speed of sound in dry air from the air temperature in degrees C. Free, in your browser, nothing saved.
+- [Spelling Bee](https://ajbsystems.co/spelling-bee.html): Seven letters, must use the middle one. Free, in your browser, nothing saved.
 - [Spring Force](https://ajbsystems.co/hookes-law-force.html): Find the force of a spring from its spring constant and how far it is stretched. Free, in your browser, nothing saved.
 - [Spring Oscillation Period](https://ajbsystems.co/spring-oscillation-period.html): Find the period of a mass bouncing on a spring from the mass and the spring constant. Free, in your browser, nothing saved.
 - [Standard Error of the Mean](https://ajbsystems.co/standard-error.html): Find the standard error of the mean from a standard deviation and a sample size. Free, in your browser, nothing saved.
@@ -1741,6 +1971,7 @@ Categories are grouped automatically by keyword.
 - [Synodic Period](https://ajbsystems.co/synodic-period.html): Find how often two bodies line up again from their orbital periods in days. Free, in your browser, nothing saved.
 - [Take Away 15](https://ajbsystems.co/take-away-15.html): Strategy game: Take 1 to 3. Take the last one to win. Free, in your browser, nothing saved.
 - [Take Away 21 Hard](https://ajbsystems.co/take-away-21-hard.html): Strategy game: Perfect computer. Win by playing perfectly. Free, in your browser, nothing saved.
+- [Tally Counter](https://ajbsystems.co/tally-counter.html): Count anything. Up, down, reset. Free, in your browser, nothing saved.
 - [Tank Range](https://ajbsystems.co/tankrange.html): Driving range from tank size and consumption. Free, in your browser, nothing saved.
 - [Tap Speed 1 Seconds](https://ajbsystems.co/tap-speed-1s.html): Tap speed game: how fast can you tap in 1 seconds Free, in your browser, nothing saved.
 - [Tap Speed 10 Seconds](https://ajbsystems.co/tap-speed-10s.html): Tap speed game: how fast can you tap in 10 seconds Free, in your browser, nothing saved.
@@ -1757,31 +1988,46 @@ Categories are grouped automatically by keyword.
 - [Test Result Odds](https://ajbsystems.co/bayes.html): Chance a positive result is real from base rate, sensitivity and specificity. Free, in your browser, nothing saved.
 - [Thermal Expansion Calculator](https://ajbsystems.co/thermal-expansion.html): Find how much a length changes with temperature from the length in metres, the expansion coefficient in millionths per kelvin (steel is about 12) and the temperature change. Free, in your browser, nothing saved.
 - [Three Row Take Away](https://ajbsystems.co/three-row-take-away.html): Strategy game: Three rows, a real thinking game. Free, in your browser, nothing saved.
+- [Tic-Tac-Toe vs AI](https://ajbsystems.co/tic-tac-toe-ai.html): Unbeatable? Prove it wrong. Free, in your browser, nothing saved.
+- [Tile Calculator](https://ajbsystems.co/tile-calculator.html): Tiles and boxes for the job. Free, in your browser, nothing saved.
 - [Tiny Dot Precision](https://ajbsystems.co/tiny-dot-precision.html): Aim game: Small dots, no mercy. Free, in your browser, nothing saved.
+- [To-Do List](https://ajbsystems.co/todo-list.html): Add, tick, clear. Stays on this device. Free, in your browser, nothing saved.
 - [Top of Descent Distance](https://ajbsystems.co/top-of-descent.html): Find how far out to start a 3 degree descent from cruise altitude to a target altitude. Free, in your browser, nothing saved.
+- [Tournament Bracket](https://ajbsystems.co/tournament-bracket.html): Names in, single-elim bracket out. Free, in your browser, nothing saved.
+- [Tower of Hanoi](https://ajbsystems.co/tower-of-hanoi.html): Move the whole stack to the last peg. Free, in your browser, nothing saved.
+- [Tower Stack](https://ajbsystems.co/tower-stack.html): Drop each slab dead centre. Free, in your browser, nothing saved.
+- [Trail Making](https://ajbsystems.co/trail-making.html): Connect the dots in order. Free, in your browser, nothing saved.
 - [Trailing Zeros of a Factorial](https://ajbsystems.co/trailing-zeros-factorial.html): Find how many zeros n factorial ends with. Free, in your browser, nothing saved.
+- [Trivia Ten](https://ajbsystems.co/trivia-ten.html): Ten questions, four options each. Free, in your browser, nothing saved.
 - [Turns - Whose Turn Is It](https://ajbsystems.co/turns.html): Chores, restaurants, the good chair. Turn-keeping that remembers. Free, no account, stays on this device.
 - [Twin Drifters Aim](https://ajbsystems.co/twin-drifters-aim.html): Aim game: Two moving dots. Free, in your browser, nothing saved.
+- [Two Back](https://ajbsystems.co/n-back.html): Same as two letters ago? Say so. Free, in your browser, nothing saved.
 - [Two Proportion z Score](https://ajbsystems.co/two-proportion-z.html): Find the z score that compares two sample proportions from each success count and sample size. Free, in your browser, nothing saved.
 - [Typing Test 15 Seconds](https://ajbsystems.co/typing-test-15.html): Typing game: Short typing speed test. Free, in your browser, nothing saved.
 - [Typing Test 60 Seconds](https://ajbsystems.co/typing-test-60.html): Typing game: One minute typing speed test. Free, in your browser, nothing saved.
 - [Unclench - 30 Second Body Scan](https://ajbsystems.co/unclench.html): A slow 30-second scan: jaw, shoulders, breath. Free, no account, nothing saved.
+- [Username Generator](https://ajbsystems.co/username-generator.html): Fresh handles on tap. Free, in your browser, nothing saved.
+- [Video Poker](https://ajbsystems.co/video-poker.html): Hold the good ones, draw once. Free, in your browser, nothing saved.
 - [Wall Stud Count Calculator](https://ajbsystems.co/wall-stud-count.html): Find how many studs a wall needs from its length and stud spacing. Free, in your browser, nothing saved.
 - [Wallpaper Rolls](https://ajbsystems.co/wallpaper.html): Wallpaper rolls from room size, openings and waste. Free, in your browser, nothing saved.
 - [Warranty - Days Left on Everything](https://ajbsystems.co/warranty.html): Log what you own, see the days left on every warranty. Stays on your device. Free, no account.
 - [Wave Speed on a String](https://ajbsystems.co/string-wave-speed.html): Find the speed of a wave on a string from the tension and the mass per metre. Free, in your browser, nothing saved.
 - [Wavelength from Frequency](https://ajbsystems.co/wavelength-from-frequency.html): Find the wavelength of a wave from its frequency and speed. The default speed is the speed of light. Free, in your browser, nothing saved.
 - [Welch t Statistic](https://ajbsystems.co/welch-t-statistic.html): Find the Welch t statistic for two sample means from the means, standard deviations and sizes. Free, in your browser, nothing saved.
+- [Whack a Mole](https://ajbsystems.co/whack-a-mole.html): Moles pop. Tap them before they duck. Free, in your browser, nothing saved.
 - [Wheatstone Bridge Unknown](https://ajbsystems.co/wheatstone-bridge-unknown.html): Find the unknown resistor in a balanced Wheatstone bridge from the other three. Free, in your browser, nothing saved.
 - [Wheel - Your Options, Spun](https://ajbsystems.co/wheel.html): Type the options, spin the wheel, take the answer. Free, no account, nothing saved.
 - [WHIP](https://ajbsystems.co/whip.html): Find walks plus hits per inning pitched from the walks, hits and innings. Free, in your browser, nothing saved.
+- [White Noise Mixer](https://ajbsystems.co/white-noise.html): White, pink and brown noise, your blend. Free, in your browser, nothing saved.
 - [Wien Peak Wavelength](https://ajbsystems.co/wien-peak-wavelength.html): Find the wavelength where a hot body glows most from its temperature in kelvin. Prefilled for the Sun. Free, in your browser, nothing saved.
 - [Wind Chill](https://ajbsystems.co/wind-chill-c.html): Find the wind chill in degrees C from the air temperature and the wind speed in km per hour. Free, in your browser, nothing saved.
 - [Wind Turbine Power](https://ajbsystems.co/wind-turbine-power.html): Estimate the power from a wind turbine from the rotor radius, wind speed and power coefficient. Free, in your browser, nothing saved.
 - [Young Modulus](https://ajbsystems.co/youngs-modulus.html): Find Young modulus from a stress in megapascals and the strain. Free, in your browser, nothing saved.
 - [Z-Score](https://ajbsystems.co/zscore.html): Z-score of a value from the mean and standard deviation. Free, in your browser, nothing saved.
+- [Zigzag Line](https://ajbsystems.co/zigzag-line.html): Stay on the wire. Tap to flip. Free, in your browser, nothing saved.
+- [Zodiac Sign](https://ajbsystems.co/zodiac-sign.html): Your Western sign from your birthday. Free, in your browser, nothing saved.
 
 </details>
 
 ---
-Last updated 2026-12-07. Website: https://ajbsystems.co/ . Machine-readable list: [data/tools.json](data/tools.json).
+Last updated 2026-12-08. Website: https://ajbsystems.co/ . Machine-readable list: [data/tools.json](data/tools.json).

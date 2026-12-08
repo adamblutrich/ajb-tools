@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07",
- "count": 1693,
+ "updated": "2026-12-08",
+ "count": 1926,
  "tools": [
   {
    "slug": "age",
@@ -11852,6 +11852,1637 @@
    "description": "Wrap a long line of text at a set number of characters without cutting words in half. Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Math and units"
+  },
+  {
+   "slug": "snake-classic",
+   "name": "Snake Classic",
+   "description": "Eat, grow, don't bite yourself. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "merge-2048",
+   "name": "Merge 2048",
+   "description": "Slide tiles, merge twins, reach 2048. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "minefield-8x8",
+   "name": "Minefield 8x8",
+   "description": "Clear 54 safe squares. Avoid 10 mines. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "brick-breaker",
+   "name": "Brick Breaker",
+   "description": "One paddle, one ball, 24 bricks. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "paddle-pong",
+   "name": "Paddle Pong",
+   "description": "First to 5 against the machine. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "tap-to-fly",
+   "name": "Tap to Fly",
+   "description": "Tap to flap. Thread the gates. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "tower-stack",
+   "name": "Tower Stack",
+   "description": "Drop each slab dead centre. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "dodge-the-blocks",
+   "name": "Dodge the Blocks",
+   "description": "Slide the dot. Survive the fall. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "piano-tiles",
+   "name": "Piano Tiles",
+   "description": "Tap only the dark tiles as they fall. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "tic-tac-toe-ai",
+   "name": "Tic-Tac-Toe vs AI",
+   "description": "Unbeatable? Prove it wrong. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "connect-four-ai",
+   "name": "Connect Four vs AI",
+   "description": "Four in a row before the machine. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "blackjack-21",
+   "name": "Blackjack 21",
+   "description": "Beat the dealer. No money, just nerve. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "higher-lower-cards",
+   "name": "Higher or Lower",
+   "description": "Call the next card. Ride the streak. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "word-scramble-race",
+   "name": "Word Scramble Race",
+   "description": "Ten scrambled words, one minute. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "guess-the-word",
+   "name": "Guess the Word",
+   "description": "Six wrong letters and it is over. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "stroop-colour-test",
+   "name": "Stroop Colour Test",
+   "description": "Name the INK, not the word. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "rock-paper-scissors",
+   "name": "Rock Paper Scissors",
+   "description": "Best of seven against the machine. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "dice-duel",
+   "name": "Dice Duel",
+   "description": "Five rolls, highest totals win. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "colour-shade-sort",
+   "name": "Shade Sort",
+   "description": "Arrange eight greys from dark to light. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "mini-sudoku-4x4",
+   "name": "Mini Sudoku 4x4",
+   "description": "Fill the grid: 1-4 in every row, column and box. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "dots-and-boxes",
+   "name": "Dots and Boxes",
+   "description": "Claim more boxes than the machine. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "true-false-maths",
+   "name": "True or False Maths",
+   "description": "Equations fly at you. Call them right or wrong. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "quick-count",
+   "name": "Quick Count",
+   "description": "How many dots? Two seconds, one guess. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "whack-a-mole",
+   "name": "Whack a Mole",
+   "description": "Moles pop. Tap them before they duck. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "chimp-test",
+   "name": "Chimp Test",
+   "description": "Numbers flash, then hide. Tap them in order. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "word-chain",
+   "name": "Word Chain",
+   "description": "Last letter starts the next word. Beat the machine. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "make-24",
+   "name": "Make 24",
+   "description": "Four numbers, + - x /, hit exactly 24. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "mini-reversi",
+   "name": "Mini Reversi",
+   "description": "Flip the machine's discs on a 6x6 board. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "gomoku-lite",
+   "name": "Gomoku Lite",
+   "description": "Five in a row on a small board. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "battleship-solo",
+   "name": "Battleship Solo",
+   "description": "Find 3 hidden ships in 15 shots. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "tower-of-hanoi",
+   "name": "Tower of Hanoi",
+   "description": "Move the whole stack to the last peg. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "peg-solitaire",
+   "name": "Peg Solitaire",
+   "description": "Jump pegs over each other. Leave one. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "wordle-lite",
+   "name": "Wordle Lite",
+   "description": "Guess the five-letter word in six tries. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "word-search-mini",
+   "name": "Word Search Mini",
+   "description": "Five words hide in the grid. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "nonogram-5x5",
+   "name": "Nonogram 5x5",
+   "description": "The clues paint the picture. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "dot-estimation",
+   "name": "Dot Estimation",
+   "description": "A flash of dots. How many? Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "length-guess",
+   "name": "Length Guess",
+   "description": "How long is the line? Call it. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "angle-guess",
+   "name": "Angle Guess",
+   "description": "Read the angle by eye. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "percent-guess",
+   "name": "Percent Guess",
+   "description": "What share of the bar is bright? Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "odd-letter-search",
+   "name": "Odd Letter Search",
+   "description": "One letter is different. Find it fast. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "spot-the-difference",
+   "name": "Spot the Difference",
+   "description": "Two emoji grids. One cell changed. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "symmetry-judge",
+   "name": "Symmetry Judge",
+   "description": "Mirrored or not? Call it in time. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "binary-bit-tap",
+   "name": "Binary Bit Tap",
+   "description": "Make the decimal number with 8 bits. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "slow-chess-clock",
+   "name": "Chess Clock Duo",
+   "description": "Two clocks. Pass the turn before yours runs out. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "hex-swatch-match",
+   "name": "Hex Swatch Match",
+   "description": "Read the hex code. Pick the matching swatch. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "category-sprint",
+   "name": "Category Sprint",
+   "description": "Name things in the category before time runs out. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "word-ladder",
+   "name": "Word Ladder",
+   "description": "Change one letter at a time to reach the target. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "trivia-ten",
+   "name": "Trivia Ten",
+   "description": "Ten questions, four options each. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "flag-quiz",
+   "name": "Flag Quiz",
+   "description": "Name the country from its flag. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "riddle-me",
+   "name": "Riddle Me",
+   "description": "Eight riddles. Hints cost a point. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "moon-lander",
+   "name": "Moon Lander",
+   "description": "Touch down softly on the pad. Mind the fuel. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "asteroid-drift",
+   "name": "Asteroid Drift",
+   "description": "Thrust, spin, shoot. Inertia is real. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "space-defender",
+   "name": "Space Defender",
+   "description": "Hold the line against the descending wave. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "frog-cross",
+   "name": "Frog Cross",
+   "description": "Six lanes of traffic. Get the frog home. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "catch-falling",
+   "name": "Catch Falling",
+   "description": "Catch the coins. Dodge the anvils. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "missile-defense",
+   "name": "Missile Defense",
+   "description": "Tap the sky to intercept. Save the cities. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "dino-jump",
+   "name": "Dino Jump",
+   "description": "One button. Jump the cacti. Forever faster. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "doodle-hop",
+   "name": "Doodle Hop",
+   "description": "Bounce platform to platform. Do not fall. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "lane-switch",
+   "name": "Lane Switch",
+   "description": "Three lanes. Swap, dodge, collect. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "gravity-flip",
+   "name": "Gravity Flip",
+   "description": "Ceiling, floor, ceiling, floor. Dodge both sides. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "knife-throw",
+   "name": "Knife Throw",
+   "description": "Stick every knife. Never hit another handle. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "air-hockey",
+   "name": "Air Hockey",
+   "description": "First to five against the machine. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "fish-catch",
+   "name": "Fish Catch",
+   "description": "Drop the hook. Deep fish pay more. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "artillery-angle",
+   "name": "Artillery Angle",
+   "description": "Angle, power, wind. Three hits wins the duel. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "word-counter",
+   "name": "Word Counter",
+   "description": "Words, characters, sentences, reading time. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "uuid-generator",
+   "name": "UUID Generator",
+   "description": "Random v4 IDs, one tap each. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "yes-no-maybe",
+   "name": "Yes No Maybe",
+   "description": "The three-way coin for real decisions. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "tally-counter",
+   "name": "Tally Counter",
+   "description": "Count anything. Up, down, reset. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "speech-time",
+   "name": "Speech Time",
+   "description": "How long will that talk take? Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "metronome",
+   "name": "Metronome",
+   "description": "Steady clicks, 40 to 208 BPM. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "todo-list",
+   "name": "To-Do List",
+   "description": "Add, tick, clear. Stays on this device. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "shopping-list",
+   "name": "Shopping List",
+   "description": "Tap to tick off as you shop. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "magic-8-ball",
+   "name": "Magic 8 Ball",
+   "description": "Ask anything. Shake the ball. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "lottery-number-picker",
+   "name": "Lottery Number Picker",
+   "description": "Six random numbers, no repeats. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "raffle-picker",
+   "name": "Raffle Picker",
+   "description": "One winner from your list. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "gradient-maker",
+   "name": "Gradient Maker",
+   "description": "Two colours, one smooth CSS gradient. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "breathing-timer",
+   "name": "Breathing Timer",
+   "description": "In 4, hold 4, out 4. Box breathing. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "name-picker",
+   "name": "Name Picker",
+   "description": "One random name from your list. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "world-clock",
+   "name": "World Clock",
+   "description": "Now, in ten cities at once. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "jwt-decoder",
+   "name": "JWT Decoder",
+   "description": "Read a token's header and payload. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "egg-timer",
+   "name": "Egg Timer",
+   "description": "Soft, jammy or hard. Perfect eggs. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "tabata-timer",
+   "name": "Tabata Timer",
+   "description": "Work, rest, repeat. Loud beeps. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "text-reverser",
+   "name": "Text Reverser",
+   "description": "Flip text backwards three ways. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "colour-picker",
+   "name": "Colour Picker",
+   "description": "Slide the hue. Get hex, RGB, HSL. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "chmod-calculator",
+   "name": "Chmod Calculator",
+   "description": "Tick the boxes, get the octal. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "http-status-codes",
+   "name": "HTTP Status Codes",
+   "description": "Every code, in plain words. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "paper-sizes",
+   "name": "Paper Sizes",
+   "description": "A4, Letter, Legal and friends, exactly. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "ideal-weight",
+   "name": "Ideal Weight",
+   "description": "The classic medical formulas, side by side. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "upside-down-text",
+   "name": "Upside Down Text",
+   "description": "Flip your words on their head. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "find-and-replace",
+   "name": "Find and Replace",
+   "description": "Swap every instance in one tap. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "word-wrap",
+   "name": "Word Wrap",
+   "description": "Hard-wrap text at any width. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "numbered-list-maker",
+   "name": "Numbered List Maker",
+   "description": "Lines in, 1. 2. 3. out. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "cmyk-converter",
+   "name": "CMYK Converter",
+   "description": "Screen colour to print ink. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "tap-tempo",
+   "name": "Tap Tempo",
+   "description": "Tap the beat, learn the BPM. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "scale-finder",
+   "name": "Scale Finder",
+   "description": "Every note in any key. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "moon-phase",
+   "name": "Moon Phase",
+   "description": "Tonight's moon, from any date. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "weekday-finder",
+   "name": "Weekday Finder",
+   "description": "What day was that date? Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "barbell-plates",
+   "name": "Barbell Plates",
+   "description": "Load the bar right, every time. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "bac-estimator",
+   "name": "BAC Estimator",
+   "description": "Rough blood alcohol, honest math. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "smoking-cost",
+   "name": "Smoking Cost",
+   "description": "What the habit really costs. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "net-worth",
+   "name": "Net Worth",
+   "description": "Everything you own, minus everything you owe. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "debt-snowball",
+   "name": "Debt Snowball",
+   "description": "Smallest first. Watch them fall. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "px-to-rem",
+   "name": "PX to REM",
+   "description": "Pixels to rem units and back. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "robots-txt-maker",
+   "name": "Robots.txt Maker",
+   "description": "Rules for the crawlers. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "meta-tag-maker",
+   "name": "Meta Tag Maker",
+   "description": "Perfect head tags, copy ready. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "box-shadow-maker",
+   "name": "Box Shadow Maker",
+   "description": "Slide until it floats. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "border-radius-maker",
+   "name": "Border Radius Maker",
+   "description": "Squircle it, copy it. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "html-entities",
+   "name": "HTML Entities",
+   "description": "Escape and unescape markup safely. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "semver-bump",
+   "name": "Semver Bump",
+   "description": "Major, minor or patch, one tap. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "wedding-budget",
+   "name": "Wedding Budget",
+   "description": "One number, every category. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "username-generator",
+   "name": "Username Generator",
+   "description": "Fresh handles on tap. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "passphrase-generator",
+   "name": "Passphrase Generator",
+   "description": "Four random words. Strong and sayable. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "time-sheet",
+   "name": "Time Sheet",
+   "description": "Start, end, lunch. Hours owed. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "lease-cost",
+   "name": "Lease Cost",
+   "description": "The whole lease, added up. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "life-in-weeks",
+   "name": "Life in Weeks",
+   "description": "Four thousand weeks. How many left? Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "band-name-generator",
+   "name": "Band Name Generator",
+   "description": "Your next album needs a name. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "screen-time-cost",
+   "name": "Screen Time Cost",
+   "description": "Your apps, in days per year. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "cat-age",
+   "name": "Cat Age",
+   "description": "Your cat in human years. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "compliment-generator",
+   "name": "Compliment Generator",
+   "description": "A genuine one, every tap. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "excuse-generator",
+   "name": "Excuse Generator",
+   "description": "Plausible deniability, generated. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "lights-out",
+   "name": "Lights Out",
+   "description": "Tap a light, flip its neighbours too. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "fifteen-puzzle",
+   "name": "Fifteen Puzzle",
+   "description": "Slide the tiles back into order. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "knight-tour",
+   "name": "Knight's Tour",
+   "description": "Visit every square, L-moves only. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "eight-queens",
+   "name": "Eight Queens",
+   "description": "Eight queens, zero attacks. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "schulte-table",
+   "name": "Schulte Table",
+   "description": "Find 1 to 25 in order, fast. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "trail-making",
+   "name": "Trail Making",
+   "description": "Connect the dots in order. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "n-back",
+   "name": "Two Back",
+   "description": "Same as two letters ago? Say so. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "nim-game",
+   "name": "Nim",
+   "description": "Take the last stone and lose. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "war-card",
+   "name": "War",
+   "description": "High card takes the pile. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "slot-machine",
+   "name": "Slot Machine",
+   "description": "Three reels, twenty credits a spin. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "color-flood",
+   "name": "Colour Flood",
+   "description": "Flood the board in 21 moves. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "parking-puzzle",
+   "name": "Parking Puzzle",
+   "description": "Slide the cars, free the red one. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "pipes-puzzle",
+   "name": "Pipes",
+   "description": "Rotate the pipes, connect source to tap. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "flow-connect",
+   "name": "Flow Connect",
+   "description": "Join every pair, no crossing. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "lemonade-stand",
+   "name": "Lemonade Stand",
+   "description": "Fourteen days of supply, price and weather. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "connections-mini",
+   "name": "Connections Mini",
+   "description": "Sixteen words, four hidden groups. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "cryptogram",
+   "name": "Cryptogram",
+   "description": "Crack the one-liner, letter by letter. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "yahtzee-mini",
+   "name": "Yahtzee Mini",
+   "description": "Five dice, three rolls, six boxes. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "video-poker",
+   "name": "Video Poker",
+   "description": "Hold the good ones, draw once. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "state-capitals",
+   "name": "State Capitals Quiz",
+   "description": "Ten states, four choices each. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "word-connect",
+   "name": "Word Connect",
+   "description": "Six letters, every word you can find. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "spelling-bee",
+   "name": "Spelling Bee",
+   "description": "Seven letters, must use the middle one. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "boggle-mini",
+   "name": "Boggle Mini",
+   "description": "Sixteen dice, ninety seconds, find words. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "kakuro-mini",
+   "name": "Kakuro Mini",
+   "description": "Digits 1 to 9 that add to the clue. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "kenken-mini",
+   "name": "KenKen Mini",
+   "description": "Four cages, one target each. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "crossword-mini",
+   "name": "Crossword Mini",
+   "description": "Five answers, one tiny grid. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "checkers-mini",
+   "name": "Checkers Mini",
+   "description": "You are dark. Jump or be jumped. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "mancala",
+   "name": "Mancala",
+   "description": "Sow the stones, empty your side first. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "sokoban-mini",
+   "name": "Sokoban Mini",
+   "description": "Push every crate onto a dot. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "falling-blocks",
+   "name": "Falling Blocks",
+   "description": "Stack them, clear the rows. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "beat-machine",
+   "name": "Beat Machine",
+   "description": "A 16-step drum sequencer. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "dj-pads",
+   "name": "DJ Pads",
+   "description": "Sixteen pads, sixteen sounds. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "piano-mini",
+   "name": "Piano Mini",
+   "description": "Two octaves under your fingers. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "plinko-drop",
+   "name": "Plinko Drop",
+   "description": "Drop the puck, ride the pegs. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "pinball-mini",
+   "name": "Pinball Mini",
+   "description": "Flippers up. Ball alive. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "mini-golf",
+   "name": "Mini Golf",
+   "description": "Drag to aim, sink it in six. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "bowling-mini",
+   "name": "Bowling Mini",
+   "description": "Aim, curve, ten frames in one. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "archery",
+   "name": "Archery",
+   "description": "Wind, aim, release. Ten arrows. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "basketball-shots",
+   "name": "Basketball Shots",
+   "description": "Swipe the arc, beat the clock. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "soccer-penalty",
+   "name": "Penalty Kicks",
+   "description": "Pick a corner. Beat the keeper. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "racing-mini",
+   "name": "Racing Mini",
+   "description": "Top-down laps. Hit the apex. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "orbit-dodge",
+   "name": "Orbit Dodge",
+   "description": "Ride the ring, dodge the debris. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "zigzag-line",
+   "name": "Zigzag Line",
+   "description": "Stay on the wire. Tap to flip. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "curling-mini",
+   "name": "Curling Mini",
+   "description": "One stone, button is worth fifty. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "darts-cricket",
+   "name": "Darts 501",
+   "description": "Three darts a turn, down to zero. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "skee-ball",
+   "name": "Skee-Ball",
+   "description": "Nine balls, rings of points. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "field-goal",
+   "name": "Field Goal Kicks",
+   "description": "Wind, angle, uprights. Ten kicks. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "ski-jump",
+   "name": "Ski Jump",
+   "description": "Time the takeoff, hold the landing. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "drag-racing",
+   "name": "Drag Racing",
+   "description": "Shift at the redline, not past it. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "skeet-shoot",
+   "name": "Skeet Shoot",
+   "description": "Lead the clay, not the past. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "duck-hunt",
+   "name": "Duck Hunt",
+   "description": "Forty-five seconds of flying targets. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "balloon-pop",
+   "name": "Balloon Pop",
+   "description": "Pop fifty before they float away. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "fruit-slice",
+   "name": "Fruit Slice",
+   "description": "Slice the fruit, skip the bombs. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "bubble-shooter",
+   "name": "Bubble Shooter",
+   "description": "Match three to drop the cluster. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "match-three",
+   "name": "Match Three",
+   "description": "Swap neighbours, line up three. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "centipede",
+   "name": "Centipede",
+   "description": "Shrooms, segments, one ship. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "helicopter",
+   "name": "Helicopter",
+   "description": "Hold to rise, thread the cave. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "jetpack-run",
+   "name": "Jetpack Run",
+   "description": "Burst over the zappers. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "slalom-ski",
+   "name": "Slalom Ski",
+   "description": "Thread every gate down the hill. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "braille-translator",
+   "name": "Braille Translator",
+   "description": "Type words, read them in braille dots. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "chinese-zodiac",
+   "name": "Chinese Zodiac",
+   "description": "Your animal, element and polarity. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "birthstone-finder",
+   "name": "Birthstone Finder",
+   "description": "The stone for every birth month. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "capo-transposer",
+   "name": "Capo Transposer",
+   "description": "Shapes here, sounding key there. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "workout-generator",
+   "name": "Workout Generator",
+   "description": "A fresh circuit every tap. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "white-noise",
+   "name": "White Noise Mixer",
+   "description": "White, pink and brown noise, your blend. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "ev-charge-cost",
+   "name": "EV Charge Cost",
+   "description": "What a charge really costs. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "screen-size-compare",
+   "name": "Screen Size Compare",
+   "description": "Two screens, side by side. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "body-fat-navy",
+   "name": "Body Fat Navy",
+   "description": "The tape-measure estimate. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "meeting-time-planner",
+   "name": "Meeting Time Planner",
+   "description": "Find the overlap across time zones. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "csv-to-json",
+   "name": "CSV to JSON",
+   "description": "Paste rows, get clean JSON. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "color-namer",
+   "name": "Color Namer",
+   "description": "The closest name for any hex. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "hiking-time",
+   "name": "Hiking Time",
+   "description": "Naismith's rule for the trail. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "bike-gear-inches",
+   "name": "Bike Gear Inches",
+   "description": "How hard is that gear, really? Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "climbing-grades",
+   "name": "Climbing Grade Converter",
+   "description": "YDS, French, UIAA and boulder, one table. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "tea-timer",
+   "name": "Tea Timer",
+   "description": "Right heat, right steep, every cup. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "bread-hydration",
+   "name": "Bread Hydration",
+   "description": "Baker's percentages, done for you. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "steak-time",
+   "name": "Steak Time",
+   "description": "Thickness plus doneness, pan times. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "turkey-time",
+   "name": "Turkey Time",
+   "description": "How long in the oven, unstuffed or stuffed. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "tile-calculator",
+   "name": "Tile Calculator",
+   "description": "Tiles and boxes for the job. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "aquarium-stocking",
+   "name": "Aquarium Stocking",
+   "description": "How much fish fits the tank. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "shoe-size",
+   "name": "Shoe Size Converter",
+   "description": "US, UK, EU and centimetres. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "ring-size",
+   "name": "Ring Size",
+   "description": "Circumference to any sizing system. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "baby-gender-old-wives",
+   "name": "Old Wives Gender Quiz",
+   "description": "Five questions, one playful guess. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "biorhythm",
+   "name": "Biorhythm",
+   "description": "Your three cycles, charted today. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "love-calculator",
+   "name": "Love Calculator",
+   "description": "Two names, one silly percentage. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "fortune-cookie",
+   "name": "Fortune Cookie",
+   "description": "Crack one open. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "draft-order",
+   "name": "Draft Order Maker",
+   "description": "Random snake-draft order, fair for all. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "tournament-bracket",
+   "name": "Tournament Bracket",
+   "description": "Names in, single-elim bracket out. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "score-keeper",
+   "name": "Score Keeper",
+   "description": "Points for every player, one page. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "elo-calculator",
+   "name": "Elo Calculator",
+   "description": "New ratings after a match. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "mtg-life-counter",
+   "name": "Life Counter",
+   "description": "Two players, twenty life each. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "dnd-initiative",
+   "name": "Initiative Tracker",
+   "description": "Roll order, kept for the table. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "mood-tracker",
+   "name": "Mood Tracker",
+   "description": "One tap a day, watch the pattern. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "journal-prompt",
+   "name": "Journal Prompt",
+   "description": "One honest question at a time. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "eye-rest-timer",
+   "name": "20-20-20 Timer",
+   "description": "Every 20 minutes, look far for 20. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "stretch-routine",
+   "name": "Desk Stretch Routine",
+   "description": "Eight moves, four minutes, at your desk. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "rest-timer",
+   "name": "Gym Rest Timer",
+   "description": "Between sets, on the clock. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "chord-progression",
+   "name": "Chord Progression",
+   "description": "Classic progressions in any key. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "guitar-tuner",
+   "name": "Guitar Tuner Tones",
+   "description": "Reference tones for all six strings. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "instrument-transpose",
+   "name": "Instrument Transposer",
+   "description": "Written note to concert pitch. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "user-agent",
+   "name": "User Agent Reader",
+   "description": "What your browser says it is. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "barcode-generator",
+   "name": "Code 39 Barcode",
+   "description": "Type text, get a scannable barcode. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "epoch-converter",
+   "name": "Epoch Converter",
+   "description": "Unix seconds to dates and back. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "week-number",
+   "name": "Week Number",
+   "description": "ISO week and day of the year. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Math and units"
+  },
+  {
+   "slug": "business-days",
+   "name": "Business Days Counter",
+   "description": "Workdays between two dates. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "half-birthday",
+   "name": "Half Birthday",
+   "description": "The excuse to celebrate twice. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "zodiac-sign",
+   "name": "Zodiac Sign",
+   "description": "Your Western sign from your birthday. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "rent-afford",
+   "name": "Rent Affordability",
+   "description": "The 30 percent rule, applied. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "hash-generator",
+   "name": "Hash Generator",
+   "description": "SHA-1, SHA-256 and SHA-512 of anything. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "luhn-check",
+   "name": "Card Number Checker",
+   "description": "Luhn-valid or not, instantly. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Money and business"
+  },
+  {
+   "slug": "isbn-validator",
+   "name": "ISBN Validator",
+   "description": "ISBN-10 and ISBN-13, checked. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "moving-checklist",
+   "name": "Moving Checklist",
+   "description": "The whole move, box by box. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
+  },
+  {
+   "slug": "meta-tag-generator",
+   "name": "Meta Tag Generator",
+   "description": "Title and description in, tags out. Free, in your browser, nothing saved.",
+   "added": "2026-12-08",
+   "category": "Other"
   }
  ]
 }
