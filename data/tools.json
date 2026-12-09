@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "count": 1926,
+ "updated": "2026-12-09",
+ "count": 2024,
  "tools": [
   {
    "slug": "age",
@@ -13483,6 +13483,692 @@
    "description": "Title and description in, tags out. Free, in your browser, nothing saved.",
    "added": "2026-12-08",
    "category": "Other"
+  },
+  {
+   "slug": "cup-shuffle",
+   "name": "Cup Shuffle",
+   "description": "Watch the ball, then pick the cup. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "water-jug",
+   "name": "Water Jug",
+   "description": "Fill, pour, empty. Measure the target exactly. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "river-crossing",
+   "name": "River Crossing",
+   "description": "Wolf, goat and cabbage: get them all across. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "snap-card",
+   "name": "Snap",
+   "description": "Tap Snap on a match. Never on a fake. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "odd-coin-weighing",
+   "name": "Odd Coin Out",
+   "description": "Eight coins, one heavier, three weighings. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "pizza-dough-calculator",
+   "name": "Pizza Dough Calculator",
+   "description": "Flour, water, salt and yeast by baker's percentage. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "turkey-thaw-time",
+   "name": "Turkey Thaw Time",
+   "description": "How many days or hours to thaw a frozen turkey safely. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "air-fryer-conversion",
+   "name": "Air Fryer Converter",
+   "description": "Turn any oven recipe into air fryer temperature and time. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "rice-water-ratio",
+   "name": "Rice to Water Ratio",
+   "description": "Water for the rice you are cooking, by type. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "cake-servings",
+   "name": "Cake Pan Servings",
+   "description": "How many slices a round cake pan gives. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "ffmi-calculator",
+   "name": "FFMI Calculator",
+   "description": "Fat free mass index from weight, height and body fat. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "ceiling-fan-size",
+   "name": "Ceiling Fan Size",
+   "description": "Blade span that suits your room. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "christmas-lights-calculator",
+   "name": "Christmas Light Count",
+   "description": "Lights and strands for your tree height. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "pool-fill-time",
+   "name": "Pool Fill Time",
+   "description": "Hours to fill a pool from a garden hose. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "lawn-mowing-time",
+   "name": "Lawn Mow Time",
+   "description": "How long a lawn takes at your mower width and pace. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "coffee-cost-per-cup",
+   "name": "Coffee Cost per Cup",
+   "description": "What a cup costs from the bag you bought. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "ohms-law-calc",
+   "name": "Ohm's Law Calculator",
+   "description": "Current and power from voltage and resistance. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "stair-step-calc",
+   "name": "Stair Step Calculator",
+   "description": "Number of steps and riser height for a total rise. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "sunscreen-amount",
+   "name": "Sunscreen Amount",
+   "description": "How much sunscreen a full body application takes. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "pig-dice",
+   "name": "Pig Dice",
+   "description": "Roll, bank, or bust. First to 100 wins. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "series-next",
+   "name": "What Comes Next",
+   "description": "Spot the pattern. Pick the next number. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "operation-chain",
+   "name": "Operation Chain",
+   "description": "Start at 7. Double it, minus 3. Where are you? Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "pasta-portions",
+   "name": "Pasta Portions",
+   "description": "How much pasta to cook for your table. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "slow-cooker-conversion",
+   "name": "Slow Cooker Conversion",
+   "description": "Oven recipe time to slow cooker low and high hours. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "microwave-time-adjuster",
+   "name": "Microwave Time Adjuster",
+   "description": "Recipe wattage to your wattage, timed. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "yeast-converter",
+   "name": "Yeast Converter",
+   "description": "Fresh, active dry and instant yeast, swapped. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "pancake-batter",
+   "name": "Pancake Batter",
+   "description": "Batter scaled to the number of people. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "pond-liner-size",
+   "name": "Pond Liner Size",
+   "description": "The liner you need for your pond. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "candle-burn-time",
+   "name": "Candle Burn Time",
+   "description": "Wax weight to hours of light. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "gift-wrap-paper",
+   "name": "Gift Wrap Size",
+   "description": "Paper size to cover a box. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "ornament-count",
+   "name": "Ornament Count",
+   "description": "Tree height to ornaments. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "raised-bed-planks",
+   "name": "Raised Bed Planks",
+   "description": "Boards and screws for a raised garden bed. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "backyard-eggs",
+   "name": "Backyard Eggs",
+   "description": "How many hens for the eggs you want. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "litter-box-count",
+   "name": "Litter Box Count",
+   "description": "One per cat, plus one. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "cross-stitch-size",
+   "name": "Cross Stitch Size",
+   "description": "Finished size and fabric needed. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "cholesterol-ratio",
+   "name": "Cholesterol Ratios",
+   "description": "Total to HDL and LDL to HDL ratios. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "sugar-teaspoons",
+   "name": "Sugar Teaspoons",
+   "description": "Label grams of sugar as teaspoons. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "blood-donation-wait",
+   "name": "Blood Donation Wait",
+   "description": "Next date you can donate again. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "pregnancy-due-date",
+   "name": "Due Date Calculator",
+   "description": "Forty weeks from the last period. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "rockport-walk-test",
+   "name": "Rockport Walk Test",
+   "description": "Estimated VO2 max from a one mile walk. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "bp-category",
+   "name": "Blood Pressure Category",
+   "description": "Where a reading sits on the AHA chart. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "thermostat-savings",
+   "name": "Thermostat Savings",
+   "description": "What turning it down saves on heating. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "podcast-speed-time",
+   "name": "Podcast Speed Time",
+   "description": "How long an episode takes at faster speeds. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "movie-marathon-length",
+   "name": "Marathon Length",
+   "description": "Total time for a binge, breaks included. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "anniversary-gifts",
+   "name": "Anniversary Gifts",
+   "description": "Traditional gift for each year. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "string-similarity",
+   "name": "String Similarity",
+   "description": "How alike two texts are, by edit distance. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "url-parser",
+   "name": "URL Parser",
+   "description": "Every part of a URL, labelled. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "random-number-generator",
+   "name": "Random Number Generator",
+   "description": "Any range, as many as you want, unique if you like. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "treasure-grid",
+   "name": "Treasure Grid",
+   "description": "Warmer, colder. Find the treasure. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "colour-mix-lab",
+   "name": "Colour Mix Lab",
+   "description": "Mix red, green and blue to match the swatch. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "scale-balance",
+   "name": "Scale Balance",
+   "description": "Pick weights to balance the scale. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "number-pyramid",
+   "name": "Number Pyramid",
+   "description": "Each brick is the sum of the two below. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "bingo-mini",
+   "name": "Bingo Mini",
+   "description": "Numbers get called. Five in a row wins. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "chopsticks-game",
+   "name": "Chopsticks",
+   "description": "Add fingers to knock the other side out. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "fiber-goal",
+   "name": "Fibre Goal",
+   "description": "Daily fibre in grams for your calories. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "seed-starting-dates",
+   "name": "Seed Starting Dates",
+   "description": "Count back from your last frost date. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "wood-weight",
+   "name": "Wood Weight",
+   "description": "What a board weighs, by species. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "internet-speed-needed",
+   "name": "Internet Speed Needed",
+   "description": "Devices and habits to a plan in Mbps. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "quilt-fabric-calculator",
+   "name": "Quilt Fabric",
+   "description": "Block count and backing yardage. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "ev-vs-gas-annual",
+   "name": "EV vs Gas Annual Cost",
+   "description": "A year of driving, both ways. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "reading-goal-pages",
+   "name": "Reading Goal Pages",
+   "description": "Pages per day to finish a book on time. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "water-intake-goal",
+   "name": "Water Intake Goal",
+   "description": "A daily water target and bottle refills. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "dad-jokes",
+   "name": "Dad Jokes",
+   "description": "Groan-worthy, on tap. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "would-you-rather",
+   "name": "Would You Rather",
+   "description": "Two choices. Pick one. Defend it. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "charades-generator",
+   "name": "Charades Generator",
+   "description": "Words to act out, with a round timer. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "laundry-detergent-loads",
+   "name": "Laundry Detergent Loads",
+   "description": "How many loads a bottle gives. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "dog-food-days",
+   "name": "Dog Food Days",
+   "description": "How long a bag lasts. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "cat-food-monthly-cost",
+   "name": "Cat Food Monthly Cost",
+   "description": "What canned food costs per month. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "photo-storage-count",
+   "name": "Photo Storage Count",
+   "description": "How many photos fit on your storage. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "screen-ppi",
+   "name": "Screen PPI",
+   "description": "Pixel density from resolution and size. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "recipe-cost-per-serving",
+   "name": "Recipe Cost per Serving",
+   "description": "Total cost to cost per plate. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "fridge-power-cost",
+   "name": "Fridge Power Cost",
+   "description": "A year of running your fridge. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "led-bulb-savings",
+   "name": "LED Bulb Savings",
+   "description": "What swapping a bulb saves in a year. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "paper-stack-height",
+   "name": "Paper Stack Height",
+   "description": "How tall a pile of sheets is. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "egg-dozens",
+   "name": "Egg Dozens",
+   "description": "Eggs as dozens and left over. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "lifetime-heartbeats",
+   "name": "Lifetime Heartbeats",
+   "description": "Beats so far, at your resting rate. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "walking-calories",
+   "name": "Walking Calories",
+   "description": "Calories burned on a walk. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "bookshelf-capacity",
+   "name": "Bookshelf Capacity",
+   "description": "How many books a shelf holds. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "wine-for-party",
+   "name": "Wine for a Party",
+   "description": "Bottles for your guests and hours. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "coffee-for-crowd",
+   "name": "Coffee for a Crowd",
+   "description": "Grounds and water for many cups. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "ice-for-party",
+   "name": "Ice for a Party",
+   "description": "Pounds of ice for your guests. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "tablecloth-size",
+   "name": "Tablecloth Size",
+   "description": "Cloth size for a table and drop. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "flour-to-loaves",
+   "name": "Flour to Loaves",
+   "description": "How many loaves a bag of flour makes. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "sandwiches-from-loaf",
+   "name": "Sandwiches from a Loaf",
+   "description": "Sandwiches in a sliced loaf. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "coin-roll-value",
+   "name": "Coin Roll Value",
+   "description": "Value of your rolled coins. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Math and units"
+  },
+  {
+   "slug": "picture-mat-opening",
+   "name": "Picture Mat Opening",
+   "description": "Window size inside a frame mat. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "picture-hanging-gap",
+   "name": "Picture Hanging Gap",
+   "description": "Even gaps for pictures on a wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "garden-plant-count",
+   "name": "Garden Plant Count",
+   "description": "Plants for a row at a given spacing. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "bulb-count",
+   "name": "Bulb Count",
+   "description": "Bulbs to fill a bed at a given spacing. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "pet-water-needs",
+   "name": "Dog Water Needs",
+   "description": "Daily water for a dog by weight. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "taco-night-amounts",
+   "name": "Taco Night Amounts",
+   "description": "Tortillas and meat for a taco night. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "book-reading-time",
+   "name": "Book Reading Time",
+   "description": "How long a book takes at your speed. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "daily-habit-cost",
+   "name": "Daily Habit Cost",
+   "description": "What a daily purchase adds up to. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Money and business"
+  },
+  {
+   "slug": "tea-leaves-amount",
+   "name": "Tea Leaves Amount",
+   "description": "Loose tea for a pot or mug. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "oatmeal-batch",
+   "name": "Oatmeal Batch",
+   "description": "Oats and liquid for your bowls. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Other"
+  },
+  {
+   "slug": "sleep-years-lifetime",
+   "name": "Sleep Years Lifetime",
+   "description": "Years of life you spend asleep. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "screen-time-lifetime",
+   "name": "Screen Time Lifetime",
+   "description": "Years of waking life on screens. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "cookie-dough-batches",
+   "name": "Cookie Dough Batches",
+   "description": "Batches to make for the cookies you want. Free, in your browser, nothing saved.",
+   "added": "2026-12-09",
+   "category": "Home and travel"
   }
  ]
 }
