@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10",
- "count": 2134,
+ "updated": "2026-12-11",
+ "count": 2242,
  "tools": [
   {
    "slug": "age",
@@ -14939,6 +14939,762 @@
    "description": "Servings from tier sizes. Free, in your browser, nothing saved.",
    "added": "2026-12-10",
    "category": "Other"
+  },
+  {
+   "slug": "rent-vs-buy",
+   "name": "Rent vs Buy",
+   "description": "Compare the cost of renting and buying over time. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Money and business"
+  },
+  {
+   "slug": "lease-vs-buy-car",
+   "name": "Lease vs Buy a Car",
+   "description": "Three years of leasing vs buying. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "phone-upgrade-cycle",
+   "name": "Phone Upgrade Cycle",
+   "description": "What your phone costs per month you keep it. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Money and business"
+  },
+  {
+   "slug": "garage-sale-pricing",
+   "name": "Garage Sale Pricing",
+   "description": "A rule of thumb for second-hand prices. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Money and business"
+  },
+  {
+   "slug": "babysitting-rate",
+   "name": "Babysitting Pay",
+   "description": "A fair rate for the evening. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Money and business"
+  },
+  {
+   "slug": "allowance-saver",
+   "name": "Allowance Savings Goal",
+   "description": "Weeks to reach a savings goal. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Money and business"
+  },
+  {
+   "slug": "braking-distance",
+   "name": "Braking Distance",
+   "description": "Thinking plus braking distance by speed. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "following-distance",
+   "name": "Following Distance",
+   "description": "The gap to leave ahead of you. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "boat-fuel-range",
+   "name": "Boat Fuel Range",
+   "description": "How far your tank takes you. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "generator-run-time",
+   "name": "Generator Run Time",
+   "description": "Hours of power from a tank of fuel. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "campfire-wood-bundles",
+   "name": "Campfire Wood",
+   "description": "Bundles for your trip. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "cooler-ice-days",
+   "name": "Cooler Ice",
+   "description": "How much ice and how long it lasts. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "hammock-hang-distance",
+   "name": "Hammock Hang",
+   "description": "Where to put the straps. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "tent-size-people",
+   "name": "Tent Size",
+   "description": "Floor space for your group. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "backpack-weight-check",
+   "name": "Backpack Weight Check",
+   "description": "Is your pack too heavy? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "hiking-water-liters",
+   "name": "Hiking Water",
+   "description": "Litres to carry for a hike. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "ski-length-calculator",
+   "name": "Ski Length",
+   "description": "A starting ski length for you. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "bike-tire-pressure",
+   "name": "Bike Tyre Pressure",
+   "description": "A starting pressure for your tyres. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "hat-size-measure",
+   "name": "Hat Size",
+   "description": "Your head measurement as a hat size. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "belt-size-waist",
+   "name": "Belt Size",
+   "description": "Belt size from your waist. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "puppy-weight-predictor",
+   "name": "Puppy Adult Weight",
+   "description": "A rough guess at your puppy's grown size. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "moving-boxes-estimator",
+   "name": "Moving Boxes",
+   "description": "How many boxes your move needs. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "dishwasher-vs-handwash",
+   "name": "Dishwasher vs Handwash",
+   "description": "Which way of washing costs less? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Money and business"
+  },
+  {
+   "slug": "kayak-paddle-length",
+   "name": "Kayak Paddle Length",
+   "description": "The right paddle for you and your kayak. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "attic-vent-area",
+   "name": "Attic Ventilation",
+   "description": "Vent area for your attic. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Math and units"
+  },
+  {
+   "slug": "driveway-sealer",
+   "name": "Driveway Sealer",
+   "description": "Buckets of sealer for your driveway. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "deck-stain-gallons",
+   "name": "Deck Stain",
+   "description": "Stain for your deck. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "baluster-count",
+   "name": "Baluster Count",
+   "description": "Balusters for a railing. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "smoke-detector-placement",
+   "name": "Smoke Detector Count",
+   "description": "How many alarms your home needs. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "fire-extinguisher-size",
+   "name": "Fire Extinguishers",
+   "description": "Extinguishers for your home. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Other"
+  },
+  {
+   "slug": "ocean-quiz",
+   "name": "Ocean Quiz",
+   "description": "How well do you know the oceans? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "river-quiz",
+   "name": "World Rivers Quiz",
+   "description": "Match the river to the fact. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "mountain-quiz",
+   "name": "Mountain Quiz",
+   "description": "Peaks and ranges of the world. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "lake-quiz",
+   "name": "Lake Quiz",
+   "description": "The world's great lakes. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "greek-gods-quiz",
+   "name": "Greek Gods Quiz",
+   "description": "Match the god to their domain. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "norse-gods-quiz",
+   "name": "Norse Gods Quiz",
+   "description": "Match the Norse god to their domain. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "planet-moons-quiz",
+   "name": "Moons of the Planets",
+   "description": "Match the moon to its fame. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "instrument-family-quiz",
+   "name": "Instrument Families",
+   "description": "Strings, brass, woodwind or percussion? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "chess-piece-moves-quiz",
+   "name": "Chess Moves Quiz",
+   "description": "Which piece matches the move? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "vitamin-names-quiz",
+   "name": "Vitamin Names Quiz",
+   "description": "The chemical names behind the letters. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "state-nicknames-quiz",
+   "name": "State Nicknames Quiz",
+   "description": "Match the state to its nickname. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "phobia-quiz",
+   "name": "Phobia Quiz",
+   "description": "Match the fear to its name. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "book-author-quiz",
+   "name": "Book Author Quiz",
+   "description": "Match the book to its author. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "movie-year-quiz",
+   "name": "Movie Year Quiz",
+   "description": "Pick the year the film came out. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "invention-year-quiz",
+   "name": "Invention Year Quiz",
+   "description": "When did it arrive? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "science-laws-quiz",
+   "name": "Science Laws Quiz",
+   "description": "Who or what is behind the law? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "math-symbols-quiz",
+   "name": "Maths Symbols Quiz",
+   "description": "What does the symbol mean? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Math and units"
+  },
+  {
+   "slug": "olympic-hosts-quiz",
+   "name": "Olympic Hosts Quiz",
+   "description": "Match the Games to the host city. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "world-cup-hosts-quiz",
+   "name": "World Cup Hosts Quiz",
+   "description": "Match the men's World Cup to the host. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "coffee-drinks-quiz",
+   "name": "Coffee Drinks Quiz",
+   "description": "Match the drink to what is in it. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Money and business"
+  },
+  {
+   "slug": "cheese-country-quiz",
+   "name": "Cheese Country Quiz",
+   "description": "Where does the cheese come from? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "pasta-shapes-quiz",
+   "name": "Pasta Shapes Quiz",
+   "description": "Match the description to the pasta. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bread-country-quiz",
+   "name": "Bread Country Quiz",
+   "description": "Where is the bread from? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "spice-origin-quiz",
+   "name": "Spice Origin Quiz",
+   "description": "Where the spice first grew. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "currency-symbol-quiz",
+   "name": "Currency Symbols Quiz",
+   "description": "Match the symbol to the money. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Money and business"
+  },
+  {
+   "slug": "car-brand-country-quiz",
+   "name": "Car Brand Countries",
+   "description": "Where the car brand is from. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "dinosaur-names-quiz",
+   "name": "Dinosaur Names Quiz",
+   "description": "What the dinosaur's name means. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "constellation-quiz",
+   "name": "Constellation Quiz",
+   "description": "Match the figure to the constellation. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cloud-types-quiz",
+   "name": "Cloud Types Quiz",
+   "description": "Read the sky. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "rock-types-quiz",
+   "name": "Rock Types Quiz",
+   "description": "Igneous, sedimentary or metamorphic? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "gemstone-colors-quiz",
+   "name": "Gemstone Colours Quiz",
+   "description": "The classic colour of each gem. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "horse-gaits-quiz",
+   "name": "Horse Gaits Quiz",
+   "description": "Match the gait to its beat. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "art-style-quiz",
+   "name": "Art Movements Quiz",
+   "description": "Match the artist to the movement. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "state-birds-quiz",
+   "name": "State Birds Quiz",
+   "description": "Match the state to its bird. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "famous-ships-quiz",
+   "name": "Famous Ships Quiz",
+   "description": "Match the description to the ship. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "desert-quiz",
+   "name": "Desert Quiz",
+   "description": "The world's dry places. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "waterfall-quiz",
+   "name": "Waterfall Quiz",
+   "description": "The world's falling water. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "volcano-quiz",
+   "name": "Volcano Quiz",
+   "description": "Fire mountains of the world. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "island-quiz",
+   "name": "Island Quiz",
+   "description": "Islands of the world. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "tree-quiz",
+   "name": "Tree Quiz",
+   "description": "Record-breaking trees. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "flower-quiz",
+   "name": "Flower Quiz",
+   "description": "Blooms and their facts. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "fruit-quiz",
+   "name": "Fruit Quiz",
+   "description": "Odd but true fruit facts. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "vegetable-quiz",
+   "name": "Vegetable Quiz",
+   "description": "Botany surprises from the garden. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "composer-quiz",
+   "name": "Composer Quiz",
+   "description": "Match the work to the composer. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "poet-quiz",
+   "name": "Poet Quiz",
+   "description": "Match the poem to the poet. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "myth-creatures-quiz",
+   "name": "Mythical Creatures Quiz",
+   "description": "Match the creature to its legend. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "fairy-tale-quiz",
+   "name": "Fairy Tale Quiz",
+   "description": "Match the tale to the detail. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "landmark-quiz",
+   "name": "Landmark Quiz",
+   "description": "Match the landmark to its city. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bridge-quiz",
+   "name": "Famous Bridges Quiz",
+   "description": "Match the bridge to its water or city. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "space-firsts-quiz",
+   "name": "Space Firsts Quiz",
+   "description": "Firsts in spaceflight. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "astronaut-quiz",
+   "name": "Astronaut Quiz",
+   "description": "Name the astronaut. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "mathematician-quiz",
+   "name": "Mathematicians Quiz",
+   "description": "Match the name to the idea. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Math and units"
+  },
+  {
+   "slug": "science-units-quiz",
+   "name": "Science Units Quiz",
+   "description": "What does the unit measure? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Math and units"
+  },
+  {
+   "slug": "weather-terms-quiz",
+   "name": "Weather Terms Quiz",
+   "description": "Match the term to the meaning. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "geology-eras-quiz",
+   "name": "Geology Quiz",
+   "description": "Ages of the Earth. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "dino-periods-quiz",
+   "name": "Dinosaur Periods Quiz",
+   "description": "Which period did it live in? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "shark-quiz",
+   "name": "Shark Quiz",
+   "description": "Facts about sharks. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "whale-quiz",
+   "name": "Whale Quiz",
+   "description": "Facts about whales. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bird-quiz",
+   "name": "Bird Quiz",
+   "description": "Record-setting birds. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "insect-quiz",
+   "name": "Insect Quiz",
+   "description": "Small but mighty. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "reptile-quiz",
+   "name": "Reptile Quiz",
+   "description": "Cold-blooded records. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cat-breeds-quiz",
+   "name": "Cat Breeds Quiz",
+   "description": "Match the breed to its look. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "farm-terms-quiz",
+   "name": "Farm Terms Quiz",
+   "description": "Match the animal term. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "wine-grapes-quiz",
+   "name": "Wine Grapes Quiz",
+   "description": "Match the grape to the style. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "beer-styles-quiz",
+   "name": "Beer Styles Quiz",
+   "description": "Match the style to the description. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "tea-types-quiz",
+   "name": "Tea Types Quiz",
+   "description": "Match the tea to its style. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cocktail-quiz",
+   "name": "Cocktail Quiz",
+   "description": "Match the cocktail to its main spirit. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "kitchen-tools-quiz",
+   "name": "Kitchen Tools Quiz",
+   "description": "Match the tool to its job. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "yoga-poses-quiz",
+   "name": "Yoga Poses Quiz",
+   "description": "Match the Sanskrit name. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "muscle-quiz",
+   "name": "Muscle Quiz",
+   "description": "Match the muscle to its job. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "organ-quiz",
+   "name": "Organ Quiz",
+   "description": "Facts about your organs. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "former-capitals-quiz",
+   "name": "Former Capitals Quiz",
+   "description": "Match the country to its former capital. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "country-shapes-quiz",
+   "name": "Country Shapes Quiz",
+   "description": "Match the shape to the country. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "borders-quiz",
+   "name": "Borders Quiz",
+   "description": "How well do you know neighbours? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "city-nicknames-quiz",
+   "name": "City Nicknames Quiz",
+   "description": "Match the city to its nickname. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "sport-scoring-quiz",
+   "name": "Sport Scoring Quiz",
+   "description": "How many points? Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "dance-styles-quiz",
+   "name": "Dance Styles Quiz",
+   "description": "Where the dance began. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "musical-terms-quiz",
+   "name": "Musical Terms Quiz",
+   "description": "Match the term to the meaning. Free, in your browser, nothing saved.",
+   "added": "2026-12-11",
+   "category": "Study and learning"
   }
  ]
 }
