@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11",
- "count": 2242,
+ "updated": "2026-12-12",
+ "count": 2352,
  "tools": [
   {
    "slug": "age",
@@ -15694,6 +15694,776 @@
    "name": "Musical Terms Quiz",
    "description": "Match the term to the meaning. Free, in your browser, nothing saved.",
    "added": "2026-12-11",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "concrete-slab",
+   "name": "Concrete Slab Calculator",
+   "description": "Cubic yards and 80-pound bag count for a concrete slab from length, width and thickness. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "mulch-calculator",
+   "name": "Mulch Calculator",
+   "description": "How much mulch you need from bed length, width and depth, in cubic yards and 2 cu ft bags. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "paint-coverage",
+   "name": "Paint Coverage Calculator",
+   "description": "Gallons of paint from wall area, coats and coverage per gallon. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "wallpaper-calculator",
+   "name": "Wallpaper Calculator",
+   "description": "Double rolls of wallpaper from wall area, roll coverage and pattern-match waste. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "flooring-calculator",
+   "name": "Flooring Calculator",
+   "description": "Flooring boxes from room dimensions, waste allowance and box coverage. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "deck-boards",
+   "name": "Deck Board Calculator",
+   "description": "Decking board count and linear feet from deck size, board width and gap. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "gravel-calculator",
+   "name": "Gravel Calculator",
+   "description": "Cubic yards and tons of gravel from area dimensions and depth. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "brick-calculator",
+   "name": "Brick Calculator",
+   "description": "Brick count from wall dimensions and bricks per square foot, with 5% waste. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "fence-posts",
+   "name": "Fence Post Calculator",
+   "description": "Fence post count from fence length and post spacing. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "stair-calculator",
+   "name": "Stair Calculator",
+   "description": "Riser count, actual riser height and total run from total rise and target riser. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "roof-pitch",
+   "name": "Roof Pitch Calculator",
+   "description": "Roof pitch as x:12, angle in degrees and slope factor from rise and run. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "drywall-calculator",
+   "name": "Drywall Calculator",
+   "description": "Drywall sheet count from wall area and sheet coverage, with 10% waste. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "aquarium-volume",
+   "name": "Aquarium Volume Calculator",
+   "description": "Aquarium gallons and liters from inside length, width and height in inches. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "pond-volume",
+   "name": "Pond Volume Calculator",
+   "description": "Pond gallons from length, width and average depth in feet. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "rain-harvest",
+   "name": "Rain Harvest Calculator",
+   "description": "Rainwater gallons collected from roof area and rainfall in inches. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "compost-ratio",
+   "name": "Compost Ratio Calculator",
+   "description": "Pounds of green material to balance brown material at a target carbon-to-nitrogen ratio. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "turkey-thaw",
+   "name": "Turkey Thaw Calculator",
+   "description": "Turkey thawing time in the fridge or in cold water from bird weight. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "pizza-dough",
+   "name": "Pizza Dough Calculator",
+   "description": "Pizza dough ingredients from ball count, ball weight, hydration and salt percentage. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "coffee-ratio",
+   "name": "Coffee Ratio Calculator",
+   "description": "Brew water weight from coffee dose and brew ratio. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "keg-pours",
+   "name": "Keg Pour Calculator",
+   "description": "Number of pours from keg size in gallons and pour size in ounces. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "wine-servings",
+   "name": "Wine Servings Calculator",
+   "description": "Servings of wine from bottle count and pour size. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "caffeine-total",
+   "name": "Caffeine Total Calculator",
+   "description": "Daily caffeine total from coffee and tea servings and their caffeine content. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "macro-split",
+   "name": "Macro Split Calculator",
+   "description": "Daily protein, carb and fat grams from calories and macro percentages. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "protein-target",
+   "name": "Protein Target Calculator",
+   "description": "Daily protein target from body weight and grams per pound, split across meals. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "water-intake",
+   "name": "Water Intake Calculator",
+   "description": "Daily water target from body weight and exercise minutes. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "running-calories",
+   "name": "Running Calorie Calculator",
+   "description": "Calories burned running from body weight and distance. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "rowing-split",
+   "name": "Rowing Split Calculator",
+   "description": "Rowing watts and speed from your 500 m split. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "swim-pace",
+   "name": "Swim Pace Calculator",
+   "description": "Pace per 100 yards or meters from swim distance and time. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "race-predictor",
+   "name": "Race Time Predictor",
+   "description": "Predict a race time at a new distance from a known result using the Riegel formula. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "sleep-cycle",
+   "name": "Sleep Cycle Calculator",
+   "description": "Bedtimes that land between 90-minute sleep cycles from your wake time and time to fall asleep. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "age-in-days",
+   "name": "Age in Days Calculator",
+   "description": "How many days, weeks and hours old you are from your birth date. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "freelance-rate",
+   "name": "Freelance Rate Calculator",
+   "description": "Hourly freelance rate from target salary, expenses, billable weeks and hours. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "overtime-pay",
+   "name": "Overtime Pay Calculator",
+   "description": "Weekly gross pay from hourly rate, regular hours, overtime hours and OT multiplier. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "sales-commission",
+   "name": "Sales Commission Calculator",
+   "description": "Commission and total earnings from sales amount, commission rate and base pay. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "markup-margin",
+   "name": "Markup vs Margin Calculator",
+   "description": "Markup and gross margin percentages from cost and selling price. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "break-even",
+   "name": "Break-Even Calculator",
+   "description": "Break-even units from fixed costs, price per unit and variable cost per unit. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "ad-metrics",
+   "name": "Ad Metrics Calculator",
+   "description": "Click-through rate, cost per click and cost per mille from impressions, clicks and spend. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "car-depreciation",
+   "name": "Car Depreciation Calculator",
+   "description": "Future car value from purchase price, annual depreciation rate and years owned. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "fuel-cost-year",
+   "name": "Fuel Cost per Year",
+   "description": "Annual fuel cost from miles driven, fuel economy and price per gallon. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "ev-charging-cost",
+   "name": "EV Charging Cost Calculator",
+   "description": "Annual EV charging cost from miles, efficiency and electricity rate. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "solar-panels",
+   "name": "Solar Panel Count Calculator",
+   "description": "How many solar panels cover your usage from monthly kWh, sun hours and panel wattage. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "battery-runtime",
+   "name": "Battery Runtime Calculator",
+   "description": "Battery runtime from capacity in watt-hours, load in watts and efficiency. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "led-savings",
+   "name": "LED Savings Calculator",
+   "description": "Annual savings from swapping bulbs to LED, from count, wattages, hours used and power rate. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "btu-calculator",
+   "name": "Air Conditioner BTU Calculator",
+   "description": "Air conditioner BTU estimate from room area, ceiling height and sun exposure. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "cloud-base",
+   "name": "Cloud Base Calculator",
+   "description": "Estimated cloud base height from surface temperature and dew point. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "nd-filter",
+   "name": "ND Filter Calculator",
+   "description": "Shutter speed with a neutral density filter from base shutter and filter stops. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "star-trail",
+   "name": "500 Rule Calculator",
+   "description": "Longest shutter speed before stars trail, from focal length and crop factor. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "print-dpi",
+   "name": "Print DPI Calculator",
+   "description": "Print resolution from pixel dimensions and print width, plus max size at 300 DPI. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "ppi-calculator",
+   "name": "PPI Calculator",
+   "description": "Pixels per inch from screen resolution and diagonal size. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "file-transfer-time",
+   "name": "File Transfer Time Calculator",
+   "description": "Transfer time from file size in GB and connection speed in megabits per second. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "video-bitrate",
+   "name": "Video Bitrate Calculator",
+   "description": "Video bitrate to hit a target file size from duration and size, with audio deducted. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "filament-weight",
+   "name": "Filament Weight Calculator",
+   "description": "3D printing filament weight from length, diameter and material density. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "resin-cost",
+   "name": "Resin Print Cost Calculator",
+   "description": "Resin cost per print from bottle size, bottle price and print volume. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "knitting-gauge",
+   "name": "Knitting Gauge Calculator",
+   "description": "Finished width from stitch count and gauge in stitches per 4 inches. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Other"
+  },
+  {
+   "slug": "yarn-yardage",
+   "name": "Yarn Yardage Calculator",
+   "description": "Yarn needed in yards and skeins from project weight and skein specs. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "dinosaur-quiz",
+   "name": "Dinosaur Quiz",
+   "description": "Dinosaur trivia: names, eras and record holders. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "planet-quiz",
+   "name": "Planet Quiz",
+   "description": "Planet trivia: sizes, moons, rings and records in our solar system. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "element-quiz",
+   "name": "Element Quiz",
+   "description": "Name the chemical element from its clue. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "mammal-quiz",
+   "name": "Mammal Quiz",
+   "description": "Mammal trivia: biggest, fastest, strangest. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "flag-colors-quiz",
+   "name": "Flag Colors Quiz",
+   "description": "Flag trivia: which country flies these colors. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "olympics-quiz",
+   "name": "Olympics Quiz",
+   "description": "Olympics trivia: hosts, records and symbols. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "world-cup-quiz",
+   "name": "World Cup Quiz",
+   "description": "FIFA World Cup trivia: winners, hosts and legends. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "tennis-quiz",
+   "name": "Tennis Quiz",
+   "description": "Tennis trivia: slams, surfaces and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "basketball-quiz",
+   "name": "Basketball Quiz",
+   "description": "Basketball trivia: NBA records, teams and legends. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "baseball-quiz",
+   "name": "Baseball Quiz",
+   "description": "Baseball trivia: MLB records and legends. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "golf-quiz",
+   "name": "Golf Quiz",
+   "description": "Golf trivia: majors, courses and champions. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "jazz-quiz",
+   "name": "Jazz Quiz",
+   "description": "Jazz trivia: players, albums and styles. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "rock-band-quiz",
+   "name": "Rock Band Quiz",
+   "description": "Rock band trivia: members, albums and anthems. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "painting-quiz",
+   "name": "Painting Quiz",
+   "description": "Match the masterpiece to the painter. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "architecture-quiz",
+   "name": "Architecture Quiz",
+   "description": "Match the landmark building to its city. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "philosopher-quiz",
+   "name": "Philosopher Quiz",
+   "description": "Match the idea or work to the philosopher. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "inventor-quiz",
+   "name": "Inventor Quiz",
+   "description": "Match the invention to the inventor. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "scientist-quiz",
+   "name": "Scientist Quiz",
+   "description": "Match the discovery or theory to the scientist. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "geometry-quiz",
+   "name": "Geometry Quiz",
+   "description": "Geometry trivia: shapes, angles and formulas. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "human-body-quiz",
+   "name": "Human Body Quiz",
+   "description": "Human body trivia: organs, systems and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bone-quiz",
+   "name": "Bone Quiz",
+   "description": "Bone trivia: names and counts of the human skeleton. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "vitamin-quiz",
+   "name": "Vitamin Quiz",
+   "description": "Vitamin trivia: sources and roles. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cloud-quiz",
+   "name": "Cloud Quiz",
+   "description": "Cloud trivia: types and what they bring. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "gemstone-quiz",
+   "name": "Gemstone Quiz",
+   "description": "Gemstone trivia: colors, hardness and birthstones. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "us-state-quiz",
+   "name": "US State Quiz",
+   "description": "US state trivia: nicknames, capitals and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "national-park-quiz",
+   "name": "National Park Quiz",
+   "description": "US national park trivia: firsts, biggests and landmarks. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "wonders-quiz",
+   "name": "Ancient Wonders Quiz",
+   "description": "Ancient wonders trivia: what and where. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "greek-mythology-quiz",
+   "name": "Greek Mythology Quiz",
+   "description": "Greek mythology: gods, heroes and monsters. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "norse-mythology-quiz",
+   "name": "Norse Mythology Quiz",
+   "description": "Norse mythology: gods, realms and Ragnarok. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "shakespeare-quiz",
+   "name": "Shakespeare Quiz",
+   "description": "Match the character or line to the Shakespeare play. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "movie-director-quiz",
+   "name": "Movie Director Quiz",
+   "description": "Match the film to its director. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "space-mission-quiz",
+   "name": "Space Mission Quiz",
+   "description": "Space mission trivia: firsts and famous flights. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "explorer-quiz",
+   "name": "Explorer Quiz",
+   "description": "Explorer trivia: who went where first. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "empire-quiz",
+   "name": "Empire Quiz",
+   "description": "Empire trivia: capitals, founders and extents. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "dog-breed-quiz",
+   "name": "Dog Breed Quiz",
+   "description": "Dog breed trivia: origins and traits. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cat-breed-quiz",
+   "name": "Cat Breed Quiz",
+   "description": "Cat breed trivia: origins and traits. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "snake-quiz",
+   "name": "Snake Quiz",
+   "description": "Snake trivia: record holders and famous species. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "fish-quiz",
+   "name": "Fish Quiz",
+   "description": "Fish trivia: biggest, fastest, deepest. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "rainforest-quiz",
+   "name": "Rainforest Quiz",
+   "description": "Rainforest trivia: layers, rivers and wildlife. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "chemistry-quiz",
+   "name": "Chemistry Quiz",
+   "description": "Chemistry trivia: concepts and constants. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "physics-quiz",
+   "name": "Physics Quiz",
+   "description": "Physics trivia: laws, units and constants. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Math and units"
+  },
+  {
+   "slug": "chess-quiz",
+   "name": "Chess Quiz",
+   "description": "Chess trivia: pieces, moves and champions. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "baking-quiz",
+   "name": "Baking Quiz",
+   "description": "Baking trivia: ingredients, techniques and classics. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cheese-quiz",
+   "name": "Cheese Quiz",
+   "description": "Cheese trivia: origins and styles. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "coffee-quiz",
+   "name": "Coffee Quiz",
+   "description": "Coffee trivia: origins, drinks and brewing. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Money and business"
+  },
+  {
+   "slug": "chocolate-quiz",
+   "name": "Chocolate Quiz",
+   "description": "Chocolate trivia: beans, types and makers. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "broadway-quiz",
+   "name": "Broadway Quiz",
+   "description": "Broadway trivia: shows, songs and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "disney-quiz",
+   "name": "Disney Quiz",
+   "description": "Disney trivia: films, firsts and characters. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "star-wars-quiz",
+   "name": "Star Wars Quiz",
+   "description": "Star Wars trivia: characters, planets and ships. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "minecraft-quiz",
+   "name": "Minecraft Quiz",
+   "description": "Minecraft trivia: mobs, blocks and crafting. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "lego-quiz",
+   "name": "LEGO Quiz",
+   "description": "LEGO trivia: history and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "car-brand-quiz",
+   "name": "Car Brand Quiz",
+   "description": "Car brand trivia: countries and logos. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "castle-quiz",
+   "name": "Castle Quiz",
+   "description": "Castle trivia: famous fortresses and where they stand. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "penguin-quiz",
+   "name": "Penguin Quiz",
+   "description": "Penguin trivia: species and habits. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "periodic-symbols-quiz",
+   "name": "Periodic Symbols Quiz",
+   "description": "Match the chemical symbol to its element. Free, in your browser, nothing saved.",
+   "added": "2026-12-12",
    "category": "Study and learning"
   }
  ]
