@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "count": 2352,
+ "updated": "2026-12-13",
+ "count": 2956,
  "tools": [
   {
    "slug": "age",
@@ -10307,37 +10307,9 @@
    "category": "Other"
   },
   {
-   "slug": "pattern-echo-2x2",
-   "name": "Pattern Echo 2x2",
-   "description": "Memory game: The gentle version on four tiles. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "pattern-echo-4x4",
-   "name": "Pattern Echo 4x4",
-   "description": "Memory game: Sixteen tiles to keep track of. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "pattern-echo-5x5",
-   "name": "Pattern Echo 5x5",
-   "description": "Memory game: Twenty-five tiles. Big memory test. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
    "slug": "reverse-echo-3x3",
    "name": "Reverse Echo 3x3",
    "description": "Memory game: Repeat the pattern backwards. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Writing and text"
-  },
-  {
-   "slug": "reverse-echo-4x4",
-   "name": "Reverse Echo 4x4",
-   "description": "Memory game: Backwards on a big grid. Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Writing and text"
   },
@@ -10461,20 +10433,6 @@
    "category": "Other"
   },
   {
-   "slug": "light-grid-3x3",
-   "name": "Light Grid 3x3",
-   "description": "Puzzle game: Press a tile to flip it and its neighbours. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "light-grid-4x4",
-   "name": "Light Grid 4x4",
-   "description": "Puzzle game: Same rule, sixteen tiles. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
    "slug": "light-grid-5x5",
    "name": "Light Grid 5x5",
    "description": "Puzzle game: The big one. Free, in your browser, nothing saved.",
@@ -10489,23 +10447,9 @@
    "category": "Other"
   },
   {
-   "slug": "diagonal-flip-5x5",
-   "name": "Diagonal Flip 5x5",
-   "description": "Puzzle game: Diagonals on a bigger board. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
    "slug": "ring-flip-4x4",
    "name": "Ring Flip 4x4",
    "description": "Puzzle game: A press flips all eight tiles around it. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "cross-flip-3x3",
-   "name": "Cross Flip 3x3",
-   "description": "Puzzle game: A press flips its whole row and column. Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Other"
   },
@@ -10517,51 +10461,9 @@
    "category": "Other"
   },
   {
-   "slug": "slide-tiles-2x3",
-   "name": "Slide Tiles 2x3",
-   "description": "Puzzle game: Five tiles, one gap. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "slide-tiles-3x3",
-   "name": "Slide Tiles 3x3",
-   "description": "Puzzle game: Eight tiles in order. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "slide-tiles-2x4",
-   "name": "Slide Tiles 2x4",
-   "description": "Puzzle game: Seven tiles on a long board. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "slide-tiles-3x4",
-   "name": "Slide Tiles 3x4",
-   "description": "Puzzle game: Eleven tiles. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
    "slug": "slide-tiles-4x4",
    "name": "Slide Tiles 4x4",
    "description": "Puzzle game: Fifteen tiles, the classic size. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "slide-tiles-2x5",
-   "name": "Slide Tiles 2x5",
-   "description": "Puzzle game: Nine tiles in two rows. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "slide-tiles-3x5",
-   "name": "Slide Tiles 3x5",
-   "description": "Puzzle game: Fourteen tiles, wide board. Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Other"
   },
@@ -10622,23 +10524,9 @@
    "category": "Home and travel"
   },
   {
-   "slug": "guess-the-number-50",
-   "name": "Guess the Number 50",
-   "description": "Number game: Find a number from 1 to 50. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Math and units"
-  },
-  {
    "slug": "guess-the-number-100",
    "name": "Guess the Number 100",
    "description": "Number game: Find a number from 1 to 100. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Math and units"
-  },
-  {
-   "slug": "guess-the-number-1000",
-   "name": "Guess the Number 1000",
-   "description": "Number game: Find a number from 1 to 1,000. Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Math and units"
   },
@@ -10650,23 +10538,9 @@
    "category": "Math and units"
   },
   {
-   "slug": "warm-cold-number-1000",
-   "name": "Warm Cold Number 1000",
-   "description": "Number game: Hot and cold hints on a big range. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Math and units"
-  },
-  {
    "slug": "quick-guess-20",
    "name": "Quick Guess 20",
    "description": "Number game: A small range, a few guesses. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Math and units"
-  },
-  {
-   "slug": "warm-cold-number-10000",
-   "name": "Warm Cold Number 10000",
-   "description": "Number game: Ten thousand numbers, fifteen guesses. Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Math and units"
   },
@@ -10853,32 +10727,11 @@
    "category": "Other"
   },
   {
-   "slug": "maze-8x8",
-   "name": "Maze 8x8",
-   "description": "Maze game: A mid-size maze. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
    "slug": "maze-10x10",
    "name": "Maze 10x10",
    "description": "Maze game: A hundred cells. Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Other"
-  },
-  {
-   "slug": "maze-12x12",
-   "name": "Maze 12x12",
-   "description": "Maze game: A long walk. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "foggy-maze-8x8",
-   "name": "Foggy Maze 8x8",
-   "description": "Maze game: You only see three steps ahead. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Health and fitness"
   },
   {
    "slug": "foggy-maze-10x10",
@@ -10923,13 +10776,6 @@
    "category": "Other"
   },
   {
-   "slug": "last-one-loses-31",
-   "name": "Last One Loses 31",
-   "description": "Strategy game: A longer misere row. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
    "slug": "two-row-take-away",
    "name": "Two Row Take Away",
    "description": "Strategy game: Two rows, take from one at a time. Free, in your browser, nothing saved.",
@@ -10958,25 +10804,11 @@
    "category": "Money and business"
   },
   {
-   "slug": "odd-shade-out-5x5",
-   "name": "Odd Shade Out 5x5",
-   "description": "Visual game: Twenty-five tiles, one off shade. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
    "slug": "odd-shade-sudden-death",
    "name": "Odd Shade Sudden Death",
    "description": "Visual game: One life only. Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Other"
-  },
-  {
-   "slug": "odd-size-out-3x3",
-   "name": "Odd Size Out 3x3",
-   "description": "Visual game: Find the dot that is a different size. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Money and business"
   },
   {
    "slug": "odd-size-out-4x4",
@@ -10993,51 +10825,9 @@
    "category": "Money and business"
   },
   {
-   "slug": "odd-angle-out-5x5",
-   "name": "Odd Angle Out 5x5",
-   "description": "Visual game: Small tilt differences on a big grid. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Math and units"
-  },
-  {
-   "slug": "tap-speed-1s",
-   "name": "Tap Speed 1 Seconds",
-   "description": "Tap speed game: how fast can you tap in 1 seconds Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "tap-speed-5s",
-   "name": "Tap Speed 5 Seconds",
-   "description": "Tap speed game: how fast can you tap in 5 seconds Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
    "slug": "tap-speed-10s",
    "name": "Tap Speed 10 Seconds",
    "description": "Tap speed game: how fast can you tap in 10 seconds Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "tap-speed-15s",
-   "name": "Tap Speed 15 Seconds",
-   "description": "Tap speed game: how fast can you tap in 15 seconds Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "tap-speed-30s",
-   "name": "Tap Speed 30 Seconds",
-   "description": "Tap speed game: how fast can you tap in 30 seconds Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "tap-speed-60s",
-   "name": "Tap Speed 60 Seconds",
-   "description": "Tap speed game: how fast can you tap in 60 seconds Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Other"
   },
@@ -11091,23 +10881,9 @@
    "category": "Writing and text"
   },
   {
-   "slug": "number-hunt-9",
-   "name": "Number Hunt 9",
-   "description": "Speed puzzle: Tap 1 to 9 in order, fast. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Math and units"
-  },
-  {
    "slug": "number-hunt-16",
    "name": "Number Hunt 16",
    "description": "Speed puzzle: Tap 1 to 16 in order. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Math and units"
-  },
-  {
-   "slug": "number-hunt-25",
-   "name": "Number Hunt 25",
-   "description": "Speed puzzle: Tap 1 to 25 in order. Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Math and units"
   },
@@ -11133,32 +10909,11 @@
    "category": "Math and units"
   },
   {
-   "slug": "number-hunt-countdown-25",
-   "name": "Number Hunt Countdown 25",
-   "description": "Speed puzzle: Tap 25 down to 1. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Math and units"
-  },
-  {
    "slug": "higher-or-lower-100",
    "name": "Higher or Lower 100",
    "description": "Probability game: Will the next number be higher or lower? Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Math and units"
-  },
-  {
-   "slug": "higher-or-lower-10",
-   "name": "Higher or Lower 10",
-   "description": "Probability game: A tiny range, mostly luck and nerve. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "higher-or-lower-1000",
-   "name": "Higher or Lower 1000",
-   "description": "Probability game: A huge range, steady streaks. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
   },
   {
    "slug": "higher-or-lower-one-life",
@@ -11173,20 +10928,6 @@
    "description": "Probability game: Numbers from minus 50 to 50. Free, in your browser, nothing saved.",
    "added": "initial",
    "category": "Math and units"
-  },
-  {
-   "slug": "typing-test-15",
-   "name": "Typing Test 15 Seconds",
-   "description": "Typing game: Short typing speed test. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Other"
-  },
-  {
-   "slug": "typing-test-30",
-   "name": "Typing Test 30 Seconds",
-   "description": "Typing game: Thirty seconds of words. Free, in your browser, nothing saved.",
-   "added": "initial",
-   "category": "Writing and text"
   },
   {
    "slug": "typing-test-60",
@@ -16465,6 +16206,4493 @@
    "description": "Match the chemical symbol to its element. Free, in your browser, nothing saved.",
    "added": "2026-12-12",
    "category": "Study and learning"
+  },
+  {
+   "slug": "aquarium-heater",
+   "name": "Heaters",
+   "description": "Aquarium heater wattage from tank gallons and temperature lift. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "pond-pump",
+   "name": "Pump",
+   "description": "Pond pump flow rate from pond gallons and turnover target. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "asphalt-calculator",
+   "name": "Tonnage",
+   "description": "Asphalt tons from area dimensions and depth. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "excavation-calculator",
+   "name": "Excavation",
+   "description": "Excavation volume in bank and loose cubic yards with soil swell. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "rebar-calculator",
+   "name": "Rebar",
+   "description": "Rebar weight from bar size, length and count. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "voltage-drop-calculator",
+   "name": "Drops",
+   "description": "Voltage drop and percent from amps, one-way distance, wire circular mils and system voltage. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "capacitor-charge-time",
+   "name": "Capacitor",
+   "description": "Capacitor charge time from resistance, capacitance and target charge. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "battery-pack-calculator",
+   "name": "Packs",
+   "description": "Pack voltage, amp-hours and watt-hours from cell specs and series/parallel layout. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "generator-size-calculator",
+   "name": "Genset",
+   "description": "Generator size from running watts, starting surge watts and headroom. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "pipe-volume-calculator",
+   "name": "Pipework",
+   "description": "Water volume inside a pipe from inner diameter and length. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "tire-size-calculator",
+   "name": "Tires",
+   "description": "Tire diameter, circumference and revolutions per mile from metric tire size. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "compression-ratio-calculator",
+   "name": "Compression",
+   "description": "Engine compression ratio from bore, stroke and chamber volumes. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "lawn-seed",
+   "name": "Lawn",
+   "description": "Grass seed needed from lawn area and seeding rate. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "altitude-boiling",
+   "name": "Boiling",
+   "description": "Water boiling point at elevation, in Fahrenheit and Celsius. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "scuba-air",
+   "name": "Scuba",
+   "description": "Dive time at depth from tank pressure, reserve, surface air consumption and depth. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "projector-throw",
+   "name": "Projector",
+   "description": "Projector distance from screen width and throw ratio. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "data-cap",
+   "name": "Data",
+   "description": "Monthly data use from daily streaming, video quality and other use. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "moving-boxes",
+   "name": "Boxs",
+   "description": "Moving box count from rooms and how much stuff you have. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "backpacking-food",
+   "name": "Backpacking",
+   "description": "Food weight for a backpacking trip from days, hikers and daily allowance. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "curtain-fabric",
+   "name": "Fabrics",
+   "description": "Curtain fabric yardage from window width, fullness, drop and hem. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "pizza-value",
+   "name": "Pizzas",
+   "description": "Pizza value compared by area per dollar. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "lease-factor",
+   "name": "Leases",
+   "description": "Convert a lease money factor to APR and back. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "gear-speed",
+   "name": "Gears",
+   "description": "Vehicle speed from engine rpm, gear ratio, final drive and tire diameter. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "viewing-distance",
+   "name": "Distances",
+   "description": "TV viewing distance from screen size and immersion factor. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "tv-mount",
+   "name": "Mount",
+   "description": "TV wall mount height from seated eye height and screen size. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "gravel-path",
+   "name": "Path",
+   "description": "Gravel needed for a path from dimensions, depth and stone density. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "europe-capitals-quiz",
+   "name": "Europe",
+   "description": "European capital cities trivia. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "asia-capitals-quiz",
+   "name": "Asia",
+   "description": "Asian capital cities trivia. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "africa-capitals-quiz",
+   "name": "Africa",
+   "description": "African capital cities trivia. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "south-america-capitals-quiz",
+   "name": "America",
+   "description": "South American capital cities trivia. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "oceania-capitals-quiz",
+   "name": "Oceania",
+   "description": "Oceania capital cities trivia. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "opera-quiz",
+   "name": "Opera",
+   "description": "Opera trivia: composers, works and voices. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "ballet-quiz",
+   "name": "Ballet",
+   "description": "Ballet trivia: works, dancers and terms. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "pasta-quiz",
+   "name": "Pasta",
+   "description": "Pasta trivia: shapes, sauces and origins. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "sushi-quiz",
+   "name": "Sushi",
+   "description": "Sushi trivia: styles and terms. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "wine-quiz",
+   "name": "Wines",
+   "description": "Wine trivia: grapes, regions and terms. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "beer-quiz",
+   "name": "Beer",
+   "description": "Beer trivia: styles and brewing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "tea-quiz",
+   "name": "Teas",
+   "description": "Tea trivia: types, origins and rituals. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "spice-quiz",
+   "name": "Spice",
+   "description": "Spice trivia: origins and uses. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "marvel-quiz",
+   "name": "Marvel",
+   "description": "Marvel trivia: heroes, villains and films. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "harry-potter-quiz",
+   "name": "Potter",
+   "description": "Harry Potter trivia: houses, spells and characters. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "bond-quiz",
+   "name": "James",
+   "description": "Bond trivia: actors, villains and gadgets. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "animation-quiz",
+   "name": "Animation",
+   "description": "Animation trivia: studios and milestones. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "video-game-quiz",
+   "name": "Video",
+   "description": "Video game trivia: consoles, characters and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "pokemon-quiz",
+   "name": "Pokemon",
+   "description": "Pokemon trivia: starters, types and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "board-game-quiz",
+   "name": "Meeples",
+   "description": "Board game trivia: classics and modern hits. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "fashion-quiz",
+   "name": "Fashion",
+   "description": "Fashion trivia: houses, designers and terms. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "motorcycle-quiz",
+   "name": "Motorcycle",
+   "description": "Motorcycle trivia: brands and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "train-quiz",
+   "name": "Train",
+   "description": "Train trivia: speed records and famous lines. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "ship-quiz",
+   "name": "Ship",
+   "description": "Ship trivia: famous vessels and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "airport-codes-quiz",
+   "name": "Airport",
+   "description": "Airport code trivia: match the code to the city. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "cathedral-quiz",
+   "name": "Cathedral",
+   "description": "Cathedral trivia: famous churches and where they stand. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "museum-quiz",
+   "name": "Museum",
+   "description": "Museum trivia: famous museums and their treasures. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "owl-quiz",
+   "name": "Owl",
+   "description": "Owl trivia: species and habits. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "eagle-quiz",
+   "name": "Eagle",
+   "description": "Eagle trivia: species and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bear-quiz",
+   "name": "Bear",
+   "description": "Bear trivia: species and habits. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "wolf-quiz",
+   "name": "Wolf",
+   "description": "Wolf trivia: packs, howls and species. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "big-cat-quiz",
+   "name": "Cats",
+   "description": "Big cat trivia: lions, tigers and leopards. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "turtle-quiz",
+   "name": "Turtle",
+   "description": "Turtle trivia: species and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "octopus-quiz",
+   "name": "Octopus",
+   "description": "Octopus trivia: anatomy and abilities. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "butterfly-quiz",
+   "name": "Butterfly",
+   "description": "Butterfly trivia: species and life cycle. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bee-quiz",
+   "name": "Bees",
+   "description": "Bee trivia: honey, hives and dances. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "mushroom-quiz",
+   "name": "Mushroom",
+   "description": "Mushroom trivia: fungi, forests and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cactus-quiz",
+   "name": "Cactus",
+   "description": "Cactus trivia: species and survival. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "orchid-quiz",
+   "name": "Orchid",
+   "description": "Orchid trivia: species and tricks. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "roman-mythology-quiz",
+   "name": "Mythologys",
+   "description": "Roman mythology: gods and heroes. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "ancient-egypt-quiz",
+   "name": "Egypt",
+   "description": "Ancient Egypt trivia: pharaohs, gods and monuments. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "medieval-quiz",
+   "name": "Medieval",
+   "description": "Medieval trivia: knights, crusades and daily life. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "renaissance-quiz",
+   "name": "Renaissance",
+   "description": "Renaissance trivia: artists, works and ideas. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cold-war-quiz",
+   "name": "Colds",
+   "description": "Cold War trivia: crises and symbols. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "space-race-quiz",
+   "name": "Space",
+   "description": "Space race trivia: firsts of the US and USSR. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "computer-quiz",
+   "name": "Computer",
+   "description": "Computer trivia: history and hardware. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "biology-quiz",
+   "name": "Biology",
+   "description": "Biology trivia: cells, DNA and evolution. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "psychology-quiz",
+   "name": "Psychology",
+   "description": "Psychology trivia: pioneers and concepts. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "weather-quiz",
+   "name": "Weather",
+   "description": "Weather trivia: phenomena, instruments and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "storms-quiz",
+   "name": "Storms",
+   "description": "Storm trivia: hurricanes, tornadoes and lightning. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "earthquakes-quiz",
+   "name": "Earthquakes",
+   "description": "Earthquake trivia: faults, scales and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "ancient-greece-quiz",
+   "name": "Greece",
+   "description": "Ancient Greece trivia: city-states, heroes and ideas. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "maya-quiz",
+   "name": "Maya",
+   "description": "Maya civilization trivia: cities, calendars and glyphs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "viking-quiz",
+   "name": "Viking",
+   "description": "Viking trivia: ships, gods and sagas. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "pirate-quiz",
+   "name": "Pirate",
+   "description": "Pirate trivia: captains, ships and codes. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "wild-west-quiz",
+   "name": "West",
+   "description": "Wild West trivia: outlaws, lawmen and trails. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "ww2-quiz",
+   "name": "WW2",
+   "description": "World War II trivia: battles, dates and leaders. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "idioms-quiz",
+   "name": "Idioms",
+   "description": "Idiom trivia: meanings behind the phrases. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "proverbs-quiz",
+   "name": "Proverbs",
+   "description": "Proverb trivia: complete the saying. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "spanish-words-quiz",
+   "name": "Spanish",
+   "description": "Spanish vocabulary trivia: match the word to the meaning. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "french-words-quiz",
+   "name": "French",
+   "description": "French vocabulary trivia: match the word to the meaning. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "morse-quiz",
+   "name": "Morse",
+   "description": "Morse code trivia: letters and history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "roman-numerals-quiz",
+   "name": "Numerals",
+   "description": "Roman numeral trivia: read the values. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "zodiac-quiz",
+   "name": "Zodiacs",
+   "description": "Zodiac trivia: signs, symbols and elements. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "yoga-quiz",
+   "name": "Yoga",
+   "description": "Yoga trivia: poses, styles and origins. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "brain-quiz",
+   "name": "Brain",
+   "description": "Brain trivia: anatomy and function. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "nutrition-quiz",
+   "name": "Nutrition",
+   "description": "Nutrition trivia: macros, vitamins and facts. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "elephants-quiz",
+   "name": "Elephant",
+   "description": "Elephant trivia: species and behavior. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "kangaroos-quiz",
+   "name": "Kangaroo",
+   "description": "Kangaroo trivia: species and habits. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "dolphins-quiz",
+   "name": "Dolphin",
+   "description": "Dolphin trivia: species and intelligence. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "monkeys-quiz",
+   "name": "Monkey",
+   "description": "Monkey trivia: species and behavior. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "fossils-quiz",
+   "name": "Fossil",
+   "description": "Fossil trivia: famous finds and how fossils form. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "rainfall-calculator",
+   "name": "Rainfall",
+   "description": "Rainwater harvested from roof area and rainfall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "concrete-block-calculator",
+   "name": "Block",
+   "description": "Standard 8x8x16 block count for a wall with waste. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "ev-charging-time-calculator",
+   "name": "Chargings",
+   "description": "Charge time from battery size, state of charge and charger power. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "attic-ventilation-calculator",
+   "name": "Attic",
+   "description": "Net free vent area from attic floor size, split ridge and soffit. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "sprinkler-calculator",
+   "name": "Sprinklers",
+   "description": "Head count for a rectangular zone at even spacing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "ramp-calculator",
+   "name": "Ramp",
+   "description": "ADA 1:12 ramp length from total rise, with landing rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "chicken-coop-calculator",
+   "name": "Coop",
+   "description": "Coop, run, nest boxes and roost space from flock size. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "balloon-helium-calculator",
+   "name": "Balloons",
+   "description": "Helium volume for a balloon count and size. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "wedding-alcohol-calculator",
+   "name": "Alcohol",
+   "description": "Beer, wine and spirits for a guest count and party length. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "epoxy-resin-calculator",
+   "name": "Epoxy",
+   "description": "Resin volume for a pour, in gallons and liters. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "sonotube-calculator",
+   "name": "Sonotube",
+   "description": "Concrete for round footings, in cubic feet and bags. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "sauna-heater-calculator",
+   "name": "Sauna",
+   "description": "Heater kilowatts from sauna volume. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "brisket-cook-time-calculator",
+   "name": "Brisket",
+   "description": "Smoker time from brisket weight and pit temperature. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "pergola-calculator",
+   "name": "Pergola",
+   "description": "Posts, beams and rafters for a simple pergola. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "retaining-wall-calculator",
+   "name": "Retaining",
+   "description": "Block and cap count for a garden retaining wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "french-drain-calculator",
+   "name": "Drain",
+   "description": "Pipe and gravel for a drainage trench. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "sump-pump-calculator",
+   "name": "Sump",
+   "description": "Pump horsepower from inflow rate and lift. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "shiplap-calculator",
+   "name": "Shiplap",
+   "description": "Shiplap boards for a wall with waste. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "horse-feed-calculator",
+   "name": "Hay",
+   "description": "Daily forage from body weight and work level. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "dog-food-calculator",
+   "name": "Kibble",
+   "description": "Daily calories and cups from dog weight and activity. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "coding-quiz",
+   "name": "Coding",
+   "description": "Programming trivia: status codes, keywords and operators. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "tech-quiz",
+   "name": "Tech",
+   "description": "Tech company trivia from products and founders. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "knots-quiz",
+   "name": "Knotss",
+   "description": "Knot trivia for campers, climbers and sailors. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "poker-hands-quiz",
+   "name": "Hands",
+   "description": "Poker hand rankings from high card to royal flush. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "ham-radio-quiz",
+   "name": "Radio",
+   "description": "Amateur radio trivia: Q codes, bands and customs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "phonetic-alphabet-quiz",
+   "name": "Alphabet",
+   "description": "The NATO phonetic alphabet, letter by letter. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "anime-quiz",
+   "name": "Anime",
+   "description": "Anime and manga trivia across the big series. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "f1-quiz",
+   "name": "F1",
+   "description": "Formula 1 trivia: drivers, tracks and terms. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "nba-quiz",
+   "name": "NBA",
+   "description": "NBA trivia: records, teams and terms. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "nfl-quiz",
+   "name": "NFL",
+   "description": "NFL trivia: scoring, stadiums and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "hockey-quiz",
+   "name": "Hockeys",
+   "description": "Hockey trivia: cups, penalties and slang. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "canada-quiz",
+   "name": "Canada",
+   "description": "Canada trivia: provinces, history and symbols. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "toronto-quiz",
+   "name": "Toronto",
+   "description": "Toronto trivia: landmarks, teams and local lore. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "australia-quiz",
+   "name": "Australia",
+   "description": "Australia trivia: cities, wildlife and slang. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "slang-quiz",
+   "name": "Slang",
+   "description": "Internet slang trivia, from bet to slay. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bible-quiz",
+   "name": "Bible",
+   "description": "Bible trivia: the well-known people and places. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "samurai-quiz",
+   "name": "Samurai",
+   "description": "Samurai trivia: code, swords and ranks. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "civil-rights-quiz",
+   "name": "Rights",
+   "description": "US civil rights trivia: people, places and years. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "nursing-quiz",
+   "name": "Nursing",
+   "description": "Nursing trivia: normal values and chart shorthand. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "legal-terms-quiz",
+   "name": "Legal",
+   "description": "Legal term trivia from habeas corpus to verdicts. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "finance-terms-quiz",
+   "name": "Finance",
+   "description": "Finance term trivia from bulls and bears to bonds. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "backsplash-tile-calculator",
+   "name": "Backsplash",
+   "description": "Estimate backsplash tiles from wall size and tile size, with waste. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "countertop-calculator",
+   "name": "Countertops",
+   "description": "Estimate countertop slab area from counter length and depth, with waste. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "wainscoting-calculator",
+   "name": "Wainscoting",
+   "description": "Estimate wainscoting panel count from room perimeter and panel size. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "carport-sizing-calculator",
+   "name": "Carport",
+   "description": "Estimate a carport footprint from vehicle count and size. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "koi-pond-calculator",
+   "name": "Koi",
+   "description": "Estimate koi capacity and filtration from pond volume. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "firewood-cord-calculator",
+   "name": "Firewood",
+   "description": "Convert a firewood stack's dimensions to cords. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "dehumidifier-sizing-calculator",
+   "name": "Dehumidifier",
+   "description": "Estimate dehumidifier capacity from room size and dampness. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "humidifier-sizing-calculator",
+   "name": "Humidifier",
+   "description": "Estimate humidifier output from the area you want to cover. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "water-softener-sizing-calculator",
+   "name": "Softener",
+   "description": "Estimate water softener grain capacity from household size and hardness. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "soundproofing-calculator",
+   "name": "Soundproofing",
+   "description": "Estimate acoustic panel count for a wall or room. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "greenhouse-heating-calculator",
+   "name": "Greenhouse",
+   "description": "Estimate greenhouse heater BTU from dimensions and temperature lift. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "drip-irrigation-calculator",
+   "name": "Dripline",
+   "description": "Estimate emitter count and total flow for drip rows. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "hedge-trimming-calculator",
+   "name": "Hedge",
+   "description": "Estimate hedge trimming time from hedge dimensions. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "fireplace-btu-calculator",
+   "name": "Fireplace",
+   "description": "Estimate fireplace BTU output needed for a room. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "wood-stove-sizing-calculator",
+   "name": "Woodstove",
+   "description": "Estimate wood stove output from space size and insulation. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "charcoal-calculator",
+   "name": "Charcoal",
+   "description": "Estimate charcoal from grate size and cook time. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "propane-burn-time-calculator",
+   "name": "Propane",
+   "description": "Estimate how long a propane tank runs an appliance. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "fire-pit-size-calculator",
+   "name": "Firepit",
+   "description": "Estimate fire pit diameter and clearance from group size. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "ebike-range-calculator",
+   "name": "Ebike",
+   "description": "Estimate e-bike range from battery size and assist level. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "hydroponics-nutrient-calculator",
+   "name": "Hydroponics",
+   "description": "Estimate hydroponic nutrient dose by reservoir size and growth stage. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "rugby-quiz",
+   "name": "Rugby",
+   "description": "Rugby trivia: scoring, scrums and World Cup history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "boxing-quiz",
+   "name": "Boxing",
+   "description": "Boxing trivia: punches, weight classes and ring legends. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "wrestling-quiz",
+   "name": "Wrestling",
+   "description": "Wrestling trivia: Olympic styles, moves and ring language. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "skateboard-quiz",
+   "name": "Skateboarding",
+   "description": "Skateboarding trivia: parts, stances and trick names. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "surfing-quiz",
+   "name": "Surfing",
+   "description": "Surfing trivia: waves, gear and lineup etiquette. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "sailing-quiz",
+   "name": "Sailing",
+   "description": "Sailing trivia: boat parts, knots and turning maneuvers. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "fishing-quiz",
+   "name": "Fishing",
+   "description": "Fishing trivia: tackle, techniques and fish sense. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "camping-quiz",
+   "name": "Camping",
+   "description": "Camping trivia: gear, fire craft and trail wisdom. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "fencing-quiz",
+   "name": "Fencing",
+   "description": "Fencing trivia: weapons, rules and bladework. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "skiing-quiz",
+   "name": "Skiing",
+   "description": "Skiing trivia: technique, terrain and mountain talk. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "snowboarding-quiz",
+   "name": "Snowboarding",
+   "description": "Snowboarding trivia: stance, edges and park language. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "sewing-quiz",
+   "name": "Sewing",
+   "description": "Sewing trivia: tools, stitches and fabric grain. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "grilling-quiz",
+   "name": "Grilling",
+   "description": "Grilling trivia: heat zones, temps and smoke wood. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "gardening-quiz",
+   "name": "Gardening",
+   "description": "Gardening trivia: soil, nutrients and plant care. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "woodworking-quiz",
+   "name": "Woodworking",
+   "description": "Woodworking trivia: joints, tools and shop wisdom. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "photography-quiz",
+   "name": "Photography",
+   "description": "Photography trivia: exposure, lenses and composition. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "economics-quiz",
+   "name": "Economics",
+   "description": "Economics trivia: markets, money and big ideas. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "grammar-quiz",
+   "name": "Grammar",
+   "description": "Grammar trivia: parts of speech, punctuation and plurals. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "poetry-quiz",
+   "name": "Poetry",
+   "description": "Poetry trivia: forms, devices and famous structures. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "gymnastics-quiz",
+   "name": "Gymnastics",
+   "description": "Gymnastics trivia: apparatus, moves and scoring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "lawn-aeration-calculator",
+   "name": "Aeration",
+   "description": "Estimate how long aerating your lawn takes by area and machine type. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "overseed-calculator",
+   "name": "Overseeding",
+   "description": "Estimate grass seed needed for overseeding by area and rate. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "leaf-cleanup-calculator",
+   "name": "Leaf",
+   "description": "Estimate leaf bag count from yard size and tree coverage. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "ice-melt-calculator",
+   "name": "Icemelt",
+   "description": "Estimate ice melt needed for walks and driveway. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "snow-shoveling-time-calculator",
+   "name": "Shoveling",
+   "description": "Estimate shoveling time from area and snow depth. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "topsoil-calculator",
+   "name": "Topsoil",
+   "description": "Estimate topsoil volume for lawns and beds. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "sand-calculator",
+   "name": "Sand",
+   "description": "Estimate sand volume and weight for paver bases and projects. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "caulk-calculator",
+   "name": "Caulk",
+   "description": "Estimate caulk tubes for windows, trim and tubs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "sealcoat-calculator",
+   "name": "Sealcoat",
+   "description": "Estimate driveway sealer from area. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "generator-sizing-calculator",
+   "name": "Sizing",
+   "description": "Estimate generator size from running load and the biggest motor. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "bandwidth-calculator",
+   "name": "Bandwidth",
+   "description": "Estimate the internet speed your household needs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "rent-split-calculator",
+   "name": "Roommates",
+   "description": "Split rent by headcount or by room size. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "cat-litter-calculator",
+   "name": "Litters",
+   "description": "Estimate monthly clumping litter needs by cat count. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "homebrew-abv-calculator",
+   "name": "Homebrew",
+   "description": "Estimate alcohol by volume from original and final gravity. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "mesh-wifi-calculator",
+   "name": "Mesh",
+   "description": "Estimate mesh node count from home size and floors. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "water-intake-calculator",
+   "name": "Intakes",
+   "description": "Estimate daily water intake from weight and activity. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "bedtime-calculator",
+   "name": "Bedtime",
+   "description": "Find a bedtime that lands between 90-minute sleep cycles. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "ribs-cook-time-calculator",
+   "name": "Ribs",
+   "description": "Estimate rib smoking time by style and temperature. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "lawn-lime-calculator",
+   "name": "Lime",
+   "description": "Estimate pelletized lime for your lawn by area and pH gap. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "pellet-stove-fuel-calculator",
+   "name": "Pellets",
+   "description": "Estimate wood pellet use for a heating season. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "plumbing-quiz",
+   "name": "Plumbing",
+   "description": "Plumbing trivia: pipes, fittings and fixtures. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "electrical-quiz",
+   "name": "Electrical",
+   "description": "Electrical trivia: units, wiring and safety gear. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "lacrosse-quiz",
+   "name": "Lacrosse",
+   "description": "Lacrosse trivia: sticks, positions and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "badminton-quiz",
+   "name": "Badminton",
+   "description": "Badminton trivia: shots, scoring and history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "volleyball-quiz",
+   "name": "Volleyball",
+   "description": "Volleyball trivia: hits, positions and scoring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "triathlon-quiz",
+   "name": "Triathlon",
+   "description": "Triathlon trivia: distances, transitions and race lore. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "weightlifting-quiz",
+   "name": "Weightlifting",
+   "description": "Weightlifting trivia: lifts, gear and gym rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "crossfit-quiz",
+   "name": "Crossfit",
+   "description": "CrossFit trivia: workouts, terms and the Games. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "parkour-quiz",
+   "name": "Parkour",
+   "description": "Parkour trivia: moves, origins and philosophy. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "survival-quiz",
+   "name": "Survival",
+   "description": "Survival trivia: priorities, fire craft and signaling. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "hurricanes-quiz",
+   "name": "Hurricanes",
+   "description": "Hurricane trivia: structure, scale and season. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "tornadoes-quiz",
+   "name": "Tornadoes",
+   "description": "Tornado trivia: formation, ratings and safety. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "sharks-quiz",
+   "name": "Sharks",
+   "description": "Shark trivia: senses, species and anatomy. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "whales-quiz",
+   "name": "Whales",
+   "description": "Whale trivia: species, anatomy and behavior. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "insects-quiz",
+   "name": "Insects",
+   "description": "Insect trivia: anatomy, metamorphosis and record holders. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "snakes-quiz",
+   "name": "Snakes",
+   "description": "Snake trivia: senses, species and record holders. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "horses-quiz",
+   "name": "Horses",
+   "description": "Horse trivia: terms, gaits and care. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cats-quiz",
+   "name": "Cats",
+   "description": "Cat trivia: breeds, behavior and biology. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "ramen-quiz",
+   "name": "Ramen",
+   "description": "Ramen trivia: broths, toppings and history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "curry-quiz",
+   "name": "Curry",
+   "description": "Curry trivia: spices, dishes and styles. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "honey-production-calculator",
+   "name": "Honey",
+   "description": "Estimate honey harvest from hive count and yield. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "welding-amperage-calculator",
+   "name": "Welding",
+   "description": "Estimate welding amperage from metal thickness and process. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "air-compressor-sizing-calculator",
+   "name": "Compressor",
+   "description": "Size a compressor from tool CFM and duty cycle. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "air-purifier-calculator",
+   "name": "Purifier",
+   "description": "Find the clean air delivery rate your room needs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "duct-sizing-calculator",
+   "name": "Ducts",
+   "description": "Size a round duct from CFM at standard friction. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "pasture-stocking-calculator",
+   "name": "Pasture",
+   "description": "Estimate how many animals your pasture carries. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "pressure-washing-time-calculator",
+   "name": "Powerwash",
+   "description": "Estimate pressure washing time from area and machine flow. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "smoker-fuel-calculator",
+   "name": "Smoker",
+   "description": "Estimate charcoal and wood for a long smoke. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "grout-calculator",
+   "name": "Grout",
+   "description": "Estimate grout needed from area, tile size and joint width. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "mortar-calculator",
+   "name": "Mortar",
+   "description": "Estimate mortar bags for block or brick walls. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "board-foot-calculator",
+   "name": "Boardfoot",
+   "description": "Compute board feet from thickness, width, length and count. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "plywood-calculator",
+   "name": "Plywood",
+   "description": "Estimate 4x8 plywood sheets for floors, walls and roofs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "siding-calculator",
+   "name": "Siding",
+   "description": "Estimate siding squares from wall area minus openings. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "dumpster-size-calculator",
+   "name": "Dumpster",
+   "description": "Pick a roll-off dumpster size by project type. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "blind-size-calculator",
+   "name": "Blinds",
+   "description": "Convert window measurements to blind order sizes. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "halloween-candy-calculator",
+   "name": "Treats",
+   "description": "Estimate candy bags from expected trick-or-treaters. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "faucet-drip-calculator",
+   "name": "Leak",
+   "description": "See how much water a dripping faucet wastes. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "septic-tank-calculator",
+   "name": "Septic",
+   "description": "Estimate minimum septic tank size from bedroom count. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "house-cleaning-time-calculator",
+   "name": "Cleaning",
+   "description": "Estimate how long cleaning your home takes. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "ham-cook-time-calculator",
+   "name": "Ham",
+   "description": "Estimate oven time for ham by weight and type. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "rabbits-quiz",
+   "name": "Rabbits",
+   "description": "Rabbit trivia: breeds, behavior and biology. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "parrots-quiz",
+   "name": "Parrots",
+   "description": "Parrot trivia: species, anatomy and behavior. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "whiskey-quiz",
+   "name": "Whiskey",
+   "description": "Whiskey trivia: grains, barrels and styles. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bourbon-quiz",
+   "name": "Bourbon",
+   "description": "Bourbon trivia: mash bills, proof and Kentucky law. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "sake-quiz",
+   "name": "Sake",
+   "description": "Sake trivia: rice, brewing and serving. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "herbs-quiz",
+   "name": "Herbs",
+   "description": "Herb trivia: kitchen staples and their uses. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bonsai-quiz",
+   "name": "Bonsai",
+   "description": "Bonsai trivia: styles, tools and care. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "orchids-quiz",
+   "name": "Orchids",
+   "description": "Orchid trivia: anatomy, care and species. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "succulents-quiz",
+   "name": "Succulents",
+   "description": "Succulent trivia: care, species and propagation. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "composting-quiz",
+   "name": "Composting",
+   "description": "Composting trivia: ratios, methods and troubleshooting. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "fermentation-quiz",
+   "name": "Fermentation",
+   "description": "Fermentation trivia: microbes, foods and fizz. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "canning-quiz",
+   "name": "Canning",
+   "description": "Canning trivia: safety, seals and supplies. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "pickling-quiz",
+   "name": "Pickling",
+   "description": "Pickling trivia: brines, styles and crunch. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "bushcraft-quiz",
+   "name": "Bushcraft",
+   "description": "Bushcraft trivia: carving, shelter and camp craft. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cricket-quiz",
+   "name": "Cricket",
+   "description": "Cricket trivia: dismissals, formats and trophies. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "diving-quiz",
+   "name": "Diving",
+   "description": "Scuba trivia: gear, safety and certification. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "belay-quiz",
+   "name": "Belay",
+   "description": "Climbing trivia: gear, ratings and technique. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "candy-quiz",
+   "name": "Candy",
+   "description": "Candy trivia: classics, textures and sugar stages. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "regatta-quiz",
+   "name": "Regatta",
+   "description": "Rowing trivia: stroke phases, boats and commands. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cpr-quiz",
+   "name": "CPR",
+   "description": "CPR and first aid basics quiz: compression depth, rate, AEDs, choking, bleeding and the ABCs.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "stucco-calculator",
+   "name": "Stucco",
+   "description": "Estimate stucco bags for scratch, brown and finish coats. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "garage-size-calculator",
+   "name": "Garage",
+   "description": "Size a garage from vehicle count and storage needs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "log-splitter-tonnage-calculator",
+   "name": "Splitting",
+   "description": "Estimate splitter force for log size and wood hardness. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "gutter-guard-calculator",
+   "name": "Guards",
+   "description": "Estimate gutter guard lengths from gutter runs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "sandpaper-grit-calculator",
+   "name": "Grit",
+   "description": "Get a grit sequence for your sanding project. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "shop-airflow-calculator",
+   "name": "Airflow",
+   "description": "Estimate dust collection airflow for a workshop. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "lathe-speed-calculator",
+   "name": "Turning",
+   "description": "Estimate wood lathe speed from work diameter. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "drill-speed-calculator",
+   "name": "Drilling",
+   "description": "Estimate drill press RPM from bit size and material. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "bandsaw-blade-calculator",
+   "name": "Bandsaw",
+   "description": "Estimate bandsaw blade length from wheel diameter. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "workbench-height-calculator",
+   "name": "Workbench",
+   "description": "Find a comfortable workbench height from your own height. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "pegboard-calculator",
+   "name": "Pegboard",
+   "description": "Estimate pegboard panels and hooks for a wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "french-cleat-calculator",
+   "name": "Cleats",
+   "description": "Estimate french cleat lengths and plywood for tool walls. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "pressure-canner-calculator",
+   "name": "Canner",
+   "description": "Estimate pressure canning time and pressure by food and altitude. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "sharpening-angle-calculator",
+   "name": "Sharpening",
+   "description": "Find the sharpening angle for your knife type. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "proofing-time-calculator",
+   "name": "Proofing",
+   "description": "Estimate dough proofing time from room temperature. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "garden-tiller-calculator",
+   "name": "Tiller",
+   "description": "Estimate tilling time for garden beds. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "frost-date-calculator",
+   "name": "Frost",
+   "description": "Estimate planting dates from your last spring frost. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "mower-blade-calculator",
+   "name": "Mower",
+   "description": "Estimate when to sharpen mower blades from use. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "chimney-cap-calculator",
+   "name": "Chimney",
+   "description": "Estimate chimney cap size from flue dimensions. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "closet-shelving-calculator",
+   "name": "Closet",
+   "description": "Estimate shelving and rod lengths for a closet. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "sourdough-quiz",
+   "name": "Sourdough",
+   "description": "Sourdough trivia: starters, fermentation and baking. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cast-iron-quiz",
+   "name": "Skillet",
+   "description": "Cast iron trivia: seasoning, care and cooking. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "knife-skills-quiz",
+   "name": "Knives",
+   "description": "Knife skills trivia: cuts, safety and sharpening. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "dehydrator-quiz",
+   "name": "Drying",
+   "description": "Dehydrating trivia: temps, prep and storage. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "vacuum-quiz",
+   "name": "Vacuum",
+   "description": "Vacuum trivia: types, filters and maintenance. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "chainsaw-quiz",
+   "name": "Chainsaw",
+   "description": "Chainsaw trivia: safety, maintenance and cutting. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cold-plunge-quiz",
+   "name": "Plunge",
+   "description": "Cold plunge trivia: temps, timing and safety. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "trails-quiz",
+   "name": "Trails",
+   "description": "Trail running trivia: terrain, gear and racing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "orienteering-quiz",
+   "name": "Orienteering",
+   "description": "Orienteering trivia: maps, navigation and racing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "geocaching-quiz",
+   "name": "Geocaching",
+   "description": "Geocaching trivia: hides, logs and etiquette. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "metal-detecting-quiz",
+   "name": "Detecting",
+   "description": "Metal detecting trivia: signals, digging and finds. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "rockhounding-quiz",
+   "name": "Rockhounding",
+   "description": "Rockhounding trivia: hunting, identifying and collecting. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "binoculars-quiz",
+   "name": "Binoculars",
+   "description": "Binocular trivia: optics, specs and birding. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "origami-quiz",
+   "name": "Origami",
+   "description": "Origami trivia: folds, bases and tradition. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "calligraphy-quiz",
+   "name": "Calligraphy",
+   "description": "Calligraphy trivia: tools, styles and technique. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "watercolor-quiz",
+   "name": "Watercolor",
+   "description": "Watercolor trivia: papers, washes and technique. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "kite-quiz",
+   "name": "Kites",
+   "description": "Kite trivia: types, parts and flying. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "mosaic-quiz",
+   "name": "Mosaics",
+   "description": "Mosaic trivia: materials, terms and history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "pastels-quiz",
+   "name": "Pastels",
+   "description": "Pastel trivia: sticks, papers and technique. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "collage-quiz",
+   "name": "Collage",
+   "description": "Collage trivia: materials, methods and artists. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "soap-lye-calculator",
+   "name": "Lye",
+   "description": "Estimate lye and water for a cold-process soap batch. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "perfume-dilution-calculator",
+   "name": "Perfume",
+   "description": "Dilute perfume concentrate to a target strength. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "tea-steep-calculator",
+   "name": "Steeping",
+   "description": "Get steep time and water temperature for any tea. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "kombucha-sugar-calculator",
+   "name": "Kombucha",
+   "description": "Estimate sugar, tea and starter for a kombucha batch. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "warp-weft-calculator",
+   "name": "Warp",
+   "description": "Estimate warp ends and yarn yardage for a weaving project. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "macrame-cord-calculator",
+   "name": "Cords",
+   "description": "Estimate cord count and length for a macrame piece. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "spinning-twist-calculator",
+   "name": "Twist",
+   "description": "Estimate twists per inch for a target yarn thickness. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "embroidery-floss-calculator",
+   "name": "Floss",
+   "description": "Estimate DMC skeins from a stitch count. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "telescope-magnification-calculator",
+   "name": "Eyepieces",
+   "description": "Compute magnification and max useful power for your scope. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "dye-bath-calculator",
+   "name": "Dyeing",
+   "description": "Estimate dye and salt for a fiber-reactive dye bath. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "paint-pour-calculator",
+   "name": "Pouring",
+   "description": "Estimate pouring paint needed for a canvas. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "latte-milk-calculator",
+   "name": "Froth",
+   "description": "Estimate milk for lattes, cappuccinos and flat whites. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "felting-shrinkage-calculator",
+   "name": "Shrinkage",
+   "description": "Estimate finished size after wet-felting shrinkage. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "sashiko-thread-calculator",
+   "name": "Sashiko",
+   "description": "Estimate sashiko thread for a stitched area. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "needlepoint-canvas-calculator",
+   "name": "Needlepoint",
+   "description": "Size needlepoint canvas from design and mesh count. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "tatting-thread-calculator",
+   "name": "Tatting",
+   "description": "Estimate tatting thread for motifs and edgings. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "applique-fabric-calculator",
+   "name": "Applique",
+   "description": "Estimate applique fabric from shape area and count. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "lace-yarn-calculator",
+   "name": "Lace",
+   "description": "Estimate laceweight yarn for a triangular shawl. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "loom-waste-calculator",
+   "name": "Loom",
+   "description": "Estimate loom waste and usable warp for a project. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "incense-burn-time-calculator",
+   "name": "Incense",
+   "description": "Estimate burn time for incense sticks. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "acrylic-painting-quiz",
+   "name": "Acrylics",
+   "description": "Acrylic painting trivia: paints, mediums and technique. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "etching-quiz",
+   "name": "Etching",
+   "description": "Etching trivia: plates, acids and printing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "screen-printing-quiz",
+   "name": "Silkscreen",
+   "description": "Screen printing trivia: screens, inks and technique. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "linocut-quiz",
+   "name": "Linocut",
+   "description": "Linocut trivia: carving, inking and printing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "stained-glass-quiz",
+   "name": "Glasswork",
+   "description": "Stained glass trivia: cutting, leading and soldering. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "lampwork-quiz",
+   "name": "Lampwork",
+   "description": "Lampworking trivia: torches, glass and beads. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "enameling-quiz",
+   "name": "Enameling",
+   "description": "Enameling trivia: powders, kilns and metalwork. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "filigree-quiz",
+   "name": "Filigree",
+   "description": "Filigree trivia: wirework, soldering and history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "patina-quiz",
+   "name": "Patina",
+   "description": "Patina trivia: finishes, chemicals and aging metal. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "astrophotography-quiz",
+   "name": "Astrophotography",
+   "description": "Astrophotography trivia: gear, exposure and processing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "ultrarunning-quiz",
+   "name": "Ultra",
+   "description": "Ultrarunning trivia: distances, strategy and culture. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "letterboxing-quiz",
+   "name": "Letterboxing",
+   "description": "Letterboxing trivia: hunting, stamps and etiquette. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "stargazing-quiz",
+   "name": "Stargazing",
+   "description": "Stargazing trivia: sky lore, optics and observing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "foraging-quiz",
+   "name": "Foraging",
+   "description": "Foraging trivia: identification, seasons and safety. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "tisanes-quiz",
+   "name": "Tisanes",
+   "description": "Tisane trivia: herbs, brewing and blends. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "coffee-roasting-quiz",
+   "name": "Roasting",
+   "description": "Coffee roasting trivia: stages, chemistry and profiles. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "espresso-quiz",
+   "name": "Espresso",
+   "description": "Espresso trivia: extraction, gear and shots. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "matcha-quiz",
+   "name": "Matcha",
+   "description": "Matcha trivia: grades, prep and tradition. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "mead-quiz",
+   "name": "Mead",
+   "description": "Mead trivia: honey, fermentation and styles. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cider-quiz",
+   "name": "Cider",
+   "description": "Cider trivia: apples, fermentation and styles. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "jetski-fuel-calculator",
+   "name": "Jetski",
+   "description": "Estimate jet ski fuel for a day on the water. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "wood-chipper-calculator",
+   "name": "Chipper",
+   "description": "Match chipper capacity to your branch diameter. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "stump-grinding-calculator",
+   "name": "Stump",
+   "description": "Estimate stump grinding time and depth. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "lotion-emulsion-calculator",
+   "name": "Lotion",
+   "description": "Balance oil, water and emulsifier for a lotion batch. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "salve-beeswax-calculator",
+   "name": "Salve",
+   "description": "Estimate beeswax for a salve at your firmness. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "bath-bomb-calculator",
+   "name": "Bathbomb",
+   "description": "Estimate baking soda and citric acid for bath bombs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "hot-sauce-mash-calculator",
+   "name": "Hotsauce",
+   "description": "Estimate salt for a fermented hot sauce mash. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "mustard-calculator",
+   "name": "Mustard",
+   "description": "Estimate mustard yield from seed and liquid. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "salad-dressing-calculator",
+   "name": "Dressing",
+   "description": "Scale a vinaigrette by servings and ratio. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "spice-blend-calculator",
+   "name": "Blends",
+   "description": "Scale a spice blend by total weight. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "jerky-dehydrator-calculator",
+   "name": "Jerky",
+   "description": "Estimate jerky yield and drying time. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "vinyl-flooring-calculator",
+   "name": "Vinyl",
+   "description": "Estimate luxury vinyl planks for a room. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "trim-calculator",
+   "name": "Trim",
+   "description": "Estimate baseboard and casing trim for a room. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "beadboard-calculator",
+   "name": "Beadboard",
+   "description": "Estimate beadboard panels for a wainscot wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "drywall-mud-calculator",
+   "name": "Mud",
+   "description": "Estimate joint compound for a drywall job. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "sealant-calculator",
+   "name": "Sealant",
+   "description": "Estimate caulk or sealant tubes for joints. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "aquaponics-calculator",
+   "name": "Aquaponics",
+   "description": "Size fish stocking for an aquaponics grow bed. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "windowsill-garden-calculator",
+   "name": "Windowsill",
+   "description": "Plan herb pots for a windowsill. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "oil-infusion-calculator",
+   "name": "Infusion",
+   "description": "Estimate herbs for a culinary oil infusion. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "worm-bin-calculator",
+   "name": "Worms",
+   "description": "Size a vermicompost bin from kitchen scraps. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "locksport-quiz",
+   "name": "Locksport",
+   "description": "Locksport trivia: picks, pins and ethics. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "leathercraft-quiz",
+   "name": "Leathercraft",
+   "description": "Leathercraft trivia: tools, stitching and finishes. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bookbinding-quiz",
+   "name": "Bookbinding",
+   "description": "Bookbinding trivia: folds, stitches and covers. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "papermaking-quiz",
+   "name": "Papermaking",
+   "description": "Papermaking trivia: pulp, moulds and pressing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "joinery-quiz",
+   "name": "Joinery",
+   "description": "Joinery trivia: joints, fit and glue. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "whittling-quiz",
+   "name": "Whittling",
+   "description": "Whittling trivia: cuts, safety and wood. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "pyrography-quiz",
+   "name": "Pyrography",
+   "description": "Pyrography trivia: pens, tips and shading. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "basketry-quiz",
+   "name": "Basketry",
+   "description": "Basketry trivia: weaves, materials and terms. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "taxidermy-quiz",
+   "name": "Taxidermy",
+   "description": "Taxidermy trivia: mounting, forms and care. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "falconry-quiz",
+   "name": "Falconry",
+   "description": "Falconry trivia: birds, gear and tradition. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "kitesurfing-quiz",
+   "name": "Kitesurfing",
+   "description": "Kitesurfing trivia: kites, wind and technique. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "freediving-quiz",
+   "name": "Freediving",
+   "description": "Freediving trivia: breath, depth and safety. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "spearfishing-quiz",
+   "name": "Spearfishing",
+   "description": "Spearfishing trivia: gear, technique and ethics. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "longboarding-quiz",
+   "name": "Longboarding",
+   "description": "Longboarding trivia: boards, wheels and hills. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "biathlon-quiz",
+   "name": "Biathlon",
+   "description": "Biathlon trivia: skiing, shooting and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bobsled-quiz",
+   "name": "Bobsled",
+   "description": "Bobsled trivia: crews, tracks and speed. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "luge-quiz",
+   "name": "Luge",
+   "description": "Luge trivia: sleds, steering and tracks. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "neon-signs-quiz",
+   "name": "Neon",
+   "description": "Neon sign trivia: bending, gases and history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "tattoo-quiz",
+   "name": "Tattoo",
+   "description": "Tattoo trivia: machines, styles and care. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "terrarium-quiz",
+   "name": "Terrarium",
+   "description": "Terrarium trivia: builds, plants and care. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "scooter-range-calculator",
+   "name": "Scootering",
+   "description": "Estimate electric scooter range from battery and riding style. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "fixie-gear-calculator",
+   "name": "Fixie",
+   "description": "Compute gear inches and skid patches for a fixed gear. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "dog-team-calculator",
+   "name": "Dogsledding",
+   "description": "Size a recreational dog team by load. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "motocross-gearing-calculator",
+   "name": "Motocross",
+   "description": "Pick a final drive ratio for your terrain. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "gokart-gearing-calculator",
+   "name": "Gokart",
+   "description": "Estimate go-kart top speed from gearing and engine rpm. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "pinewood-derby-weight-calculator",
+   "name": "Pinewood",
+   "description": "Plan weights to hit the 5-ounce pinewood limit. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "mantel-height-calculator",
+   "name": "Mantel",
+   "description": "Set mantel shelf height above the fireplace opening. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "hearth-pad-calculator",
+   "name": "Hearth",
+   "description": "Size a hearth pad from stove dimensions and clearances. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "flue-size-calculator",
+   "name": "Flue",
+   "description": "Estimate chimney flue area from fireplace opening. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "radon-mitigation-calculator",
+   "name": "Radon",
+   "description": "Read your radon test result and get the recommended action. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "rangehood-cfm-calculator",
+   "name": "Rangehood",
+   "description": "Size range hood airflow for your cooktop. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "bathfan-cfm-calculator",
+   "name": "Bathfan",
+   "description": "Size a bathroom exhaust fan. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "skylight-size-calculator",
+   "name": "Skylight",
+   "description": "Estimate skylight glazing area for a room. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "crawlspace-vent-calculator",
+   "name": "Crawlspace",
+   "description": "Estimate crawlspace vent openings by floor area. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "cistern-size-calculator",
+   "name": "Cistern",
+   "description": "Size a rainwater cistern for household use. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "sewer-slope-calculator",
+   "name": "Sewer",
+   "description": "Compute sewer line slope and total drop. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "bikepacking-weight-calculator",
+   "name": "Bikepacking",
+   "description": "Budget gear weight for a bikepacking trip. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "handrail-height-calculator",
+   "name": "Handrail",
+   "description": "Get handrail mounting height for stairs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "soffit-calculator",
+   "name": "Soffit",
+   "description": "Estimate soffit panels for eaves. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "fascia-calculator",
+   "name": "Fascia",
+   "description": "Estimate fascia board for roof edges. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "skydiving-quiz",
+   "name": "Skydiving",
+   "description": "Skydiving trivia: gear, altitude and landing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "paragliding-quiz",
+   "name": "Paragliding",
+   "description": "Paragliding trivia: wings, weather and soaring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "hanggliding-quiz",
+   "name": "Hanggliding",
+   "description": "Hang gliding trivia: wings, launch and soaring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "wingsuit-quiz",
+   "name": "Wingsuit",
+   "description": "Wingsuit trivia: flight, glide and safety. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bungee-quiz",
+   "name": "Bungee",
+   "description": "Bungee trivia: cords, jumps and physics. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "zipline-quiz",
+   "name": "Zipline",
+   "description": "Zipline trivia: gear, speed and safety. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "iceclimbing-quiz",
+   "name": "Iceclimbing",
+   "description": "Ice climbing trivia: tools, screws and frozen waterfalls. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "canyoning-quiz",
+   "name": "Canyoning",
+   "description": "Canyoning trivia: descents, water and ropework. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "packrafting-quiz",
+   "name": "Packrafting",
+   "description": "Packrafting trivia: boats, rivers and trips. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "dragonboat-quiz",
+   "name": "Dragonboat",
+   "description": "Dragon boat trivia: crew, stroke and festivals. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "outrigger-quiz",
+   "name": "Outrigger",
+   "description": "Outrigger canoeing trivia: boats, paddling and Polynesia. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "wakesurfing-quiz",
+   "name": "Wakesurfing",
+   "description": "Wakesurfing trivia: boats, boards and the wave. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "wakeboarding-quiz",
+   "name": "Wakeboarding",
+   "description": "Wakeboarding trivia: boards, tricks and tow. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "waterskiing-quiz",
+   "name": "Waterskiing",
+   "description": "Waterskiing trivia: starts, slalom and tricks. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "skimboarding-quiz",
+   "name": "Skimboarding",
+   "description": "Skimboarding trivia: boards, beaches and waves. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bodysurfing-quiz",
+   "name": "Bodysurfing",
+   "description": "Bodysurfing trivia: technique, fins and waves. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "snowkiting-quiz",
+   "name": "Snowkiting",
+   "description": "Snowkiting trivia: kites, terrain and wind. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "landboarding-quiz",
+   "name": "Landboarding",
+   "description": "Landboarding trivia: boards, trucks and kites. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "roller-derby-quiz",
+   "name": "Derby",
+   "description": "Roller derby trivia: positions, scoring and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cyclocross-quiz",
+   "name": "Cyclocross",
+   "description": "Cyclocross trivia: courses, dismounts and bikes. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "judo-quiz",
+   "name": "Judo",
+   "description": "Judo trivia: throws, groundwork and grades. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "karate-quiz",
+   "name": "Karate",
+   "description": "Karate trivia: strikes, forms and sparring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "taekwondo-quiz",
+   "name": "Taekwondo",
+   "description": "Taekwondo trivia: kicks, poomsae and sparring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "sumo-quiz",
+   "name": "Sumo",
+   "description": "Sumo trivia: ranks, rituals and bouts. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "kendo-quiz",
+   "name": "Kendo",
+   "description": "Kendo trivia: armor, strikes and spirit. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "muaythai-quiz",
+   "name": "Muaythai",
+   "description": "Muay Thai trivia: strikes, clinch and tradition. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "snorkeling-quiz",
+   "name": "Snorkeling",
+   "description": "Snorkeling trivia: gear, technique and reefs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "caving-quiz",
+   "name": "Caving",
+   "description": "Caving trivia: gear, safety and formations. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "bouldering-quiz",
+   "name": "Bouldering",
+   "description": "Bouldering trivia: grades, moves and pads. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "abseiling-quiz",
+   "name": "Abseiling",
+   "description": "Abseiling trivia: descents, devices and ropework. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "coasteering-quiz",
+   "name": "Coasteering",
+   "description": "Coasteering trivia: traverses, jumps and tides. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "swimrun-quiz",
+   "name": "Swimrun",
+   "description": "Swimrun trivia: transitions, gear and race craft. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "duathlon-quiz",
+   "name": "Duathlon",
+   "description": "Duathlon trivia: formats, transitions and pacing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "aquathlon-quiz",
+   "name": "Aquathlon",
+   "description": "Aquathlon trivia: swim-run racing basics. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "strongman-quiz",
+   "name": "Strongman",
+   "description": "Strongman trivia: events, lifts and implements. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "kettlebell-quiz",
+   "name": "Kettlebell",
+   "description": "Kettlebell trivia: lifts, technique and programming. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "barre-quiz",
+   "name": "Barre",
+   "description": "Barre trivia: positions, moves and class flow. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "capoeira-quiz",
+   "name": "Capoeira",
+   "description": "Capoeira trivia: movements, music and history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "juggling-quiz",
+   "name": "Juggling",
+   "description": "Juggling trivia: patterns, props and records. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "unicycling-quiz",
+   "name": "Unicycling",
+   "description": "Unicycling trivia: mounts, styles and skills. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "plaster-mix-calculator",
+   "name": "Plaster",
+   "description": "Estimate plaster bags and water for a wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "shingle-bundle-calculator",
+   "name": "Shingles",
+   "description": "Convert roof area to shingle bundles with waste. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "sheathing-panel-calculator",
+   "name": "Sheathing",
+   "description": "Count 4x8 sheathing panels for walls or roof. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "truss-span-calculator",
+   "name": "Truss",
+   "description": "How many trusses at standard spacing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "footing-size-calculator",
+   "name": "Footing",
+   "description": "Size a strip footing width from load and soil bearing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "varnish-coat-calculator",
+   "name": "Varnish",
+   "description": "How many varnish coats for your project. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "lacquer-coat-calculator",
+   "name": "Lacquer",
+   "description": "Estimate lacquer coats and material for a piece. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "vanity-size-calculator",
+   "name": "Vanity",
+   "description": "Pick a vanity width that fits with clearances. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "faucet-flow-calculator",
+   "name": "Faucet",
+   "description": "Measure faucet flow rate with a container and timer. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "bidet-fit-calculator",
+   "name": "Bidet",
+   "description": "Check elongated vs round bowl fit for a bidet seat. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "well-pump-size-calculator",
+   "name": "Wellpump",
+   "description": "Rough well pump horsepower from depth and fixtures. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "backflow-preventer-calculator",
+   "name": "Backflow",
+   "description": "Match a backflow device to the hazard. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "hose-bib-size-calculator",
+   "name": "Hosebib",
+   "description": "Expected hose bib flow by supply pipe. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "pex-pipe-calculator",
+   "name": "Pex",
+   "description": "Estimate PEX tubing for a home run layout. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "cleanout-spacing-calculator",
+   "name": "Cleanout",
+   "description": "Cleanouts needed for a drain run. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "flange-bolt-calculator",
+   "name": "Flange",
+   "description": "Suggested flange bolt torque by diameter. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "radiator-btu-calculator",
+   "name": "Radiator",
+   "description": "Radiator output needed for a room. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "egress-window-calculator",
+   "name": "Egress",
+   "description": "Check a basement window against egress minimums. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "parging-mix-calculator",
+   "name": "Parging",
+   "description": "Parging coat material for a foundation wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "asbestos-cost-calculator",
+   "name": "Asbestos",
+   "description": "Rough asbestos testing and removal budget. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "slacklining-quiz",
+   "name": "Slacklining",
+   "description": "Slacklining trivia: setup, balance and tricks. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "trampolining-quiz",
+   "name": "Trampolining",
+   "description": "Trampolining trivia: moves, safety and routines. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cheerleading-quiz",
+   "name": "Cheerleading",
+   "description": "Cheerleading trivia: stunts, motions and routines. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "rodeo-quiz",
+   "name": "Rodeo",
+   "description": "Rodeo trivia: events, stock and scoring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bullriding-quiz",
+   "name": "Bullriding",
+   "description": "Bull riding trivia: technique, gear and bulls. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "polo-quiz",
+   "name": "Polo",
+   "description": "Polo trivia: ponies, periods and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "dressage-quiz",
+   "name": "Dressage",
+   "description": "Dressage trivia: movements, letters and tests. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "showjumping-quiz",
+   "name": "Showjumping",
+   "description": "Show jumping trivia: fences, faults and rounds. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "eventing-quiz",
+   "name": "Eventing",
+   "description": "Eventing trivia: dressage, cross-country and jumping. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "vaulting-quiz",
+   "name": "Vaulting",
+   "description": "Vaulting trivia: moves, horses and competition. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "reining-quiz",
+   "name": "Reining",
+   "description": "Reining trivia: maneuvers, patterns and scoring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "steeplechase-quiz",
+   "name": "Steeplechase",
+   "description": "Steeplechase trivia: barriers, distance and history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "hurdles-quiz",
+   "name": "Hurdles",
+   "description": "Hurdles trivia: technique, distances and strides. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bandy-quiz",
+   "name": "Bandy",
+   "description": "Bandy trivia: rules, rink and history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "ringette-quiz",
+   "name": "Ringette",
+   "description": "Ringette trivia: rules, rink and passing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "broomball-quiz",
+   "name": "Broomball",
+   "description": "Broomball trivia: rules, gear and play. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "hurling-quiz",
+   "name": "Hurling",
+   "description": "Hurling trivia: skills, scoring and Croke Park. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "kabaddi-quiz",
+   "name": "Kabaddi",
+   "description": "Kabaddi trivia: raids, tackles and scoring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "padel-quiz",
+   "name": "Padel",
+   "description": "Padel trivia: rules, glass and scoring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "racquetball-quiz",
+   "name": "Racquetball",
+   "description": "Racquetball trivia: serves, rallies and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "efflorescence-removal-calculator",
+   "name": "Efflorescence",
+   "description": "Estimate efflorescence cleaner and effort for masonry. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "termite-treatment-calculator",
+   "name": "Termite",
+   "description": "Rough termiticide for perimeter treatment. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "underlayment-roll-calculator",
+   "name": "Underlayment",
+   "description": "Roofing underlayment rolls for your roof. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "lally-column-calculator",
+   "name": "Lally",
+   "description": "Lally columns needed under a beam. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "helical-pier-calculator",
+   "name": "Helical",
+   "description": "Estimate helical piers for a structure load. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "furring-strip-calculator",
+   "name": "Furring",
+   "description": "Furring strips for a wall or ceiling. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "shim-count-calculator",
+   "name": "Shim",
+   "description": "Shims needed per opening and pack size. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "ledger-board-calculator",
+   "name": "Ledger",
+   "description": "Ledger fasteners for a deck ledger. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "duct-size-calculator",
+   "name": "Ductwork",
+   "description": "Round duct diameter for an airflow. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "register-count-calculator",
+   "name": "Register",
+   "description": "Supply registers for a floor plan. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "grille-size-calculator",
+   "name": "Grille",
+   "description": "Return air grille size for an airflow. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "damper-size-calculator",
+   "name": "Damper",
+   "description": "Balance damper size for a branch duct. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "hvac-zoning-calculator",
+   "name": "Zoning",
+   "description": "How many HVAC zones your layout suggests. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "humidistat-setting-calculator",
+   "name": "Humidistat",
+   "description": "Winter humidity setpoint for your climate. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "vapor-barrier-calculator",
+   "name": "Vaporbarrier",
+   "description": "Poly sheeting for walls or crawlspace. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "housewrap-roll-calculator",
+   "name": "Housewrap",
+   "description": "Housewrap rolls for a build. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "grease-trap-size-calculator",
+   "name": "Greasetrap",
+   "description": "Grease trap flow rating for a kitchen. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "pex-manifold-calculator",
+   "name": "Manifold",
+   "description": "Manifold ports for a home run system. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "shutoff-valve-calculator",
+   "name": "Shutoff",
+   "description": "Shutoff valves for a plumbing update. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "pressure-regulator-calculator",
+   "name": "Regulator",
+   "description": "PRV setpoint from street pressure. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "handball-quiz",
+   "name": "Handball",
+   "description": "Handball trivia: positions, rules and fast breaks. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "netball-quiz",
+   "name": "Netball",
+   "description": "Netball trivia: positions, zones and shooting. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "floorball-quiz",
+   "name": "Floorball",
+   "description": "Floorball trivia: sticks, rules and rink play. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "pickleball-quiz",
+   "name": "Pickleball",
+   "description": "Pickleball trivia: scoring, kitchen and serves. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cornhole-quiz",
+   "name": "Cornhole",
+   "description": "Cornhole trivia: scoring, bags and boards. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "billiards-quiz",
+   "name": "Billiards",
+   "description": "Billiards trivia: shots, spin and table rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Money and business"
+  },
+  {
+   "slug": "sepaktakraw-quiz",
+   "name": "Sepaktakraw",
+   "description": "Sepaktakraw trivia: kicks, spikes and the net. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "petanque-quiz",
+   "name": "Petanque",
+   "description": "Petanque trivia: pointing, shooting and scoring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "skijoring-quiz",
+   "name": "Skijoring",
+   "description": "Skijoring trivia: horses, ropes and gates. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "footbag-quiz",
+   "name": "Footbag",
+   "description": "Footbag trivia: tricks, circles and net play. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "futsal-quiz",
+   "name": "Futsal",
+   "description": "Futsal trivia: rules, ball and court play. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "quidditch-quiz",
+   "name": "Quidditch",
+   "description": "Quidditch trivia: positions, balls and scoring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "tobogganing-quiz",
+   "name": "Tobogganing",
+   "description": "Tobogganing trivia: sleds, steering and safety. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bocce-quiz",
+   "name": "Bocce",
+   "description": "Bocce trivia: throws, scoring and the court. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "darts-quiz",
+   "name": "Darts",
+   "description": "Darts trivia: scoring, checkouts and the oche. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "snooker-quiz",
+   "name": "Snooker",
+   "description": "Snooker trivia: breaks, colors and the table. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "squash-quiz",
+   "name": "Squash",
+   "description": "Squash trivia: court, scoring and strokes. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "parascending-quiz",
+   "name": "Parascending",
+   "description": "Parascending trivia: harness, tow and landing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "heptathlon-quiz",
+   "name": "Heptathlon",
+   "description": "Heptathlon trivia: events, scoring and greats. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "fives-quiz",
+   "name": "Fives",
+   "description": "Fives trivia: courts, gloves and rallies. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "disposal-size-calculator",
+   "name": "Disposal",
+   "description": "Garbage disposal power for your kitchen. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "receptacle-count-calculator",
+   "name": "Receptacle",
+   "description": "Code-spacing receptacles for a room. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "gfci-spacing-calculator",
+   "name": "GFCI",
+   "description": "Where GFCI protection is required. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "conduit-fill-calculator",
+   "name": "Conduit",
+   "description": "Conduit size for a wire bundle. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "romex-run-calculator",
+   "name": "Romex",
+   "description": "Cable length for a wiring run. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "doorbell-transformer-calculator",
+   "name": "Doorbell",
+   "description": "Transformer size for a doorbell system. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "sillcock-length-calculator",
+   "name": "Sillcock",
+   "description": "Frost-free sillcock stem length. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "auger-length-calculator",
+   "name": "Auger",
+   "description": "Drain auger length to reach a clog. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "mastic-coverage-calculator",
+   "name": "Mastic",
+   "description": "Wall tile mastic for a backsplash or wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "nipple-length-calculator",
+   "name": "Nipple",
+   "description": "Threaded nipple length between fittings. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "elbow-offset-calculator",
+   "name": "Elbow",
+   "description": "Travel length for a pipe offset. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "weep-hole-spacing-calculator",
+   "name": "Weep",
+   "description": "Weep holes for a brick veneer wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "gable-vent-calculator",
+   "name": "Gable",
+   "description": "Gable vent size for attic airflow. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "eavestrough-size-calculator",
+   "name": "Eavestrough",
+   "description": "Gutter width for a roof plane. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "deadman-anchor-calculator",
+   "name": "Deadman",
+   "description": "Deadman anchors for a timber wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "riprap-coverage-calculator",
+   "name": "Riprap",
+   "description": "Riprap stone for an erosion bank. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "crusher-run-calculator",
+   "name": "Crusher",
+   "description": "Crusher run for a driveway base. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "aggregate-tonnage-calculator",
+   "name": "Aggregate",
+   "description": "Stone tonnage from cubic yards. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "thermoplastic-paint-calculator",
+   "name": "Thermoplastic",
+   "description": "Thermoplastic for road striping. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "shotcrete-volume-calculator",
+   "name": "Shotcrete",
+   "description": "Shotcrete for a wall or pool shell. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "hammerthrow-quiz",
+   "name": "Hammerthrow",
+   "description": "Hammer throw trivia: technique, gear and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "shotput-quiz",
+   "name": "Shotput",
+   "description": "Shot put trivia: styles, rules and the ring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "discus-quiz",
+   "name": "Discus",
+   "description": "Discus trivia: throw, grip and wind. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "javelin-quiz",
+   "name": "Javelin",
+   "description": "Javelin trivia: run-up, grip and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "polevault-quiz",
+   "name": "Polevault",
+   "description": "Pole vault trivia: poles, phases and the box. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "highjump-quiz",
+   "name": "Highjump",
+   "description": "High jump trivia: styles, approach and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "longjump-quiz",
+   "name": "Longjump",
+   "description": "Long jump trivia: approach, flight and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "pentathlon-quiz",
+   "name": "Pentathlon",
+   "description": "Pentathlon trivia: events, scoring and formats. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Writing and text"
+  },
+  {
+   "slug": "bobsleigh-quiz",
+   "name": "Bobsleigh",
+   "description": "Bobsleigh trivia: crews, tracks and speed. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "skeleton-quiz",
+   "name": "Skeleton",
+   "description": "Skeleton trivia: sleds, lines and starts. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "telemark-quiz",
+   "name": "Telemark",
+   "description": "Telemark trivia: stance, gear and turns. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "skibobbing-quiz",
+   "name": "Skibobbing",
+   "description": "Skibobbing trivia: bikes, boots and courses. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "snowskating-quiz",
+   "name": "Snowskating",
+   "description": "Snowskating trivia: decks, tricks and terrain. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "skicross-quiz",
+   "name": "Skicross",
+   "description": "Ski cross trivia: heats, features and contact. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "boardercross-quiz",
+   "name": "Boardercross",
+   "description": "Boardercross trivia: courses, heats and tactics. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "slopestyle-quiz",
+   "name": "Slopestyle",
+   "description": "Slopestyle trivia: courses, tricks and judging. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "halfpipe-quiz",
+   "name": "Halfpipe",
+   "description": "Halfpipe trivia: walls, tricks and judging. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bigair-quiz",
+   "name": "Bigair",
+   "description": "Big air trivia: jumps, scoring and style. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "shorttrack-quiz",
+   "name": "Shorttrack",
+   "description": "Short track trivia: skating, rules and passes. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "tugofwar-quiz",
+   "name": "Tugofwar",
+   "description": "Tug of war trivia: teams, technique and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "screed-mix-calculator",
+   "name": "Screed",
+   "description": "Sand and cement screed for a floor. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "soldier-course-calculator",
+   "name": "Soldier",
+   "description": "Upright soldier bricks for a course. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cofferdam-size-calculator",
+   "name": "Cofferdam",
+   "description": "Sheet piling for a cofferdam. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "silicafume-dosage-calculator",
+   "name": "Silicafume",
+   "description": "Silica fume for high-strength concrete. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "reglet-length-calculator",
+   "name": "Reglet",
+   "description": "Reglet length for counterflashing. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "coping-count-calculator",
+   "name": "Coping",
+   "description": "Coping stones for a parapet or garden wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "wetvent-size-calculator",
+   "name": "Wetvent",
+   "description": "Wet vent diameter for a bathroom group. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "dielectric-union-calculator",
+   "name": "Dielectric",
+   "description": "Dielectric unions for dissimilar metals. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "bushing-size-calculator",
+   "name": "Bushing",
+   "description": "Hex bushing size for a pipe reduction. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Developer tools"
+  },
+  {
+   "slug": "dado-stack-calculator",
+   "name": "Dado",
+   "description": "Dado blade stack for a groove width. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "rabbet-depth-calculator",
+   "name": "Rabbet",
+   "description": "Rabbet dimensions for a panel or glass. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "kerf-width-calculator",
+   "name": "Kerf",
+   "description": "Total kerf loss for a cut list. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "mortise-depth-calculator",
+   "name": "Mortise",
+   "description": "Mortise depth for a tenon joint. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "dowel-count-calculator",
+   "name": "Dowel",
+   "description": "Dowels for edge joints. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "casing-length-calculator",
+   "name": "Casing",
+   "description": "Door and window casing material. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "drum-trap-calculator",
+   "name": "Drumtrap",
+   "description": "Drum trap sizing for a bathtub. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "biscuit-joiner-calculator",
+   "name": "Biscuit",
+   "description": "Biscuit slots for panel glue-ups. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "miter-angle-calculator",
+   "name": "Miter",
+   "description": "Miter saw angle for any corner count. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "air-chamber-calculator",
+   "name": "Airchamber",
+   "description": "Water hammer air chamber stubs. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "ptrap-depth-calculator",
+   "name": "Ptrap",
+   "description": "P-trap seal and rough-in depth. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "rackets-quiz",
+   "name": "Rackets",
+   "description": "Rackets trivia: court, ball and history. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "gaelic-quiz",
+   "name": "Gaelic",
+   "description": "Gaelic football trivia: scores, skills and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "shinty-quiz",
+   "name": "Shinty",
+   "description": "Shinty trivia: sticks, scoring and Scottish roots. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "camogie-quiz",
+   "name": "Camogie",
+   "description": "Camogie trivia: skills, scores and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "ultimate-quiz",
+   "name": "Ultimate",
+   "description": "Ultimate trivia: throws, rules and spirit. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "tricking-quiz",
+   "name": "Tricking",
+   "description": "Tricking trivia: moves, combos and culture. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "zorbing-quiz",
+   "name": "Zorbing",
+   "description": "Zorbing trivia: orbs, hills and rides. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "blobbing-quiz",
+   "name": "Blobbing",
+   "description": "Blobbing trivia: the blob, launch and splash. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "woodchopping-quiz",
+   "name": "Woodchopping",
+   "description": "Woodchopping trivia: events, axes and technique. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "rogaining-quiz",
+   "name": "Rogaining",
+   "description": "Rogaining trivia: navigation, scoring and strategy. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "fellrunning-quiz",
+   "name": "Fellrunning",
+   "description": "Fellrunning trivia: hills, kit and classic races. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "skyrunning-quiz",
+   "name": "Skyrunning",
+   "description": "Skyrunning trivia: altitude, courses and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "canicross-quiz",
+   "name": "Canicross",
+   "description": "Canicross trivia: gear, commands and races. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "bossaball-quiz",
+   "name": "Bossaball",
+   "description": "Bossaball trivia: inflatables, moves and music. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "teqball-quiz",
+   "name": "Teqball",
+   "description": "Teqball trivia: the table, touches and rules. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "fistball-quiz",
+   "name": "Fistball",
+   "description": "Fistball trivia: teams, rules and the net. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "roundnet-quiz",
+   "name": "Roundnet",
+   "description": "Roundnet trivia: rallies, serves and spins. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "cycleball-quiz",
+   "name": "Cycleball",
+   "description": "Cycleball trivia: bikes, rules and moves. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "quoits-quiz",
+   "name": "Quoits",
+   "description": "Quoits trivia: rings, pins and scoring. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "escutcheon-size-calculator",
+   "name": "Escutcheon",
+   "description": "Escutcheon plate size for a pipe. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "holdown-count-calculator",
+   "name": "Holdown",
+   "description": "Holdowns for shear wall ends. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "airgap-drain-calculator",
+   "name": "Airgap",
+   "description": "Air gap height for a drain line. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "corp-stop-calculator",
+   "name": "Corp",
+   "description": "Corporation stop for a service tap. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "curbstop-key-calculator",
+   "name": "Curbstop",
+   "description": "Curb key length for your shutoff. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "gasket-size-calculator",
+   "name": "Gasket",
+   "description": "Gasket dimensions for a flange. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "ferrule-count-calculator",
+   "name": "Ferrule",
+   "description": "Compression ferrules for a repipe. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "union-count-calculator",
+   "name": "Union",
+   "description": "Pipe unions for serviceable gear. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "tenon-length-calculator",
+   "name": "Tenon",
+   "description": "Tenon dimensions for a mortise joint. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "hanger-count-calculator",
+   "name": "Hanger",
+   "description": "Joist hangers for a deck floor. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "strap-tie-calculator",
+   "name": "Straptie",
+   "description": "Hurricane strap ties for a roof. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "collar-tie-calculator",
+   "name": "Collartie",
+   "description": "Collar ties for a gable roof. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "frieze-board-calculator",
+   "name": "Frieze",
+   "description": "Frieze boards under the eaves. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "watertable-length-calculator",
+   "name": "Watertable",
+   "description": "Watertable trim along the foundation. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "kickout-flashing-calculator",
+   "name": "Kickout",
+   "description": "Kickout flashing at roof-wall ends. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "nohub-coupling-calculator",
+   "name": "Nohub",
+   "description": "No-hub couplings for cast iron. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "trapway-size-calculator",
+   "name": "Trapway",
+   "description": "Trapway diameter for a toilet. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "roughin-measure-calculator",
+   "name": "Roughin",
+   "description": "Rough-in dimension from finished wall. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "tung-oil-calculator",
+   "name": "Tung",
+   "description": "Tung oil for a finishing project. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "chisel-angle-calculator",
+   "name": "Chisel",
+   "description": "Chisel grind angle for your work. Free, in your browser, nothing saved.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "valance-board-calculator",
+   "name": "Valance",
+   "description": "Find the face-board width of a window valance with equal overlap on each side.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "storypole-marking-calculator",
+   "name": "Storypole",
+   "description": "Lay out full siding courses and see the height left at the top.",
+   "added": "2026-12-13",
+   "category": "Study and learning"
+  },
+  {
+   "slug": "curbing-concrete-calculator",
+   "name": "Curbing",
+   "description": "Find the concrete volume for a curb from its length and cross-sectional area.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "veneer-coverage-calculator",
+   "name": "Veneer",
+   "description": "Estimate veneer sheet quantities from coverage, sheet dimensions and a waste allowance.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "archbead-trim-calculator",
+   "name": "Archbead",
+   "description": "Find the total curved length of flexible bead for matching semicircular openings.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "pleat-fabric-calculator",
+   "name": "Pleats",
+   "description": "Estimate the flat width needed for evenly spaced knife pleats.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "bias-tape-width-calculator",
+   "name": "Binding",
+   "description": "Find bias tape strip width from the finished width after folding.",
+   "added": "2026-12-13",
+   "category": "Home and travel"
+  },
+  {
+   "slug": "button-spacing-calculator",
+   "name": "Buttons",
+   "description": "Calculate evenly spaced button centers between fixed first and last positions.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
+  },
+  {
+   "slug": "cross-stitch-size-calculator",
+   "name": "Crossstitch",
+   "description": "Convert a cross-stitch chart to finished dimensions on fabric of a known count.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "booklet-sheet-calculator",
+   "name": "Pagination",
+   "description": "Find the sheets per folded booklet and the number of blank pages needed to fill the last sheet.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "print-bleed-calculator",
+   "name": "Bleed",
+   "description": "Calculate the outer dimensions of a print file when bleed is added to every edge.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "accordion-panel-calculator",
+   "name": "Accordion",
+   "description": "Calculate equal panel widths for an accordion fold after subtracting two end tabs.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "film-sleeve-calculator",
+   "name": "Sleeves",
+   "description": "Plan the number of strips and sleeves for a roll of negatives.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "contact-sheet-grid-calculator",
+   "name": "Proofsheet",
+   "description": "Calculate how many fixed-size thumbnails fit on a page with margins and gaps.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "shutter-angle-calculator",
+   "name": "Shutter",
+   "description": "Find the exposure time for a video frame rate and shutter angle.",
+   "added": "2026-12-13",
+   "category": "Math and units"
+  },
+  {
+   "slug": "dust-jacket-unfolded-calculator",
+   "name": "Jacket",
+   "description": "Find the unfolded width of a dust jacket from the cover, spine and flap measurements.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "clothesline-capacity-calculator",
+   "name": "Clothesline",
+   "description": "Compare your total hanging length with the width and gaps needed by one group of similar pieces.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "cylindrical-label-wrap-calculator",
+   "name": "Wraparound",
+   "description": "Find wrap width from an outside diameter and an overlap or a gap at the seam.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "beaded-strand-layout-calculator",
+   "name": "Strand",
+   "description": "Plan a beaded strand from the usable length, end hardware, and length per repeat.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "drawer-slide-clearance-calculator",
+   "name": "Drawer",
+   "description": "Find the outside drawer width using the slide maker\u2019s required clearance on each side.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "edgebanding-roll-calculator",
+   "name": "Edgeband",
+   "description": "Estimate roll quantity for identical panels with one, two, three or four edges to cover.",
+   "added": "2026-12-13",
+   "category": "Other"
+  },
+  {
+   "slug": "paper-sheet-mass-calculator",
+   "name": "Grammage",
+   "description": "Calculate paper mass from sheet dimensions, sheet count and grams per square meter.",
+   "added": "2026-12-13",
+   "category": "Time and dates"
+  },
+  {
+   "slug": "print-gutter-width-calculator",
+   "name": "Gutterspace",
+   "description": "Check how much horizontal space is left once you reserve outer, inner and extra binding margins.",
+   "added": "2026-12-13",
+   "category": "Health and fitness"
   }
  ]
 }
