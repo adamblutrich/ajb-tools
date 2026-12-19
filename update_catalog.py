@@ -5,10 +5,12 @@ Only pages not already in data/tools.json are fetched, so nightly runs are cheap
 Standard library only.
 """
 import html, json, os, re, sys, urllib.request
+from urllib.parse import urlsplit
+from xml.etree import ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-SITE = "https://ajbsystems.co"
+SITE = "https://ajbsystems.xyz"
 SKIP = {"index", "what-is-ajb", "privacy", "terms"}
 DATA = "data/tools.json"
 UA = {"User-Agent": "ajb-tools-catalog/1.0 (+https://github.com/adamblutrich/ajb-tools)"}
@@ -50,18 +52,23 @@ def category(t):
             return name
     return "Other"
 
-def featured():
-    out = []
-    try:
-        txt = get(f"{SITE}/llms.txt")
-        sec = txt.split("## AJB Systems products", 1)[1].split("\n## ", 1)[0]
-        for line in sec.splitlines():
-            m = re.match(r"- ([A-Za-z][\w &-]*?)(?: \([^)]*\))?: (.+?) (https://\S+)$", line.strip())
-            if m and not m.group(1)[0].isdigit():
-                out.append((m.group(1), m.group(2).rstrip("."), m.group(3)))
-    except Exception as e:
-        print("featured fallback", e, file=sys.stderr)
-    return out
+def sitemap_slugs(sitemap):
+    """Accept only canonical, single-page tool URLs from the AJB sitemap."""
+    root = ET.fromstring(sitemap)
+    if root.tag.rsplit("}", 1)[-1] != "urlset":
+        raise ValueError("Expected sitemap urlset")
+    slugs = {}
+    for loc in root.findall("./{*}url/{*}loc"):
+        url = urlsplit((loc.text or "").strip())
+        if (url.scheme, url.netloc) != ("https", urlsplit(SITE).netloc) or url.query or url.fragment:
+            continue
+        match = re.fullmatch(r"/([a-z0-9-]+)\.html", url.path)
+        if match and match[1] not in SKIP:
+            slugs[match[1]] = None
+    if not slugs:
+        raise ValueError("No canonical tool URLs; preserving the previous catalog")
+    return list(slugs)
+
 
 def main():
     known = {}
@@ -69,7 +76,9 @@ def main():
     if os.path.exists(DATA):
         known = {t["slug"]: t for t in json.load(open(DATA))["tools"]}
     sm = get(f"{SITE}/sitemap.xml")
-    slugs = [m for m in re.findall(r"<loc>https://ajbsystems\.co/([a-z0-9-]+)\.html</loc>", sm) if m not in SKIP]
+    slugs = sitemap_slugs(sm)
+    if known and len(set(slugs) & known.keys()) * 5 < len(known) * 4:
+        raise ValueError("Sitemap lost more than 20% of previous tools; preserving the previous catalog")
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     new = [s for s in slugs if s not in known]
     with ThreadPoolExecutor(8) as ex:
@@ -78,6 +87,8 @@ def main():
                 t["added"] = today if first_run is False else "initial"
                 known[t["slug"]] = t
     tools = [known[s] for s in slugs if s in known]
+    if not tools:
+        raise ValueError("No tool metadata fetched; preserving the previous catalog")
     for t in tools:
         t["category"] = category(t)
     os.makedirs("data", exist_ok=True)
@@ -89,11 +100,8 @@ def main():
     tdash = today.replace("-", "--")
     L = ["# AJB Systems tools", "",
          f"![Free tools](https://img.shields.io/badge/free%20tools-{len(tools)}-111827) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Accounts](https://img.shields.io/badge/accounts-none-2563eb) ![Updated](https://img.shields.io/badge/updated-{tdash}-6b7280)", "",
-         "A catalog of the free apps, tools and calculators published by [AJB Systems](https://ajbsystems.co/), founded by Adam Blutrich.",
-         "Everything is free to use. This page is rebuilt automatically from the public [sitemap](https://ajbsystems.co/sitemap.xml) every night, so new products appear here without manual edits.", ""]
-    f = featured()
-    if f:
-        L += ["## Products", ""] + [f"- **[{n}]({u})**: {d}" for n, d, u in f] + [""]
+         "A catalog of the free apps, tools and calculators published by [AJB Systems](https://ajbsystems.xyz/), founded by Adam Blutrich.",
+         "Everything is free to use. This page is rebuilt automatically from the public [sitemap](https://ajbsystems.xyz/sitemap.xml) every night, to keep the catalog in sync.", ""]
     L += [f"## All tools ({len(tools)})", "", "| Category | Tools |", "|---|---|"]
     for c in sorted(groups, key=lambda c: (c == "Other", -len(groups[c]), c)):
         L.append(f"| [{c}](#{re.sub(r'[^a-z0-9]+', '-', c.lower()).strip('-')}) | {len(groups[c])} |")
@@ -101,14 +109,13 @@ def main():
     top = sorted(groups, key=lambda c: (c == "Other", -len(groups[c])))[:3]
     recent = [t for t in tools if t.get("added") not in (None, "initial")][-10:]
     if recent:
-        L += ["## Recently added", ""] + [f"- [{t['name']}]({SITE}/{t['slug']}.html) ({t['added']})" for t in reversed(recent)] + [""]
+        L += ["## Recently added to this catalog", ""] + [f"- [{t['name']}]({SITE}/{t['slug']}.html) ({t['added']})" for t in reversed(recent)] + [""]
     for c in sorted(groups, key=lambda c: (c == "Other", -len(groups[c]), c)):
         L += [f"## {c}", "", f"<details><summary>Show all {len(groups[c])} tools</summary>", ""]
         for t in sorted(groups[c], key=lambda t: t["name"].lower()):
-            d = f": {t['description']}" if t["description"] else ""
-            L.append(f"- [{t['name']}]({SITE}/{t['slug']}.html){d}")
+            L.append(f"- [{t['name']}]({SITE}/{t['slug']}.html)")
         L += ["", "</details>", ""]
-    L += ["---", f"Last updated {today}. Website: https://ajbsystems.co/ . Machine-readable list: [data/tools.json](data/tools.json)."]
+    L += ["---", f"Last updated {today}. Website: https://ajbsystems.xyz/ . Machine-readable list: [data/tools.json](data/tools.json)."]
     open("README.md", "w").write("\n".join(L) + "\n")
     print(f"{len(tools)} tools, {len(new)} new")
 
